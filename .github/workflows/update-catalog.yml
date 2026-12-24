@@ -1,0 +1,35 @@
+name: Update games.json
+
+on:
+  schedule:
+    - cron: "30 10,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run catalog updater
+        run: python3 scripts/update_catalog.py
+
+      - name: Commit updated games.json
+        run: |
+          if [ -n "$(git status --porcelain romfs/games.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add romfs/games.json
+            git commit -m "chore: auto-update games.json from switch-ports-daily"
+            git push
+          else
+            echo "No changes to games.json"
+          fi

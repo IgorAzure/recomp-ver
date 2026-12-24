@@ -1,14 +1,3872 @@
 [
   {
-    "id": "dantheman_nx",
-    "name": "Dan the Man",
-    "repoUrl": "https://github.com/hazevauks/dantheman_nx",
-    "nroPath": "sdmc:/switch/dantheman_nx/dantheman_nx.nro"
+    "id": "switchports",
+    "name": "\"GTA V / GTA IV / Halo / Dark Souls II etc. on Switch\" social-media / Telegram / paid NSP bundles",
+    "repoUrl": "https://github.com/robzilla10001/switchports",
+    "nroPath": "sdmc:/switch/switchports/switchports.nro"
   },
   {
-    "id": "a8retry_nx",
-    "name": "Asphalt 8: Airborne Retry",
-    "repoUrl": "https://github.com/aks796/a8retry_nx",
-    "nroPath": "sdmc:/switch/a8retry_nx/a8retry_nx.nro"
+    "id": "gtav_nx",
+    "name": "**GTA V, gtav-nx (LoLrD); GTA5NX (Paralympics Productions)**",
+    "repoUrl": "https://github.com/LoLrD/gtav-nx",
+    "nroPath": "sdmc:/switch/gtav-nx/gtav-nx.nro"
+  },
+  {
+    "id": "jabulaninx",
+    "name": "2010 FIFA World Cup South Africa",
+    "repoUrl": "https://github.com/MisterARP/JabulaniNX",
+    "nroPath": "sdmc:/switch/JabulaniNX/JabulaniNX.nro"
+  },
+  {
+    "id": "2048",
+    "name": "2048 (2048)",
+    "repoUrl": "https://github.com/FlagBrew/2048",
+    "nroPath": "sdmc:/switch/2048/2048.nro"
+  },
+  {
+    "id": "keflings_nx",
+    "name": "A Kingdom for Keflings",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/keflings-nx",
+    "nroPath": "sdmc:/switch/keflings-nx/keflings-nx.nro"
+  },
+  {
+    "id": "abyssal_nx",
+    "name": "ABYSSAL: Deep 3D Submarine Odyssey",
+    "repoUrl": "https://github.com/artslay/abyssal_nx",
+    "nroPath": "sdmc:/switch/abyssal_nx/abyssal_nx.nro"
+  },
+  {
+    "id": "gracemeria_nx",
+    "name": "Ace Combat 6: Fires of Liberation",
+    "repoUrl": "https://github.com/Wivi2013/gracemeria-nx",
+    "nroPath": "sdmc:/switch/gracemeria-nx/gracemeria-nx.nro"
+  },
+  {
+    "id": "cardwars_nx",
+    "name": "Adventure Time: Card Wars",
+    "repoUrl": "https://github.com/simplePsyduck/CardWars_nx",
+    "nroPath": "sdmc:/switch/CardWars_nx/CardWars_nx.nro"
+  },
+  {
+    "id": "cwkingdom_nx",
+    "name": "Adventure Time: Card Wars Kingdom",
+    "repoUrl": "https://github.com/simplePsyduck/cwkingdom_nx",
+    "nroPath": "sdmc:/switch/cwkingdom_nx/cwkingdom_nx.nro"
+  },
+  {
+    "id": "afro_nx",
+    "name": "Afro Samurai",
+    "repoUrl": "https://github.com/BWDB07/afro-nx",
+    "nroPath": "sdmc:/switch/afro-nx/afro-nx.nro"
+  },
+  {
+    "id": "abc_nx",
+    "name": "After Burner Climax",
+    "repoUrl": "https://github.com/NaGaa95/abc_nx",
+    "nroPath": "sdmc:/switch/abc_nx/abc_nx.nro"
+  },
+  {
+    "id": "alien_shooter_nx",
+    "name": "Alien Shooter",
+    "repoUrl": "https://github.com/BanhMi93P/alien-shooter-nx",
+    "nroPath": "sdmc:/switch/alien-shooter-nx/alien-shooter-nx.nro"
+  },
+  {
+    "id": "alien_vs_predator_gold_switch",
+    "name": "Alien vs Predator Gold",
+    "repoUrl": "https://github.com/retronx-team/Alien-vs.-Predator-Gold-Switch",
+    "nroPath": "sdmc:/switch/Alien-vs.-Predator-Gold-Switch/Alien-vs.-Predator-Gold-Switch.nro"
+  },
+  {
+    "id": "avp2_switch_recomp",
+    "name": "Aliens vs Predator 2",
+    "repoUrl": "https://github.com/jrigdon1/AVP2-Switch-Recomp",
+    "nroPath": "sdmc:/switch/AVP2-Switch-Recomp/AVP2-Switch-Recomp.nro"
+  },
+  {
+    "id": "amateursurgeon3_nx",
+    "name": "Amateur Surgeon 3",
+    "repoUrl": "https://github.com/simplePsyduck/AmateurSurgeon3_nx",
+    "nroPath": "sdmc:/switch/AmateurSurgeon3_nx/AmateurSurgeon3_nx.nro"
+  },
+  {
+    "id": "amatuersurgeon4_nx",
+    "name": "Amateur Surgeon 4",
+    "repoUrl": "https://github.com/simplePsyduck/AmatuerSurgeon4_nx",
+    "nroPath": "sdmc:/switch/AmatuerSurgeon4_nx/AmatuerSurgeon4_nx.nro"
+  },
+  {
+    "id": "lookingglass_nx",
+    "name": "American McGee's Alice",
+    "repoUrl": "https://github.com/adumah/lookingglass-nx",
+    "nroPath": "sdmc:/switch/lookingglass-nx/lookingglass-nx.nro"
+  },
+  {
+    "id": "lookingglassnx",
+    "name": "American McGee's Alice (LookingGlassNX)",
+    "repoUrl": "https://github.com/huntergdavis/LookingGlassNX",
+    "nroPath": "sdmc:/switch/LookingGlassNX/LookingGlassNX.nro"
+  },
+  {
+    "id": "amsterdoom_nintendo_switch_port",
+    "name": "Amsterdoom",
+    "repoUrl": "https://github.com/DavidStolk/amsterdoom-nintendo-switch-port",
+    "nroPath": "sdmc:/switch/amsterdoom-nintendo-switch-port/amsterdoom-nintendo-switch-port.nro"
+  },
+  {
+    "id": "abforever_nx",
+    "name": "Angry Birds Forever",
+    "repoUrl": "https://github.com/aks796/abforever_nx",
+    "nroPath": "sdmc:/switch/abforever_nx/abforever_nx.nro"
+  },
+  {
+    "id": "abgonx",
+    "name": "Angry Birds Go!",
+    "repoUrl": "https://github.com/WarriorCrystal/ABGoNX",
+    "nroPath": "sdmc:/switch/ABGoNX/ABGoNX.nro"
+  },
+  {
+    "id": "abrio_nx",
+    "name": "Angry Birds Rio",
+    "repoUrl": "https://github.com/aks796/abrio_nx",
+    "nroPath": "sdmc:/switch/abrio_nx/abrio_nx.nro"
+  },
+  {
+    "id": "abseasons_nx",
+    "name": "Angry Birds Seasons",
+    "repoUrl": "https://github.com/aks796/abseasons_nx",
+    "nroPath": "sdmc:/switch/abseasons_nx/abseasons_nx.nro"
+  },
+  {
+    "id": "abstarwars_nx",
+    "name": "Angry Birds Star Wars",
+    "repoUrl": "https://github.com/aks796/abstarwars_nx",
+    "nroPath": "sdmc:/switch/abstarwars_nx/abstarwars_nx.nro"
+  },
+  {
+    "id": "slingshot_animals_recomp",
+    "name": "Angry Birds Stella",
+    "repoUrl": "https://github.com/Berny23/slingshot-animals-recomp",
+    "nroPath": "sdmc:/switch/slingshot-animals-recomp/slingshot-animals-recomp.nro"
+  },
+  {
+    "id": "rehatched_nx",
+    "name": "Angry Birds Trilogy",
+    "repoUrl": "https://github.com/slicey64/rehatched-nx",
+    "nroPath": "sdmc:/switch/rehatched-nx/rehatched-nx.nro"
+  },
+  {
+    "id": "suitcase_switch",
+    "name": "Animal Crossing: City Folk",
+    "repoUrl": "https://github.com/cosmicbrownieabuser/suitcase-switch",
+    "nroPath": "sdmc:/switch/suitcase-switch/suitcase-switch.nro"
+  },
+  {
+    "id": "aodx_recomp",
+    "name": "Arcus Odyssey",
+    "repoUrl": "https://github.com/sixtyeightk/AODX-Recomp",
+    "nroPath": "sdmc:/switch/AODX-Recomp/AODX-Recomp.nro"
+  },
+  {
+    "id": "a5_nx",
+    "name": "Asphalt 5 HD",
+    "repoUrl": "https://github.com/7UNC46/a5_nx",
+    "nroPath": "sdmc:/switch/a5_nx/a5_nx.nro"
+  },
+  {
+    "id": "a6_nx",
+    "name": "Asphalt 6: Adrenaline",
+    "repoUrl": "https://github.com/7UNC46/a6_nx",
+    "nroPath": "sdmc:/switch/a6_nx/a6_nx.nro"
+  },
+  {
+    "id": "a7_nx",
+    "name": "Asphalt 7: Heat",
+    "repoUrl": "https://github.com/7UNC46/a7_nx",
+    "nroPath": "sdmc:/switch/a7_nx/a7_nx.nro"
+  },
+  {
+    "id": "airbornenx",
+    "name": "Asphalt 8: Airborne",
+    "repoUrl": "https://github.com/Kevin-J2006/AirborneNX",
+    "nroPath": "sdmc:/switch/AirborneNX/AirborneNX.nro"
+  },
+  {
+    "id": "atomic_bomberman",
+    "name": "Atomic Bomberman",
+    "repoUrl": "https://github.com/rashevskyv/atomic-bomberman",
+    "nroPath": "sdmc:/switch/atomic-bomberman/atomic-bomberman.nro"
+  },
+  {
+    "id": "atv2_nx",
+    "name": "ATV Offroad Fury 2",
+    "repoUrl": "https://github.com/Eladerino/atv2-nx",
+    "nroPath": "sdmc:/switch/atv2-nx/atv2-nx.nro"
+  },
+  {
+    "id": "backstab_nx",
+    "name": "Backstab HD",
+    "repoUrl": "https://github.com/LeventeHogger/backstab-nx",
+    "nroPath": "sdmc:/switch/backstab-nx/backstab-nx.nro"
+  },
+  {
+    "id": "badpiggies_nx",
+    "name": "Bad Piggies",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/badpiggies_nx",
+    "nroPath": "sdmc:/switch/badpiggies_nx/badpiggies_nx.nro"
+  },
+  {
+    "id": "baldi_nx",
+    "name": "Baldi's Basics Classic",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/baldi_nx",
+    "nroPath": "sdmc:/switch/baldi_nx/baldi_nx.nro"
+  },
+  {
+    "id": "bananakong_nx",
+    "name": "Banana Kong",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/bananakong_nx",
+    "nroPath": "sdmc:/switch/bananakong_nx/bananakong_nx.nro"
+  },
+  {
+    "id": "bangaio_nx",
+    "name": "Bangai-O HD: Missile Fury",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/bangaio-nx",
+    "nroPath": "sdmc:/switch/bangaio-nx/bangaio-nx.nro"
+  },
+  {
+    "id": "barnyard_nx",
+    "name": "Barnyard",
+    "repoUrl": "https://github.com/JohnJames29/Barnyard-NX",
+    "nroPath": "sdmc:/switch/Barnyard-NX/Barnyard-NX.nro"
+  },
+  {
+    "id": "battleblockrecomp_nx",
+    "name": "BattleBlock Theater",
+    "repoUrl": "https://github.com/andresarevalo1/BattleBlockRecomp-NX",
+    "nroPath": "sdmc:/switch/BattleBlockRecomp-NX/BattleBlockRecomp-NX.nro"
+  },
+  {
+    "id": "beatbanger_nx",
+    "name": "Beat Banger",
+    "repoUrl": "https://github.com/Bizzerowasnotavailable/beatbanger-nx",
+    "nroPath": "sdmc:/switch/beatbanger-nx/beatbanger-nx.nro"
+  },
+  {
+    "id": "beat_banger_switch",
+    "name": "Beat Banger (beat-banger-switch)",
+    "repoUrl": "https://github.com/Emil283498/beat-banger-switch",
+    "nroPath": "sdmc:/switch/beat-banger-switch/beat-banger-switch.nro"
+  },
+  {
+    "id": "beatsaber_nsw",
+    "name": "Beat Saber",
+    "repoUrl": "https://github.com/RobinVRL/Beatsaber-NSW",
+    "nroPath": "sdmc:/switch/Beatsaber-NSW/Beatsaber-NSW.nro"
+  },
+  {
+    "id": "bejeweled_deluxe_nx",
+    "name": "Bejeweled Deluxe",
+    "repoUrl": "https://github.com/Puyodead1/bejeweled-deluxe-nx",
+    "nroPath": "sdmc:/switch/bejeweled-deluxe-nx/bejeweled-deluxe-nx.nro"
+  },
+  {
+    "id": "vilgax_nx",
+    "name": "Ben 10 Alien Force: Vilgax Attacks",
+    "repoUrl": "https://github.com/jvsulista/Vilgax-NX",
+    "nroPath": "sdmc:/switch/Vilgax-NX/Vilgax-NX.nro"
+  },
+  {
+    "id": "cosmic_nx",
+    "name": "Ben 10 Ultimate Alien: Cosmic Destruction",
+    "repoUrl": "https://github.com/jvsulista/Cosmic-NX",
+    "nroPath": "sdmc:/switch/Cosmic-NX/Cosmic-NX.nro"
+  },
+  {
+    "id": "ben10_nx",
+    "name": "Ben 10: Protector of Earth",
+    "repoUrl": "https://github.com/LaLemniscata/ben10-nx",
+    "nroPath": "sdmc:/switch/ben10-nx/ben10-nx.nro"
+  },
+  {
+    "id": "biko3_switch_runtime",
+    "name": "Biko 3",
+    "repoUrl": "https://github.com/ruje0504-2/biko3-switch-runtime",
+    "nroPath": "sdmc:/switch/biko3-switch-runtime/biko3-switch-runtime.nro"
+  },
+  {
+    "id": "blobby_volley_2_switch",
+    "name": "Blobby Volley 2",
+    "repoUrl": "https://github.com/emoldtmann/Blobby-Volley-2-Switch",
+    "nroPath": "sdmc:/switch/Blobby-Volley-2-Switch/Blobby-Volley-2-Switch.nro"
+  },
+  {
+    "id": "battd_nx",
+    "name": "Bloons Adventure Time TD",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/battd_nx",
+    "nroPath": "sdmc:/switch/battd_nx/battd_nx.nro"
+  },
+  {
+    "id": "bloons_pop_nx",
+    "name": "Bloons Pop!",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/bloons_pop_nx",
+    "nroPath": "sdmc:/switch/bloons_pop_nx/bloons_pop_nx.nro"
+  },
+  {
+    "id": "smk2_nx",
+    "name": "Bloons Supermonkey 2",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/smk2_nx",
+    "nroPath": "sdmc:/switch/smk2_nx/smk2_nx.nro"
+  },
+  {
+    "id": "btd5_nx",
+    "name": "Bloons TD 5",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/btd5_nx",
+    "nroPath": "sdmc:/switch/btd5_nx/btd5_nx.nro"
+  },
+  {
+    "id": "blur_nx",
+    "name": "Blur",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/blur-nx",
+    "nroPath": "sdmc:/switch/blur-nx/blur-nx.nro"
+  },
+  {
+    "id": "blur_nx",
+    "name": "Blur (blur-nx)",
+    "repoUrl": "https://github.com/brendongl/blur-nx",
+    "nroPath": "sdmc:/switch/blur-nx/blur-nx.nro"
+  },
+  {
+    "id": "bmherorecomp_nx",
+    "name": "Bomberman Hero",
+    "repoUrl": "https://github.com/simplePsyduck/BMHeroRecomp-NX",
+    "nroPath": "sdmc:/switch/BMHeroRecomp-NX/BMHeroRecomp-NX.nro"
+  },
+  {
+    "id": "bombsquad_nx",
+    "name": "BombSquad",
+    "repoUrl": "https://github.com/aks796/bombsquad_nx",
+    "nroPath": "sdmc:/switch/bombsquad_nx/bombsquad_nx.nro"
+  },
+  {
+    "id": "bouncemasters_nx",
+    "name": "Bouncemasters",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/bouncemasters_nx",
+    "nroPath": "sdmc:/switch/bouncemasters_nx/bouncemasters_nx.nro"
+  },
+  {
+    "id": "broguece",
+    "name": "Brogue: Community Edition",
+    "repoUrl": "https://github.com/capsterx-switch/broguece",
+    "nroPath": "sdmc:/switch/broguece/broguece.nro"
+  },
+  {
+    "id": "pho_anh_hai_switch",
+    "name": "Brother Hai's Pho Restaurant",
+    "repoUrl": "https://github.com/brendongl/pho-anh-hai-switch",
+    "nroPath": "sdmc:/switch/pho-anh-hai-switch/pho-anh-hai-switch.nro"
+  },
+  {
+    "id": "bia2_nx",
+    "name": "Brothers in Arms 2: Global Front HD",
+    "repoUrl": "https://github.com/mzy1996/bia2_nx",
+    "nroPath": "sdmc:/switch/bia2_nx/bia2_nx.nro"
+  },
+  {
+    "id": "brutal_recomp",
+    "name": "Br\u00fctal Legend",
+    "repoUrl": "https://github.com/dtnprt/brutal-recomp",
+    "nroPath": "sdmc:/switch/brutal-recomp/brutal-recomp.nro"
+  },
+  {
+    "id": "buckshot_roulette_nx",
+    "name": "Buckshot Roulette",
+    "repoUrl": "https://github.com/HolyJoey/buckshot-roulette-nx",
+    "nroPath": "sdmc:/switch/buckshot-roulette-nx/buckshot-roulette-nx.nro"
+  },
+  {
+    "id": "buffy_nx",
+    "name": "Buffy the Vampire Slayer",
+    "repoUrl": "https://github.com/FOTLabs/buffy-nx",
+    "nroPath": "sdmc:/switch/buffy-nx/buffy-nx.nro"
+  },
+  {
+    "id": "burgershop_nx",
+    "name": "Burger Shop",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/burgershop_nx",
+    "nroPath": "sdmc:/switch/burgershop_nx/burgershop_nx.nro"
+  },
+  {
+    "id": "burgershop2_nx",
+    "name": "Burger Shop 2",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/burgershop2_nx",
+    "nroPath": "sdmc:/switch/burgershop2_nx/burgershop2_nx.nro"
+  },
+  {
+    "id": "burnout_nx",
+    "name": "Burnout Revenge",
+    "repoUrl": "https://github.com/JediSolar1/burnout-nx",
+    "nroPath": "sdmc:/switch/burnout-nx/burnout-nx.nro"
+  },
+  {
+    "id": "cod_nx",
+    "name": "Call of Duty (2003)",
+    "repoUrl": "https://github.com/cznn999/cod-nx",
+    "nroPath": "sdmc:/switch/cod-nx/cod-nx.nro"
+  },
+  {
+    "id": "cod2_nx",
+    "name": "Call of Duty 2",
+    "repoUrl": "https://github.com/fenndooscar/cod2-nx",
+    "nroPath": "sdmc:/switch/cod2-nx/cod2-nx.nro"
+  },
+  {
+    "id": "recod4",
+    "name": "Call of Duty 4: Modern Warfare",
+    "repoUrl": "https://github.com/DevZer0D4Y/ReCoD4",
+    "nroPath": "sdmc:/switch/ReCoD4/ReCoD4.nro"
+  },
+  {
+    "id": "aw_nx",
+    "name": "Call of Duty: Advanced Warfare",
+    "repoUrl": "https://github.com/yassinsolim/aw-nx",
+    "nroPath": "sdmc:/switch/aw-nx/aw-nx.nro"
+  },
+  {
+    "id": "openblops_nx",
+    "name": "Call of Duty: Black Ops",
+    "repoUrl": "https://github.com/HDErick/OpenBLOPS-NX",
+    "nroPath": "sdmc:/switch/OpenBLOPS-NX/OpenBLOPS-NX.nro"
+  },
+  {
+    "id": "bo1_zombies_enhanced_edition",
+    "name": "Call of Duty: Black Ops (bo1-zombies-enhanced-edition)",
+    "repoUrl": "https://github.com/Thaolia/bo1-zombies-enhanced-edition",
+    "nroPath": "sdmc:/switch/bo1-zombies-enhanced-edition/bo1-zombies-enhanced-edition.nro"
+  },
+  {
+    "id": "bo2_requiem_nx",
+    "name": "Call of Duty: Black Ops II",
+    "repoUrl": "https://github.com/HDErick/BO2-Requiem-NX",
+    "nroPath": "sdmc:/switch/BO2-Requiem-NX/BO2-Requiem-NX.nro"
+  },
+  {
+    "id": "bo2_360_nx",
+    "name": "Call of Duty: Black Ops II (bo2-360-nx)",
+    "repoUrl": "https://github.com/AlvaroEPena/bo2-360-nx",
+    "nroPath": "sdmc:/switch/bo2-360-nx/bo2-360-nx.nro"
+  },
+  {
+    "id": "mw2nx",
+    "name": "Call of Duty: Modern Warfare 2",
+    "repoUrl": "https://github.com/kyokoxdev/mw2nx",
+    "nroPath": "sdmc:/switch/mw2nx/mw2nx.nro"
+  },
+  {
+    "id": "cod6_nx",
+    "name": "Call of Duty: Modern Warfare 2",
+    "repoUrl": "https://github.com/GreenieSparkles/COD6-NX",
+    "nroPath": "sdmc:/switch/COD6-NX/COD6-NX.nro"
+  },
+  {
+    "id": "iw4l_nx",
+    "name": "Call of Duty: Modern Warfare 2",
+    "repoUrl": "https://github.com/kyokoxdev/iw4L-nx",
+    "nroPath": "sdmc:/switch/iw4L-nx/iw4L-nx.nro"
+  },
+  {
+    "id": "mw3_nx",
+    "name": "Call of Duty: Modern Warfare 3",
+    "repoUrl": "https://github.com/BanhMi93P/mw3-nx",
+    "nroPath": "sdmc:/switch/mw3-nx/mw3-nx.nro"
+  },
+  {
+    "id": "mw3nx",
+    "name": "Call of Duty: Modern Warfare 3 (mw3nx)",
+    "repoUrl": "https://github.com/dxmxlxtxxn/mw3nx",
+    "nroPath": "sdmc:/switch/mw3nx/mw3nx.nro"
+  },
+  {
+    "id": "openfodder_switch",
+    "name": "Cannon Fodder",
+    "repoUrl": "https://github.com/keeganatorr/openfodder-switch",
+    "nroPath": "sdmc:/switch/openfodder-switch/openfodder-switch.nro"
+  },
+  {
+    "id": "captainamerica_nx",
+    "name": "Captain America: Super Soldier",
+    "repoUrl": "https://github.com/4evry1/captainamerica-NX",
+    "nroPath": "sdmc:/switch/captainamerica-NX/captainamerica-NX.nro"
+  },
+  {
+    "id": "cars2_nx",
+    "name": "Cars 2",
+    "repoUrl": "https://github.com/Bizzerowasnotavailable/cars2-nx",
+    "nroPath": "sdmc:/switch/cars2-nx/cars2-nx.nro"
+  },
+  {
+    "id": "mickeyanddonaldcollection_nx",
+    "name": "Castle of Illusion Starring Mickey Mouse",
+    "repoUrl": "https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX",
+    "nroPath": "sdmc:/switch/MickeyAndDonaldCollection-NX/MickeyAndDonaldCollection-NX.nro"
+  },
+  {
+    "id": "castleminerz_nx",
+    "name": "CastleMiner Z",
+    "repoUrl": "https://github.com/Bizzerowasnotavailable/castleminerz-nx",
+    "nroPath": "sdmc:/switch/castleminerz-nx/castleminerz-nx.nro"
+  },
+  {
+    "id": "cvrevamped_nx",
+    "name": "Castlevania ReVamped (fan game)",
+    "repoUrl": "https://github.com/bshurikan/cvrevamped_nx",
+    "nroPath": "sdmc:/switch/cvrevamped_nx/cvrevamped_nx.nro"
+  },
+  {
+    "id": "rondo_nx",
+    "name": "Castlevania: Rondo of Blood",
+    "repoUrl": "https://github.com/FurryLilManChild/rondo-nx",
+    "nroPath": "sdmc:/switch/rondo-nx/rondo-nx.nro"
+  },
+  {
+    "id": "castlevania_rebirth_recomp_switch",
+    "name": "Castlevania: The Adventure ReBirth",
+    "repoUrl": "https://github.com/sodasoba1/castlevania-rebirth-recomp-switch",
+    "nroPath": "sdmc:/switch/castlevania-rebirth-recomp-switch/castlevania-rebirth-recomp-switch.nro"
+  },
+  {
+    "id": "cddaforswitch",
+    "name": "Cataclysm: Dark Days Ahead",
+    "repoUrl": "https://github.com/H-Wenfeng/CDDAforSwitch",
+    "nroPath": "sdmc:/switch/CDDAforSwitch/CDDAforSwitch.nro"
+  },
+  {
+    "id": "cho_ren_cha_nx",
+    "name": "Cho Ren Sha 68K",
+    "repoUrl": "https://github.com/sodasoba1/Cho-Ren-Cha-NX",
+    "nroPath": "sdmc:/switch/Cho-Ren-Cha-NX/Cho-Ren-Cha-NX.nro"
+  },
+  {
+    "id": "clanbomber2_nintendo_switch_port",
+    "name": "ClanBomber 2",
+    "repoUrl": "https://github.com/Mayo0x0/Clanbomber2-Nintendo-Switch-Port",
+    "nroPath": "sdmc:/switch/Clanbomber2-Nintendo-Switch-Port/Clanbomber2-Nintendo-Switch-Port.nro"
+  },
+  {
+    "id": "clannad_remake_switch",
+    "name": "CLANNAD",
+    "repoUrl": "https://github.com/niceboat0/CLANNAD-remake-Switch",
+    "nroPath": "sdmc:/switch/CLANNAD-remake-Switch/CLANNAD-remake-Switch.nro"
+  },
+  {
+    "id": "class_of_09_nsw",
+    "name": "Class of '09",
+    "repoUrl": "https://github.com/Arceler0/Class-of-09-NSW",
+    "nroPath": "sdmc:/switch/Class-of-09-NSW/Class-of-09-NSW.nro"
+  },
+  {
+    "id": "switchclassof09",
+    "name": "Class of '09",
+    "repoUrl": "https://github.com/dannyboyjaros/switchclassof09",
+    "nroPath": "sdmc:/switch/switchclassof09/switchclassof09.nro"
+  },
+  {
+    "id": "switchclassof09theflipside",
+    "name": "Class of '09: The Flip Side",
+    "repoUrl": "https://github.com/dannyboyjaros/switchclassof09theflipside",
+    "nroPath": "sdmc:/switch/switchclassof09theflipside/switchclassof09theflipside.nro"
+  },
+  {
+    "id": "switchclassof09thereup",
+    "name": "Class of '09: The Re-Up",
+    "repoUrl": "https://github.com/dannyboyjaros/switchclassof09thereup",
+    "nroPath": "sdmc:/switch/switchclassof09thereup/switchclassof09thereup.nro"
+  },
+  {
+    "id": "classicube",
+    "name": "ClassiCube",
+    "repoUrl": "https://github.com/ClassiCube/ClassiCube",
+    "nroPath": "sdmc:/switch/ClassiCube/ClassiCube.nro"
+  },
+  {
+    "id": "clayjamclassic_nx",
+    "name": "Clay Jam",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/clayjamclassic_nx",
+    "nroPath": "sdmc:/switch/clayjamclassic_nx/clayjamclassic_nx.nro"
+  },
+  {
+    "id": "cloverpit_nx",
+    "name": "CloverPit",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/cloverpit_nx",
+    "nroPath": "sdmc:/switch/cloverpit_nx/cloverpit_nx.nro"
+  },
+  {
+    "id": "colinmcraerally2_0_switch",
+    "name": "Colin McRae Rally 2.0",
+    "repoUrl": "https://github.com/kenowall/ColinMcRaeRally2.0-SWITCH",
+    "nroPath": "sdmc:/switch/ColinMcRaeRally2.0-SWITCH/ColinMcRaeRally2.0-SWITCH.nro"
+  },
+  {
+    "id": "colorsheep_nx",
+    "name": "Color Sheep",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/colorsheep_nx",
+    "nroPath": "sdmc:/switch/colorsheep_nx/colorsheep_nx.nro"
+  },
+  {
+    "id": "ra2_engine_switch",
+    "name": "Command & Conquer: Red Alert 2",
+    "repoUrl": "https://github.com/Thorhax/ra2-engine-switch",
+    "nroPath": "sdmc:/switch/ra2-engine-switch/ra2-engine-switch.nro"
+  },
+  {
+    "id": "contra_rebirth_recomp_switch",
+    "name": "Contra ReBirth",
+    "repoUrl": "https://github.com/sodasoba1/contra-rebirth-recomp-switch",
+    "nroPath": "sdmc:/switch/contra-rebirth-recomp-switch/contra-rebirth-recomp-switch.nro"
+  },
+  {
+    "id": "cosmologyofkyoto_recompiled",
+    "name": "Cosmology of Kyoto",
+    "repoUrl": "https://github.com/seamusduncmcgrath/CosmologyOfKyoto-Recompiled",
+    "nroPath": "sdmc:/switch/CosmologyOfKyoto-Recompiled/CosmologyOfKyoto-Recompiled.nro"
+  },
+  {
+    "id": "cttr_nx",
+    "name": "Crash Tag Team Racing",
+    "repoUrl": "https://github.com/Eladerino/cttr-nx",
+    "nroPath": "sdmc:/switch/cttr-nx/cttr-nx.nro"
+  },
+  {
+    "id": "rensanity",
+    "name": "Crash Twinsanity",
+    "repoUrl": "https://github.com/dampestwriter/reNsanity",
+    "nroPath": "sdmc:/switch/reNsanity/reNsanity.nro"
+  },
+  {
+    "id": "crazytaxy_nx",
+    "name": "Crazy Taxi",
+    "repoUrl": "https://github.com/delsonazevedo/crazytaxy_nx",
+    "nroPath": "sdmc:/switch/crazytaxy_nx/crazytaxy_nx.nro"
+  },
+  {
+    "id": "ctdc_nx",
+    "name": "Crazy Taxi (CTDC-nx)",
+    "repoUrl": "https://github.com/FurryLilManChild/CTDC-nx",
+    "nroPath": "sdmc:/switch/CTDC-nx/CTDC-nx.nro"
+  },
+  {
+    "id": "ct3_nx",
+    "name": "Crazy Taxi 3: High Roller",
+    "repoUrl": "https://github.com/FurryLilManChild/CT3-nx",
+    "nroPath": "sdmc:/switch/CT3-nx/CT3-nx.nro"
+  },
+  {
+    "id": "crimson_skies_hrr_nx",
+    "name": "Crimson Skies: High Road to Revenge",
+    "repoUrl": "https://github.com/falk/crimson-skies-hrr-nx",
+    "nroPath": "sdmc:/switch/crimson-skies-hrr-nx/crimson-skies-hrr-nx.nro"
+  },
+  {
+    "id": "crosscraft",
+    "name": "CrossCraft",
+    "repoUrl": "https://github.com/CrossCraft/CrossCraft",
+    "nroPath": "sdmc:/switch/CrossCraft/CrossCraft.nro"
+  },
+  {
+    "id": "culdcept_nx",
+    "name": "Culdcept Saga",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/culdcept-nx",
+    "nroPath": "sdmc:/switch/culdcept-nx/culdcept-nx.nro"
+  },
+  {
+    "id": "chronicle",
+    "name": "Dark Cloud",
+    "repoUrl": "https://github.com/TheMoonPeople/Chronicle",
+    "nroPath": "sdmc:/switch/Chronicle/Chronicle.nro"
+  },
+  {
+    "id": "chronicletwo_switch_packager",
+    "name": "Dark Cloud 2",
+    "repoUrl": "https://github.com/Vroccolli/ChronicleTwo-Switch-Packager",
+    "nroPath": "sdmc:/switch/ChronicleTwo-Switch-Packager/ChronicleTwo-Switch-Packager.nro"
+  },
+  {
+    "id": "neighbors_dark_riddle",
+    "name": "Dark Riddle",
+    "repoUrl": "https://github.com/DevZer0D4Y/neighbors-dark-riddle",
+    "nroPath": "sdmc:/switch/neighbors-dark-riddle/neighbors-dark-riddle.nro"
+  },
+  {
+    "id": "ds2_switch",
+    "name": "Dark Souls II: Scholar of the First Sin",
+    "repoUrl": "https://github.com/XDASCATX/DS2_switch",
+    "nroPath": "sdmc:/switch/DS2_switch/DS2_switch.nro"
+  },
+  {
+    "id": "ds2_nx",
+    "name": "Dark Souls II: Scholar of the First Sin (ds2-nx)",
+    "repoUrl": "https://github.com/liartes/ds2-nx",
+    "nroPath": "sdmc:/switch/ds2-nx/ds2-nx.nro"
+  },
+  {
+    "id": "majularecomp",
+    "name": "Dark Souls II: Scholar of the First Sin (MajulaRecomp)",
+    "repoUrl": "https://github.com/hazevauks/MajulaRecomp",
+    "nroPath": "sdmc:/switch/MajulaRecomp/MajulaRecomp.nro"
+  },
+  {
+    "id": "datadefense_nx",
+    "name": "Data Defense",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/datadefense_nx",
+    "nroPath": "sdmc:/switch/datadefense_nx/datadefense_nx.nro"
+  },
+  {
+    "id": "di_nx",
+    "name": "Dead Island",
+    "repoUrl": "https://github.com/ramonDias07/DI-nx",
+    "nroPath": "sdmc:/switch/DI-nx/DI-nx.nro"
+  },
+  {
+    "id": "deadpool_nx",
+    "name": "Deadpool",
+    "repoUrl": "https://github.com/BanhMi93P/deadpool-nx",
+    "nroPath": "sdmc:/switch/deadpool-nx/deadpool-nx.nro"
+  },
+  {
+    "id": "drally_s",
+    "name": "Death Rally",
+    "repoUrl": "https://github.com/VLPLAY-Games/dRally_S",
+    "nroPath": "sdmc:/switch/dRally_S/dRally_S.nro"
+  },
+  {
+    "id": "open_death_rally",
+    "name": "Death Rally (open-death-rally)",
+    "repoUrl": "https://github.com/sergiou87/open-death-rally",
+    "nroPath": "sdmc:/switch/open-death-rally/open-death-rally.nro"
+  },
+  {
+    "id": "demonsoulsnx",
+    "name": "Demon's Souls",
+    "repoUrl": "https://github.com/hazevauks/DemonSoulsNX",
+    "nroPath": "sdmc:/switch/DemonSoulsNX/DemonSoulsNX.nro"
+  },
+  {
+    "id": "dsouls_nx",
+    "name": "Demon's Souls",
+    "repoUrl": "https://github.com/plv890/dsouls-nx",
+    "nroPath": "sdmc:/switch/dsouls-nx/dsouls-nx.nro"
+  },
+  {
+    "id": "destinia_nx",
+    "name": "Destinia",
+    "repoUrl": "https://github.com/malinkin-s/destinia-nx",
+    "nroPath": "sdmc:/switch/destinia-nx/destinia-nx.nro"
+  },
+  {
+    "id": "dx_rust_nx",
+    "name": "Deus Ex",
+    "repoUrl": "https://github.com/johnuzoka/dx-rust-nx",
+    "nroPath": "sdmc:/switch/dx-rust-nx/dx-rust-nx.nro"
+  },
+  {
+    "id": "devilmc_nx",
+    "name": "Devil May Cry 4",
+    "repoUrl": "https://github.com/jetstrike94/devilmc-nx",
+    "nroPath": "sdmc:/switch/devilmc-nx/devilmc-nx.nro"
+  },
+  {
+    "id": "dmc4_refrain_switch",
+    "name": "Devil May Cry 4 Refrain",
+    "repoUrl": "https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch",
+    "nroPath": "sdmc:/switch/DMC4-Refrain-Switch/DMC4-Refrain-Switch.nro"
+  },
+  {
+    "id": "damnationx_nx",
+    "name": "Diablo (damnationx-nx)",
+    "repoUrl": "https://github.com/dxmxlxtxxn/damnationx-nx",
+    "nroPath": "sdmc:/switch/damnationx-nx/damnationx-nx.nro"
+  },
+  {
+    "id": "dinorunnx",
+    "name": "DinoRunNX",
+    "repoUrl": "https://github.com/HarryPeach/DinoRunNX",
+    "nroPath": "sdmc:/switch/DinoRunNX/DinoRunNX.nro"
+  },
+  {
+    "id": "dcr_sea_nx",
+    "name": "Disney Crossy Road",
+    "repoUrl": "https://github.com/aks796/dcr_sea_nx",
+    "nroPath": "sdmc:/switch/dcr_sea_nx/dcr_sea_nx.nro"
+  },
+  {
+    "id": "dmc_devil_nx",
+    "name": "DmC: Devil May Cry",
+    "repoUrl": "https://github.com/BanhMi93P/dmc_devil-nx",
+    "nroPath": "sdmc:/switch/dmc_devil-nx/dmc_devil-nx.nro"
+  },
+  {
+    "id": "dkc2recomp_switch",
+    "name": "Donkey Kong Country 2",
+    "repoUrl": "https://github.com/1weell/DKC2Recomp-Switch",
+    "nroPath": "sdmc:/switch/DKC2Recomp-Switch/DKC2Recomp-Switch.nro"
+  },
+  {
+    "id": "dkc2recomp_nx",
+    "name": "Donkey Kong Country 2 (DKC2Recomp-NX)",
+    "repoUrl": "https://github.com/souldbminerr/DKC2Recomp-NX",
+    "nroPath": "sdmc:/switch/DKC2Recomp-NX/DKC2Recomp-NX.nro"
+  },
+  {
+    "id": "downhill_revived",
+    "name": "Downhill Domination",
+    "repoUrl": "https://github.com/marmota94/downhill-revived",
+    "nroPath": "sdmc:/switch/downhill-revived/downhill-revived.nro"
+  },
+  {
+    "id": "drmariomania_nx",
+    "name": "Dr. Mario Mania",
+    "repoUrl": "https://github.com/delsonazevedo/drmariomania_nx",
+    "nroPath": "sdmc:/switch/drmariomania_nx/drmariomania_nx.nro"
+  },
+  {
+    "id": "budokai3_nx",
+    "name": "Dragon Ball Z: Budokai 3 HD",
+    "repoUrl": "https://github.com/ramonDias07/Budokai3-nx",
+    "nroPath": "sdmc:/switch/Budokai3-nx/Budokai3-nx.nro"
+  },
+  {
+    "id": "raging_blast_2_switch",
+    "name": "Dragon Ball: Raging Blast 2",
+    "repoUrl": "https://github.com/brickyup/raging-blast-2-switch",
+    "nroPath": "sdmc:/switch/raging-blast-2-switch/raging-blast-2-switch.nro"
+  },
+  {
+    "id": "dragons_crown_pro_nx",
+    "name": "Dragon's Crown Pro",
+    "repoUrl": "https://github.com/DevCrashDay/dragons-crown-pro-nx",
+    "nroPath": "sdmc:/switch/dragons-crown-pro-nx/dragons-crown-pro-nx.nro"
+  },
+  {
+    "id": "drvsf_nx",
+    "name": "Driver: San Francisco",
+    "repoUrl": "https://github.com/YottaImoto/DRVSF-NX",
+    "nroPath": "sdmc:/switch/DRVSF-NX/DRVSF-NX.nro"
+  },
+  {
+    "id": "dukedashington_nx",
+    "name": "Duke Dashington Remastered",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/dukedashington_nx",
+    "nroPath": "sdmc:/switch/dukedashington_nx/dukedashington_nx.nro"
+  },
+  {
+    "id": "dungeon_defenders_nx",
+    "name": "Dungeon Defenders",
+    "repoUrl": "https://github.com/Zumoly/dungeon-defenders-nx",
+    "nroPath": "sdmc:/switch/dungeon-defenders-nx/dungeon-defenders-nx.nro"
+  },
+  {
+    "id": "dungeonhunter_nx",
+    "name": "Dungeon Hunter",
+    "repoUrl": "https://github.com/iqbalriz/dungeonhunter_nx",
+    "nroPath": "sdmc:/switch/dungeonhunter_nx/dungeonhunter_nx.nro"
+  },
+  {
+    "id": "dungeonhunter2_nx",
+    "name": "Dungeon Hunter 2",
+    "repoUrl": "https://github.com/iqbalriz/dungeonhunter2_nx",
+    "nroPath": "sdmc:/switch/dungeonhunter2_nx/dungeonhunter2_nx.nro"
+  },
+  {
+    "id": "earntodie_nx",
+    "name": "Earn to Die",
+    "repoUrl": "https://github.com/xflipperkast/earntodie_nx",
+    "nroPath": "sdmc:/switch/earntodie_nx/earntodie_nx.nro"
+  },
+  {
+    "id": "earntodie2_nx",
+    "name": "Earn to Die 2",
+    "repoUrl": "https://github.com/xflipperkast/earntodie2_nx",
+    "nroPath": "sdmc:/switch/earntodie2_nx/earntodie2_nx.nro"
+  },
+  {
+    "id": "chaves_kart_nx",
+    "name": "El Chavo Kart",
+    "repoUrl": "https://github.com/FelipheStival/chaves-kart-nx",
+    "nroPath": "sdmc:/switch/chaves-kart-nx/chaves-kart-nx.nro"
+  },
+  {
+    "id": "euphoria_switch",
+    "name": "Euphoria HD",
+    "repoUrl": "https://github.com/syhily/euphoria-switch",
+    "nroPath": "sdmc:/switch/euphoria-switch/euphoria-switch.nro"
+  },
+  {
+    "id": "fzerogx_nx",
+    "name": "F-Zero GX",
+    "repoUrl": "https://github.com/Thaolia/FZeroGX-nx",
+    "nroPath": "sdmc:/switch/FZeroGX-nx/FZeroGX-nx.nro"
+  },
+  {
+    "id": "fear_nx",
+    "name": "F.E.A.R.",
+    "repoUrl": "https://github.com/infriker/fear-nx",
+    "nroPath": "sdmc:/switch/fear-nx/fear-nx.nro"
+  },
+  {
+    "id": "fear2x360_port_switch",
+    "name": "F.E.A.R. 2: Project Origin",
+    "repoUrl": "https://github.com/ipungsx/fear2X360-Port-Switch",
+    "nroPath": "sdmc:/switch/fear2X360-Port-Switch/fear2X360-Port-Switch.nro"
+  },
+  {
+    "id": "fable_2_recomp",
+    "name": "Fable II",
+    "repoUrl": "https://github.com/Ad0ky/Fable-2-Recomp",
+    "nroPath": "sdmc:/switch/Fable-2-Recomp/Fable-2-Recomp.nro"
+  },
+  {
+    "id": "f3nx",
+    "name": "Fallout 3",
+    "repoUrl": "https://github.com/YottaImoto/F3NX",
+    "nroPath": "sdmc:/switch/F3NX/F3NX.nro"
+  },
+  {
+    "id": "fnv_nx",
+    "name": "Fallout: New Vegas",
+    "repoUrl": "https://github.com/CypherNoodle/FNV-NX",
+    "nroPath": "sdmc:/switch/FNV-NX/FNV-NX.nro"
+  },
+  {
+    "id": "f_cry3_nx",
+    "name": "Far Cry 3",
+    "repoUrl": "https://github.com/plv890/F-Cry3-NX",
+    "nroPath": "sdmc:/switch/F-Cry3-NX/F-Cry3-NX.nro"
+  },
+  {
+    "id": "fc4_nx",
+    "name": "Far Cry 4",
+    "repoUrl": "https://github.com/Steammaker212/FC4-NX",
+    "nroPath": "sdmc:/switch/FC4-NX/FC4-NX.nro"
+  },
+  {
+    "id": "fate_seeker_nx",
+    "name": "Fate Seeker",
+    "repoUrl": "https://github.com/BanhMi93P/fate-seeker-nx",
+    "nroPath": "sdmc:/switch/fate-seeker-nx/fate-seeker-nx.nro"
+  },
+  {
+    "id": "fh_nx",
+    "name": "Fear & Hunger",
+    "repoUrl": "https://github.com/r4lix/fh-nx",
+    "nroPath": "sdmc:/switch/fh-nx/fh-nx.nro"
+  },
+  {
+    "id": "fh2_nx",
+    "name": "Fear & Hunger 2: Termina",
+    "repoUrl": "https://github.com/r4lix/fh2-nx",
+    "nroPath": "sdmc:/switch/fh2-nx/fh2-nx.nro"
+  },
+  {
+    "id": "street12_nx",
+    "name": "FIFA Street (2012)",
+    "repoUrl": "https://github.com/JohnJames29/Street12-NX",
+    "nroPath": "sdmc:/switch/Street12-NX/Street12-NX.nro"
+  },
+  {
+    "id": "fightingnx",
+    "name": "Fight Night Champion",
+    "repoUrl": "https://github.com/berio23/FightingNX",
+    "nroPath": "sdmc:/switch/FightingNX/FightingNX.nro"
+  },
+  {
+    "id": "xi_on_3dswitch",
+    "name": "Final Fantasy XI",
+    "repoUrl": "https://github.com/hasanzainul10/xi-on-3dswitch",
+    "nroPath": "sdmc:/switch/xi-on-3dswitch/xi-on-3dswitch.nro"
+  },
+  {
+    "id": "fnxf_xiii",
+    "name": "Final Fantasy XIII",
+    "repoUrl": "https://github.com/recomp-nx/fnxf_xiii",
+    "nroPath": "sdmc:/switch/fnxf_xiii/fnxf_xiii.nro"
+  },
+  {
+    "id": "fnxf_xiii_2",
+    "name": "Final Fantasy XIII-2",
+    "repoUrl": "https://github.com/recomp-nx/fnxf_xiii-2",
+    "nroPath": "sdmc:/switch/fnxf_xiii-2/fnxf_xiii-2.nro"
+  },
+  {
+    "id": "ffxiii_2_nx",
+    "name": "Final Fantasy XIII-2 (FFXIII-2-NX)",
+    "repoUrl": "https://github.com/BlackDes1/FFXIII-2-NX",
+    "nroPath": "sdmc:/switch/FFXIII-2-NX/FFXIII-2-NX.nro"
+  },
+  {
+    "id": "fnia_nx",
+    "name": "Five Nights in Anime v5",
+    "repoUrl": "https://github.com/Bizzerowasnotavailable/fnia-nx",
+    "nroPath": "sdmc:/switch/fnia-nx/fnia-nx.nro"
+  },
+  {
+    "id": "flappy_bird_nx",
+    "name": "Flappy Bird",
+    "repoUrl": "https://github.com/aks796/flappy_bird_nx",
+    "nroPath": "sdmc:/switch/flappy_bird_nx/flappy_bird_nx.nro"
+  },
+  {
+    "id": "flappybirdsfamily_nx",
+    "name": "Flappy Birds Family",
+    "repoUrl": "https://github.com/aks796/flappybirdsfamily_nx",
+    "nroPath": "sdmc:/switch/flappybirdsfamily_nx/flappybirdsfamily_nx.nro"
+  },
+  {
+    "id": "forsaken_nx",
+    "name": "Forsaken",
+    "repoUrl": "https://github.com/lantus/forsaken-nx",
+    "nroPath": "sdmc:/switch/forsaken-nx/forsaken-nx.nro"
+  },
+  {
+    "id": "freekstyle_nx",
+    "name": "Freekstyle",
+    "repoUrl": "https://github.com/AlexMonroy69/Freekstyle-NX",
+    "nroPath": "sdmc:/switch/Freekstyle-NX/Freekstyle-NX.nro"
+  },
+  {
+    "id": "funkin",
+    "name": "Friday Night Funkin', FNF: V-Slice",
+    "repoUrl": "https://github.com/leleletus/Funkin",
+    "nroPath": "sdmc:/switch/Funkin/Funkin.nro"
+  },
+  {
+    "id": "switch_funkin",
+    "name": "Friday Night Funkin', Switch Funkin'",
+    "repoUrl": "https://github.com/Slushi-Github/Switch-Funkin",
+    "nroPath": "sdmc:/switch/Switch-Funkin/Switch-Funkin.nro"
+  },
+  {
+    "id": "fasterthanlight_nx",
+    "name": "FTL: Faster Than Light (FasterThanLight-nx)",
+    "repoUrl": "https://github.com/Thaolia/FasterThanLight-nx",
+    "nroPath": "sdmc:/switch/FasterThanLight-nx/FasterThanLight-nx.nro"
+  },
+  {
+    "id": "futurama_nx",
+    "name": "Futurama",
+    "repoUrl": "https://github.com/marmota94/futurama_nx",
+    "nroPath": "sdmc:/switch/futurama_nx/futurama_nx.nro"
+  },
+  {
+    "id": "fuzionfrenzy_nx",
+    "name": "Fuzion Frenzy",
+    "repoUrl": "https://github.com/brendongl/fuzionfrenzy-nx",
+    "nroPath": "sdmc:/switch/fuzionfrenzy-nx/fuzionfrenzy-nx.nro"
+  },
+  {
+    "id": "galaxian_nx",
+    "name": "Galaxy on Fire 3D",
+    "repoUrl": "https://github.com/artslay/galaxian_nx",
+    "nroPath": "sdmc:/switch/galaxian_nx/galaxian_nx.nro"
+  },
+  {
+    "id": "gambonanza_nx",
+    "name": "Gambonanza",
+    "repoUrl": "https://github.com/lucarchives/Gambonanza-NX",
+    "nroPath": "sdmc:/switch/Gambonanza-NX/Gambonanza-NX.nro"
+  },
+  {
+    "id": "gangstarmiami_nx",
+    "name": "Gangstar: Miami Vindication",
+    "repoUrl": "https://github.com/iqbalriz/gangstarmiami_nx",
+    "nroPath": "sdmc:/switch/gangstarmiami_nx/gangstarmiami_nx.nro"
+  },
+  {
+    "id": "gmod_nx",
+    "name": "Garry's Mod",
+    "repoUrl": "https://github.com/qq541885/gmod-nx",
+    "nroPath": "sdmc:/switch/gmod-nx/gmod-nx.nro"
+  },
+  {
+    "id": "gears_nx",
+    "name": "Gears of War",
+    "repoUrl": "https://github.com/StevensND/Gears-NX",
+    "nroPath": "sdmc:/switch/Gears-NX/Gears-NX.nro"
+  },
+  {
+    "id": "genshinimpact_nx",
+    "name": "Genshin Impact",
+    "repoUrl": "https://github.com/BanhMi93P/genshinimpact_nx",
+    "nroPath": "sdmc:/switch/genshinimpact_nx/genshinimpact_nx.nro"
+  },
+  {
+    "id": "gizmoduck_nx_modern",
+    "name": "Gizmoduck",
+    "repoUrl": "https://github.com/Thorhax/Gizmoduck-NX-Modern",
+    "nroPath": "sdmc:/switch/Gizmoduck-NX-Modern/Gizmoduck-NX-Modern.nro"
+  },
+  {
+    "id": "gow_collection_nx",
+    "name": "God of War",
+    "repoUrl": "https://github.com/gerisson1996/gow-collection-nx",
+    "nroPath": "sdmc:/switch/gow-collection-nx/gow-collection-nx.nro"
+  },
+  {
+    "id": "god_of_war_switch",
+    "name": "God of War (God-Of-War-Switch)",
+    "repoUrl": "https://github.com/zqzhuhai-commits/God-Of-War-Switch",
+    "nroPath": "sdmc:/switch/God-Of-War-Switch/God-Of-War-Switch.nro"
+  },
+  {
+    "id": "gow3_nx",
+    "name": "God of War III",
+    "repoUrl": "https://github.com/tbittech/gow3-nx",
+    "nroPath": "sdmc:/switch/gow3-nx/gow3-nx.nro"
+  },
+  {
+    "id": "gow_betrayal_nx",
+    "name": "God of War: Betrayal",
+    "repoUrl": "https://github.com/harrysof/gow-betrayal-nx",
+    "nroPath": "sdmc:/switch/gow-betrayal-nx/gow-betrayal-nx.nro"
+  },
+  {
+    "id": "project_dam_nx",
+    "name": "GoldenEye 007",
+    "repoUrl": "https://github.com/christphe/project-dam-nx",
+    "nroPath": "sdmc:/switch/project-dam-nx/project-dam-nx.nro"
+  },
+  {
+    "id": "gradius_rebirth_recomp",
+    "name": "Gradius ReBirth",
+    "repoUrl": "https://github.com/sodasoba1/gradius-rebirth-recomp",
+    "nroPath": "sdmc:/switch/gradius-rebirth-recomp/gradius-rebirth-recomp.nro"
+  },
+  {
+    "id": "gt3_revisited_switch",
+    "name": "Gran Turismo 3: A-Spec",
+    "repoUrl": "https://github.com/tomplayer07/GT3-revisited-switch",
+    "nroPath": "sdmc:/switch/GT3-revisited-switch/GT3-revisited-switch.nro"
+  },
+  {
+    "id": "gt4_revisited",
+    "name": "Gran Turismo 4",
+    "repoUrl": "https://github.com/MicleaChristian/GT4-revisited",
+    "nroPath": "sdmc:/switch/GT4-revisited/GT4-revisited.nro"
+  },
+  {
+    "id": "gta3_nx",
+    "name": "Grand Theft Auto III",
+    "repoUrl": "https://github.com/mariob0y/gta3-nx",
+    "nroPath": "sdmc:/switch/gta3-nx/gta3-nx.nro"
+  },
+  {
+    "id": "grand_theft_auto_iv_episodes_from_liberty_city_native_port_nintendo_switch",
+    "name": "Grand Theft Auto: Episodes From Liberty City",
+    "repoUrl": "https://github.com/kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch",
+    "nroPath": "sdmc:/switch/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch.nro"
+  },
+  {
+    "id": "carlnx",
+    "name": "Grand Theft Auto: San Andreas (CarlNX)",
+    "repoUrl": "https://github.com/Holymagi/CarlNX",
+    "nroPath": "sdmc:/switch/CarlNX/CarlNX.nro"
+  },
+  {
+    "id": "vcsnx",
+    "name": "Grand Theft Auto: Vice City Stories",
+    "repoUrl": "https://github.com/fsalamancar/VCSNX",
+    "nroPath": "sdmc:/switch/VCSNX/VCSNX.nro"
+  },
+  {
+    "id": "granny_nx",
+    "name": "Granny",
+    "repoUrl": "https://github.com/xflipperkast/granny_nx",
+    "nroPath": "sdmc:/switch/granny_nx/granny_nx.nro"
+  },
+  {
+    "id": "granny3_nx",
+    "name": "Granny 3",
+    "repoUrl": "https://github.com/xflipperkast/granny3_nx",
+    "nroPath": "sdmc:/switch/granny3_nx/granny3_nx.nro"
+  },
+  {
+    "id": "granny2_nx",
+    "name": "Granny: Chapter Two",
+    "repoUrl": "https://github.com/xflipperkast/granny2_nx",
+    "nroPath": "sdmc:/switch/granny2_nx/granny2_nx.nro"
+  },
+  {
+    "id": "gravity_defied_nx",
+    "name": "Gravity Defied",
+    "repoUrl": "https://github.com/The1Day/gravity-defied-nx",
+    "nroPath": "sdmc:/switch/gravity-defied-nx/gravity-defied-nx.nro"
+  },
+  {
+    "id": "nx_gravityrush",
+    "name": "Gravity Rush",
+    "repoUrl": "https://github.com/Electr0Whale/nx-gravityrush",
+    "nroPath": "sdmc:/switch/nx-gravityrush/nx-gravityrush.nro"
+  },
+  {
+    "id": "grand_theft_auto_iv_native_port_nintendo_switch",
+    "name": "GTA IV",
+    "repoUrl": "https://github.com/kabba536/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch",
+    "nroPath": "sdmc:/switch/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch/Grand-Theft-Auto-IV-Native-Port-Nintendo-Switch.nro"
+  },
+  {
+    "id": "ps2_iso_switch_port",
+    "name": "Guitar Hero II",
+    "repoUrl": "https://github.com/Memphyz/ps2-iso-switch-port",
+    "nroPath": "sdmc:/switch/ps2-iso-switch-port/ps2-iso-switch-port.nro"
+  },
+  {
+    "id": "gh3_nx",
+    "name": "Guitar Hero III: Legends of Rock",
+    "repoUrl": "https://github.com/guillermedev75/gh3-nx",
+    "nroPath": "sdmc:/switch/gh3-nx/gh3-nx.nro"
+  },
+  {
+    "id": "guwange_nx",
+    "name": "Guwange",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/guwange-nx",
+    "nroPath": "sdmc:/switch/guwange-nx/guwange-nx.nro"
+  },
+  {
+    "id": "xash3d_switch",
+    "name": "Half-Life",
+    "repoUrl": "https://github.com/legofan623/xash3d-switch",
+    "nroPath": "sdmc:/switch/xash3d-switch/xash3d-switch.nro"
+  },
+  {
+    "id": "h2nx",
+    "name": "Halo 2",
+    "repoUrl": "https://github.com/dukeflywalker/h2nx",
+    "nroPath": "sdmc:/switch/h2nx/h2nx.nro"
+  },
+  {
+    "id": "haloreach_nx",
+    "name": "Halo: Reach",
+    "repoUrl": "https://github.com/Boss-Shifu/haloreach-nx",
+    "nroPath": "sdmc:/switch/haloreach-nx/haloreach-nx.nro"
+  },
+  {
+    "id": "handkerchief2000_nx",
+    "name": "Handkerchief 2000",
+    "repoUrl": "https://github.com/lsyymmilo/Handkerchief2000-NX",
+    "nroPath": "sdmc:/switch/Handkerchief2000-NX/Handkerchief2000-NX.nro"
+  },
+  {
+    "id": "happywheels_nx",
+    "name": "Happy Wheels",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/happywheels_nx",
+    "nroPath": "sdmc:/switch/happywheels_nx/happywheels_nx.nro"
+  },
+  {
+    "id": "hp2_switch",
+    "name": "Harry Potter and the Chamber of Secrets",
+    "repoUrl": "https://github.com/the-deshpande/hp2_switch",
+    "nroPath": "sdmc:/switch/hp2_switch/hp2_switch.nro"
+  },
+  {
+    "id": "harrypotter3nx",
+    "name": "Harry Potter and the Prisoner of Azkaban",
+    "repoUrl": "https://github.com/Ananasiy/HarryPotter3NX",
+    "nroPath": "sdmc:/switch/HarryPotter3NX/HarryPotter3NX.nro"
+  },
+  {
+    "id": "hmmmgc_nx",
+    "name": "Harvest Moon: Magical Melody",
+    "repoUrl": "https://github.com/zxkzxx/HMMMGC-NX",
+    "nroPath": "sdmc:/switch/HMMMGC-NX/HMMMGC-NX.nro"
+  },
+  {
+    "id": "heartstar_nx",
+    "name": "Heart Star",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/heartstar_nx",
+    "nroPath": "sdmc:/switch/heartstar_nx/heartstar_nx.nro"
+  },
+  {
+    "id": "heroofsparta_nx",
+    "name": "Hero of Sparta",
+    "repoUrl": "https://github.com/iqbalriz/heroofsparta_nx",
+    "nroPath": "sdmc:/switch/heroofsparta_nx/heroofsparta_nx.nro"
+  },
+  {
+    "id": "heros_adventure_nx",
+    "name": "Hero's Adventure",
+    "repoUrl": "https://github.com/BanhMi93P/heros-adventure-nx",
+    "nroPath": "sdmc:/switch/heros-adventure-nx/heros-adventure-nx.nro"
+  },
+  {
+    "id": "heroes_lore_wind_of_soltia_recomp",
+    "name": "Heroes Lore",
+    "repoUrl": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
+    "nroPath": "sdmc:/switch/Heroes-Lore-Wind-Of-Soltia-Recomp/Heroes-Lore-Wind-Of-Soltia-Recomp.nro"
+  },
+  {
+    "id": "heroes_lore_decomp",
+    "name": "Heroes Lore (heroes_lore_decomp)",
+    "repoUrl": "https://github.com/Dima353/heroes_lore_decomp",
+    "nroPath": "sdmc:/switch/heroes_lore_decomp/heroes_lore_decomp.nro"
+  },
+  {
+    "id": "heroes_lore_2_the_knight_of_frozen_sea_recomp",
+    "name": "Heroes Lore 2: The Knight of Frozen Sea",
+    "repoUrl": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+    "nroPath": "sdmc:/switch/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp.nro"
+  },
+  {
+    "id": "heroes_lore_3_stigmata_of_gaia",
+    "name": "Heroes Lore 3: Stigmata of Gaia",
+    "repoUrl": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia",
+    "nroPath": "sdmc:/switch/Heroes-Lore-3-Stigmata-of-Gaia/Heroes-Lore-3-Stigmata-of-Gaia.nro"
+  },
+  {
+    "id": "heroes_lore_5_covenant_of_darkness_recomp",
+    "name": "Heroes Lore 5: Covenant of Darkness",
+    "repoUrl": "https://github.com/davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
+    "nroPath": "sdmc:/switch/Heroes-Lore-5-Covenant-of-Darkness-Recomp/Heroes-Lore-5-Covenant-of-Darkness-Recomp.nro"
+  },
+  {
+    "id": "heroes_lore_zero_recomp",
+    "name": "Heroes Lore: Zero",
+    "repoUrl": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp",
+    "nroPath": "sdmc:/switch/Heroes-Lore-Zero-Recomp/Heroes-Lore-Zero-Recomp.nro"
+  },
+  {
+    "id": "rehomm4",
+    "name": "Heroes of Might and Magic IV",
+    "repoUrl": "https://github.com/evilHazzarD/ReHoMM4",
+    "nroPath": "sdmc:/switch/ReHoMM4/ReHoMM4.nro"
+  },
+  {
+    "id": "heroes5_switch",
+    "name": "Heroes of Might and Magic V",
+    "repoUrl": "https://github.com/davidka2261-ai/heroes5-switch",
+    "nroPath": "sdmc:/switch/heroes5-switch/heroes5-switch.nro"
+  },
+  {
+    "id": "hexen2nx",
+    "name": "Hexen II",
+    "repoUrl": "https://github.com/hazevauks/HeXen2NX",
+    "nroPath": "sdmc:/switch/HeXen2NX/HeXen2NX.nro"
+  },
+  {
+    "id": "hexic2_nx",
+    "name": "Hexic 2",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/hexic2-nx",
+    "nroPath": "sdmc:/switch/hexic2-nx/hexic2-nx.nro"
+  },
+  {
+    "id": "hexichd_nx",
+    "name": "Hexic HD",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/hexichd-nx",
+    "nroPath": "sdmc:/switch/hexichd-nx/hexichd-nx.nro"
+  },
+  {
+    "id": "hogs_of_war_switch",
+    "name": "Hogs of War",
+    "repoUrl": "https://github.com/rashevskyv/hogs-of-war-switch",
+    "nroPath": "sdmc:/switch/hogs-of-war-switch/hogs-of-war-switch.nro"
+  },
+  {
+    "id": "hmd_nx",
+    "name": "How Many Dudes?",
+    "repoUrl": "https://github.com/boraeskicioglu/hmd_nx",
+    "nroPath": "sdmc:/switch/hmd_nx/hmd_nx.nro"
+  },
+  {
+    "id": "humbug_nx",
+    "name": "Humbug",
+    "repoUrl": "https://github.com/Zumoly/Humbug-NX",
+    "nroPath": "sdmc:/switch/Humbug-NX/Humbug-NX.nro"
+  },
+  {
+    "id": "hcl_switch",
+    "name": "Hydra Castle Labyrinth",
+    "repoUrl": "https://github.com/Rinnegatamante/HCL-Switch",
+    "nroPath": "sdmc:/switch/HCL-Switch/HCL-Switch.nro"
+  },
+  {
+    "id": "hydro_thunder_nx",
+    "name": "Hydro Thunder Hurricane",
+    "repoUrl": "https://github.com/falk/hydro-thunder-nx",
+    "nroPath": "sdmc:/switch/hydro-thunder-nx/hydro-thunder-nx.nro"
+  },
+  {
+    "id": "iamfish_recomp",
+    "name": "I Am Fish",
+    "repoUrl": "https://github.com/samuelcaldas/iamfish-recomp",
+    "nroPath": "sdmc:/switch/iamfish-recomp/iamfish-recomp.nro"
+  },
+  {
+    "id": "iceage2_sw",
+    "name": "Ice Age 2: The Meltdown",
+    "repoUrl": "https://github.com/Meluxz/iceage2-sw",
+    "nroPath": "sdmc:/switch/iceage2-sw/iceage2-sw.nro"
+  },
+  {
+    "id": "ilomilo_nx",
+    "name": "ilomilo",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
+    "nroPath": "sdmc:/switch/ilomilo-nx/ilomilo-nx.nro"
+  },
+  {
+    "id": "itc_nx",
+    "name": "Import Tuner Challenge",
+    "repoUrl": "https://github.com/EN07Z/itc-nx",
+    "nroPath": "sdmc:/switch/itc-nx/itc-nx.nro"
+  },
+  {
+    "id": "injustice_nx",
+    "name": "Injustice: Gods Among Us",
+    "repoUrl": "https://github.com/FelipheStival/injustice-nx",
+    "nroPath": "sdmc:/switch/injustice-nx/injustice-nx.nro"
+  },
+  {
+    "id": "insaniquarium_nx",
+    "name": "Insaniquarium",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/insaniquarium_nx",
+    "nroPath": "sdmc:/switch/insaniquarium_nx/insaniquarium_nx.nro"
+  },
+  {
+    "id": "ironman2_nx",
+    "name": "Iron Man 2",
+    "repoUrl": "https://github.com/mzy1996/IronMan2_nx",
+    "nroPath": "sdmc:/switch/IronMan2_nx/IronMan2_nx.nro"
+  },
+  {
+    "id": "rechan_switch",
+    "name": "Jackie Chan Stuntmaster",
+    "repoUrl": "https://github.com/CostelaCNX/ReChan-Switch",
+    "nroPath": "sdmc:/switch/ReChan-Switch/ReChan-Switch.nro"
+  },
+  {
+    "id": "avatar_nx",
+    "name": "James Cameron's Avatar",
+    "repoUrl": "https://github.com/iqbalriz/avatar_nx",
+    "nroPath": "sdmc:/switch/avatar_nx/avatar_nx.nro"
+  },
+  {
+    "id": "jetforcegemini_nx",
+    "name": "Jet Force Gemini",
+    "repoUrl": "https://github.com/guiwege/jetforcegemini-nx",
+    "nroPath": "sdmc:/switch/jetforcegemini-nx/jetforcegemini-nx.nro"
+  },
+  {
+    "id": "jsrf_nx",
+    "name": "Jet Set Radio Future",
+    "repoUrl": "https://github.com/skeammer/jsrf-nx",
+    "nroPath": "sdmc:/switch/jsrf-nx/jsrf-nx.nro"
+  },
+  {
+    "id": "jsrf_encore_nx",
+    "name": "Jet Set Radio Future Encore",
+    "repoUrl": "https://github.com/Eladerino/jsrf-encore-nx",
+    "nroPath": "sdmc:/switch/jsrf-encore-nx/jsrf-encore-nx.nro"
+  },
+  {
+    "id": "jc2nx",
+    "name": "Just Cause 2",
+    "repoUrl": "https://github.com/Vasin228/jc2nx",
+    "nroPath": "sdmc:/switch/jc2nx/jc2nx.nro"
+  },
+  {
+    "id": "kameo_nx",
+    "name": "Kameo: Elements of Power",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/kameo-nx",
+    "nroPath": "sdmc:/switch/kameo-nx/kameo-nx.nro"
+  },
+  {
+    "id": "kanelynch_nx",
+    "name": "Kane & Lynch: Dead Men",
+    "repoUrl": "https://github.com/iqbalriz/kanelynch-nx",
+    "nroPath": "sdmc:/switch/kanelynch-nx/kanelynch-nx.nro"
+  },
+  {
+    "id": "ketsui_nx",
+    "name": "Ketsui: Kizuna Jigoku Tachi Extra",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/ketsui-nx",
+    "nroPath": "sdmc:/switch/ketsui-nx/ketsui-nx.nro"
+  },
+  {
+    "id": "uprisingrecompiled",
+    "name": "Kid Icarus: Uprising",
+    "repoUrl": "https://github.com/Angle-Brackets/UprisingRecompiled",
+    "nroPath": "sdmc:/switch/UprisingRecompiled/UprisingRecompiled.nro"
+  },
+  {
+    "id": "killerbean_nx",
+    "name": "Killer Bean Unleashed",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/killerbean_nx",
+    "nroPath": "sdmc:/switch/killerbean_nx/killerbean_nx.nro"
+  },
+  {
+    "id": "kh358_nx",
+    "name": "Kingdom Hearts 358/2 Days",
+    "repoUrl": "https://github.com/fildicio/kh358-nx",
+    "nroPath": "sdmc:/switch/kh358-nx/kh358-nx.nro"
+  },
+  {
+    "id": "mass_attack_nx",
+    "name": "Kirby Mass Attack",
+    "repoUrl": "https://github.com/xflipperkast/mass-attack-nx",
+    "nroPath": "sdmc:/switch/mass-attack-nx/mass-attack-nx.nro"
+  },
+  {
+    "id": "chaotixrecompiled",
+    "name": "Knuckles' Chaotix",
+    "repoUrl": "https://github.com/Thorhax/ChaotixRecompiled",
+    "nroPath": "sdmc:/switch/ChaotixRecompiled/ChaotixRecompiled.nro"
+  },
+  {
+    "id": "kung_fu_chaos_switchport",
+    "name": "Kung Fu Chaos",
+    "repoUrl": "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort",
+    "nroPath": "sdmc:/switch/Kung-Fu-Chaos-SwitchPort/Kung-Fu-Chaos-SwitchPort.nro"
+  },
+  {
+    "id": "labyrinth2_nx",
+    "name": "Labyrinth 2",
+    "repoUrl": "https://github.com/aks796/labyrinth2_nx",
+    "nroPath": "sdmc:/switch/labyrinth2_nx/labyrinth2_nx.nro"
+  },
+  {
+    "id": "lego_batman2_nx",
+    "name": "LEGO Batman 2: DC Super Heroes",
+    "repoUrl": "https://github.com/derzhivkurse/lego-batman2-nx",
+    "nroPath": "sdmc:/switch/lego-batman2-nx/lego-batman2-nx.nro"
+  },
+  {
+    "id": "legobatman_recomp",
+    "name": "LEGO Batman: The Videogame",
+    "repoUrl": "https://github.com/surblazer/legobatman-recomp",
+    "nroPath": "sdmc:/switch/legobatman-recomp/legobatman-recomp.nro"
+  },
+  {
+    "id": "lego_pirates_nx",
+    "name": "LEGO Pirates of the Caribbean",
+    "repoUrl": "https://github.com/derzhivkurse/lego-pirates-nx",
+    "nroPath": "sdmc:/switch/lego-pirates-nx/lego-pirates-nx.nro"
+  },
+  {
+    "id": "lswtcs_nx",
+    "name": "LEGO Star Wars: The Complete Saga",
+    "repoUrl": "https://github.com/lswtcs-nx/lswtcs-nx",
+    "nroPath": "sdmc:/switch/lswtcs-nx/lswtcs-nx.nro"
+  },
+  {
+    "id": "hobbit_nx",
+    "name": "LEGO The Hobbit",
+    "repoUrl": "https://github.com/LaLemniscata/hobbit-nx",
+    "nroPath": "sdmc:/switch/hobbit-nx/hobbit-nx.nro"
+  },
+  {
+    "id": "lego_lord_of_the_rings_nx",
+    "name": "LEGO The Lord of the Rings",
+    "repoUrl": "https://github.com/g-brrzzn/lego-lord-of-the-rings-nx",
+    "nroPath": "sdmc:/switch/lego-lord-of-the-rings-nx/lego-lord-of-the-rings-nx.nro"
+  },
+  {
+    "id": "lummm_nx",
+    "name": "Level UP: Mario's Minigames Mayhem",
+    "repoUrl": "https://github.com/aks796/lummm_nx",
+    "nroPath": "sdmc:/switch/lummm_nx/lummm_nx.nro"
+  },
+  {
+    "id": "lp2_nx",
+    "name": "Lost Planet 2",
+    "repoUrl": "https://github.com/ramonDias07/LP2-nx",
+    "nroPath": "sdmc:/switch/LP2-nx/LP2-nx.nro"
+  },
+  {
+    "id": "lp3_nx",
+    "name": "Lost Planet 3",
+    "repoUrl": "https://github.com/ramonDias07/LP3-nx",
+    "nroPath": "sdmc:/switch/LP3-nx/LP3-nx.nro"
+  },
+  {
+    "id": "luanti_nx",
+    "name": "Luanti",
+    "repoUrl": "https://github.com/adumah/Luanti-NX",
+    "nroPath": "sdmc:/switch/Luanti-NX/Luanti-NX.nro"
+  },
+  {
+    "id": "me2a_nx",
+    "name": "Madagascar: Escape 2 Africa",
+    "repoUrl": "https://github.com/JohnJames29/ME2A-NX",
+    "nroPath": "sdmc:/switch/ME2A-NX/ME2A-NX.nro"
+  },
+  {
+    "id": "mafia_city_of_lost_heaven_switch_port",
+    "name": "Mafia: The City of Lost Heaven",
+    "repoUrl": "https://github.com/csskillbad/Mafia-City-of-Lost-Heaven-Switch-Port",
+    "nroPath": "sdmc:/switch/Mafia-City-of-Lost-Heaven-Switch-Port/Mafia-City-of-Lost-Heaven-Switch-Port.nro"
+  },
+  {
+    "id": "m09_nx",
+    "name": "Magic: The Gathering, Duels of the Planeswalkers",
+    "repoUrl": "https://github.com/IgnacioLeivaP/m09-nx",
+    "nroPath": "sdmc:/switch/m09-nx/m09-nx.nro"
+  },
+  {
+    "id": "m12_nx",
+    "name": "Magic: The Gathering, Duels of the Planeswalkers 2012",
+    "repoUrl": "https://github.com/IgnacioLeivaP/m12-nx",
+    "nroPath": "sdmc:/switch/m12-nx/m12-nx.nro"
+  },
+  {
+    "id": "m13_nx",
+    "name": "Magic: The Gathering, Duels of the Planeswalkers 2013",
+    "repoUrl": "https://github.com/IgnacioLeivaP/m13-nx",
+    "nroPath": "sdmc:/switch/m13-nx/m13-nx.nro"
+  },
+  {
+    "id": "m14_nx",
+    "name": "Magic: The Gathering, Duels of the Planeswalkers 2014",
+    "repoUrl": "https://github.com/IgnacioLeivaP/m14-nx",
+    "nroPath": "sdmc:/switch/m14-nx/m14-nx.nro"
+  },
+  {
+    "id": "m15_nx",
+    "name": "Magic: The Gathering, Duels of the Planeswalkers 2015",
+    "repoUrl": "https://github.com/IgnacioLeivaP/m15-nx",
+    "nroPath": "sdmc:/switch/m15-nx/m15-nx.nro"
+  },
+  {
+    "id": "magicalquesttrilogy_nx",
+    "name": "Magical Quest Trilogy (Disney's)",
+    "repoUrl": "https://github.com/simplePsyduck/MagicalQuestTrilogy-NX",
+    "nroPath": "sdmc:/switch/MagicalQuestTrilogy-NX/MagicalQuestTrilogy-NX.nro"
+  },
+  {
+    "id": "majistic_nx",
+    "name": "Majin and the Forsaken Kingdom",
+    "repoUrl": "https://github.com/kelvynzucco/majistic-nx",
+    "nroPath": "sdmc:/switch/majistic-nx/majistic-nx.nro"
+  },
+  {
+    "id": "manhunt1_nx",
+    "name": "Manhunt",
+    "repoUrl": "https://github.com/marmota94/manhunt1_nx",
+    "nroPath": "sdmc:/switch/manhunt1_nx/manhunt1_nx.nro"
+  },
+  {
+    "id": "manhunt1_nx",
+    "name": "Manhunt",
+    "repoUrl": "https://github.com/baezahuertaelias/manhunt1_nx",
+    "nroPath": "sdmc:/switch/manhunt1_nx/manhunt1_nx.nro"
+  },
+  {
+    "id": "alephone_switch",
+    "name": "Marathon",
+    "repoUrl": "https://github.com/dguenther/alephone-switch",
+    "nroPath": "sdmc:/switch/alephone-switch/alephone-switch.nro"
+  },
+  {
+    "id": "mbhaxe_switch",
+    "name": "Marble Blast Collection",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/MBHaxe-Switch",
+    "nroPath": "sdmc:/switch/MBHaxe-Switch/MBHaxe-Switch.nro"
+  },
+  {
+    "id": "mari0_switch",
+    "name": "Mari0",
+    "repoUrl": "https://github.com/delsonazevedo/mari0-switch",
+    "nroPath": "sdmc:/switch/mari0-switch/mari0-switch.nro"
+  },
+  {
+    "id": "spaghettikart",
+    "name": "Mario Kart 64, SpaghettiKart",
+    "repoUrl": "https://github.com/HarbourMasters/SpaghettiKart",
+    "nroPath": "sdmc:/switch/SpaghettiKart/SpaghettiKart.nro"
+  },
+  {
+    "id": "mkds_re_nx",
+    "name": "Mario Kart DS",
+    "repoUrl": "https://github.com/xflipperkast/MKDS_RE_NX",
+    "nroPath": "sdmc:/switch/MKDS_RE_NX/MKDS_RE_NX.nro"
+  },
+  {
+    "id": "mksc_nx",
+    "name": "Mario Kart: Super Circuit",
+    "repoUrl": "https://github.com/Niecks90/mksc-nx",
+    "nroPath": "sdmc:/switch/mksc-nx/mksc-nx.nro"
+  },
+  {
+    "id": "partyboard_nx",
+    "name": "Mario Party 4",
+    "repoUrl": "https://github.com/Yirr777/PartyBoard-NX",
+    "nroPath": "sdmc:/switch/PartyBoard-NX/PartyBoard-NX.nro"
+  },
+  {
+    "id": "mvlo_nx",
+    "name": "Mario vs. Luigi Online",
+    "repoUrl": "https://github.com/Jonathan8520/mvlo-nx",
+    "nroPath": "sdmc:/switch/mvlo-nx/mvlo-nx.nro"
+  },
+  {
+    "id": "mua_nx",
+    "name": "Marvel: Ultimate Alliance (Gold Edition)",
+    "repoUrl": "https://github.com/FurryLilManChild/MUA-nx",
+    "nroPath": "sdmc:/switch/MUA-nx/MUA-nx.nro"
+  },
+  {
+    "id": "mua2_nx",
+    "name": "Marvel: Ultimate Alliance 2",
+    "repoUrl": "https://github.com/FurryLilManChild/MUA2-nx",
+    "nroPath": "sdmc:/switch/MUA2-nx/MUA2-nx.nro"
+  },
+  {
+    "id": "lazarus",
+    "name": "Mass Effect 2",
+    "repoUrl": "https://github.com/VibePorter/Lazarus",
+    "nroPath": "sdmc:/switch/Lazarus/Lazarus.nro"
+  },
+  {
+    "id": "palaven",
+    "name": "Mass Effect 3",
+    "repoUrl": "https://github.com/VibePorter/Palaven",
+    "nroPath": "sdmc:/switch/Palaven/Palaven.nro"
+  },
+  {
+    "id": "max_nx_v2_1_131",
+    "name": "Max Payne (Max Payne Mobile)",
+    "repoUrl": "https://github.com/NaGaa95/max_nx_v2.1.131",
+    "nroPath": "sdmc:/switch/max_nx_v2.1.131/max_nx_v2.1.131.nro"
+  },
+  {
+    "id": "maxpayne2_nx",
+    "name": "Max Payne (Max Payne Mobile) (maxpayne2_nx)",
+    "repoUrl": "https://github.com/AshrafHanyy/maxpayne2_nx",
+    "nroPath": "sdmc:/switch/maxpayne2_nx/maxpayne2_nx.nro"
+  },
+  {
+    "id": "mpayne2_nx",
+    "name": "Max Payne 2: The Fall of Max Payne",
+    "repoUrl": "https://github.com/maafeu/MPayne2-nx",
+    "nroPath": "sdmc:/switch/MPayne2-nx/MPayne2-nx.nro"
+  },
+  {
+    "id": "medabots_nx",
+    "name": "Medabots: Rokusho / Metabee Version",
+    "repoUrl": "https://github.com/Niecks90/medabots-nx",
+    "nroPath": "sdmc:/switch/medabots-nx/medabots-nx.nro"
+  },
+  {
+    "id": "megamangg_nx",
+    "name": "Mega Man Regeared Up",
+    "repoUrl": "https://github.com/slashieeee/megamangg_nx",
+    "nroPath": "sdmc:/switch/megamangg_nx/megamangg_nx.nro"
+  },
+  {
+    "id": "mega_man_w_switch_homebrew",
+    "name": "Mega Man W",
+    "repoUrl": "https://github.com/Vroccolli/mega-man-w-switch-homebrew",
+    "nroPath": "sdmc:/switch/mega-man-w-switch-homebrew/mega-man-w-switch-homebrew.nro"
+  },
+  {
+    "id": "xdive_nx",
+    "name": "Mega Man X DiVE Offline",
+    "repoUrl": "https://github.com/NaGaa95/xdive_nx",
+    "nroPath": "sdmc:/switch/xdive_nx/xdive_nx.nro"
+  },
+  {
+    "id": "megabonk_nx",
+    "name": "Megabonk",
+    "repoUrl": "https://github.com/BanhMi93P/megabonk-nx",
+    "nroPath": "sdmc:/switch/megabonk-nx/megabonk-nx.nro"
+  },
+  {
+    "id": "mercenaries2_nx",
+    "name": "Mercenaries 2: World in Flames",
+    "repoUrl": "https://github.com/penettrator/Mercenaries2-NX",
+    "nroPath": "sdmc:/switch/Mercenaries2-NX/Mercenaries2-NX.nro"
+  },
+  {
+    "id": "mgsv_recomp",
+    "name": "Metal Gear Solid V: The Phantom Pain",
+    "repoUrl": "https://github.com/davidwstt/mgsv-recomp",
+    "nroPath": "sdmc:/switch/mgsv-recomp/mgsv-recomp.nro"
+  },
+  {
+    "id": "mgstts_nx",
+    "name": "Metal Gear Solid: The Twin Snakes",
+    "repoUrl": "https://github.com/ramonDias07/MGSTTS-nx",
+    "nroPath": "sdmc:/switch/MGSTTS-nx/MGSTTS-nx.nro"
+  },
+  {
+    "id": "mp3nx",
+    "name": "Metroid Prime 3: Corruption",
+    "repoUrl": "https://github.com/jrigdon1/MP3nx",
+    "nroPath": "sdmc:/switch/MP3nx/MP3nx.nro"
+  },
+  {
+    "id": "mpo_nx",
+    "name": "Metroid Prime Origins",
+    "repoUrl": "https://github.com/bshurikan/mpo_nx",
+    "nroPath": "sdmc:/switch/mpo_nx/mpo_nx.nro"
+  },
+  {
+    "id": "mc22nx",
+    "name": "Midnight Club 2",
+    "repoUrl": "https://github.com/DevCrashDay/mc22nx",
+    "nroPath": "sdmc:/switch/mc22nx/mc22nx.nro"
+  },
+  {
+    "id": "mcla_nx",
+    "name": "Midnight Club: Los Angeles",
+    "repoUrl": "https://github.com/Wivi2013/mcla-nx",
+    "nroPath": "sdmc:/switch/mcla-nx/mcla-nx.nro"
+  },
+  {
+    "id": "mmim_nx",
+    "name": "MiiBumms Mega Item Mod",
+    "repoUrl": "https://github.com/aks796/mmim_nx",
+    "nroPath": "sdmc:/switch/mmim_nx/mmim_nx.nro"
+  },
+  {
+    "id": "oxide_nx",
+    "name": "Minecraft Beta 1.7.3 (Oxide client)",
+    "repoUrl": "https://github.com/semilukl/Oxide-NX",
+    "nroPath": "sdmc:/switch/Oxide-NX/Oxide-NX.nro"
+  },
+  {
+    "id": "minecraftpe_nx_ctr",
+    "name": "Minecraft PE (MCPE Alpha 0.6.1)",
+    "repoUrl": "https://github.com/efimandreev0/minecraftpe-nx-ctr",
+    "nroPath": "sdmc:/switch/minecraftpe-nx-ctr/minecraftpe-nx-ctr.nro"
+  },
+  {
+    "id": "horizon_nx",
+    "name": "Minecraft: Java Edition 26.3, Horizon NX",
+    "repoUrl": "https://github.com/KoHaku743/horizon-nx",
+    "nroPath": "sdmc:/switch/horizon-nx/horizon-nx.nro"
+  },
+  {
+    "id": "minercraft_switch1",
+    "name": "MinerCraft Switch",
+    "repoUrl": "https://github.com/cagatay179/minercraft-switch1",
+    "nroPath": "sdmc:/switch/minercraft-switch1/minercraft-switch1.nro"
+  },
+  {
+    "id": "mirrorsedge_nx",
+    "name": "Mirror's Edge",
+    "repoUrl": "https://github.com/etonedemid/mirrorsedge-nx",
+    "nroPath": "sdmc:/switch/mirrorsedge-nx/mirrorsedge-nx.nro"
+  },
+  {
+    "id": "rocksndiamonds",
+    "name": "MirrorMagic",
+    "repoUrl": "https://github.com/rsn8887/rocksndiamonds",
+    "nroPath": "sdmc:/switch/rocksndiamonds/rocksndiamonds.nro"
+  },
+  {
+    "id": "miside_nx",
+    "name": "MiSide",
+    "repoUrl": "https://github.com/BanhMi93P/miside-nx",
+    "nroPath": "sdmc:/switch/miside-nx/miside-nx.nro"
+  },
+  {
+    "id": "mc2bp_nx",
+    "name": "Modern Combat 2: Black Pegasus",
+    "repoUrl": "https://github.com/mzy1996/mc2bp_nx",
+    "nroPath": "sdmc:/switch/mc2bp_nx/mc2bp_nx.nro"
+  },
+  {
+    "id": "mc4_nx",
+    "name": "Modern Combat 4: Zero Hour",
+    "repoUrl": "https://github.com/Kaays/mc4_nx",
+    "nroPath": "sdmc:/switch/mc4_nx/mc4_nx.nro"
+  },
+  {
+    "id": "mc1_nx",
+    "name": "Modern Combat: Sandstorm",
+    "repoUrl": "https://github.com/mzy1996/mc1_nx",
+    "nroPath": "sdmc:/switch/mc1_nx/mc1_nx.nro"
+  },
+  {
+    "id": "mhnwis_nx",
+    "name": "Monster High: New Ghoul in School",
+    "repoUrl": "https://github.com/adumah/mhnwis-nx",
+    "nroPath": "sdmc:/switch/mhnwis-nx/mhnwis-nx.nro"
+  },
+  {
+    "id": "mh4_genesis_switch",
+    "name": "Monster Hunter 4 Ultimate",
+    "repoUrl": "https://github.com/ZeroUnoDLC/MH4-GENESIS-SWITCH",
+    "nroPath": "sdmc:/switch/MH4-GENESIS-SWITCH/MH4-GENESIS-SWITCH.nro"
+  },
+  {
+    "id": "mkda_nx",
+    "name": "Mortal Kombat: Deadly Alliance",
+    "repoUrl": "https://github.com/FOTLabs/mkda-nx",
+    "nroPath": "sdmc:/switch/mkda-nx/mkda-nx.nro"
+  },
+  {
+    "id": "mkdeception_nx",
+    "name": "Mortal Kombat: Deception",
+    "repoUrl": "https://github.com/youlaX/mkdeception-nx",
+    "nroPath": "sdmc:/switch/mkdeception-nx/mkdeception-nx.nro"
+  },
+  {
+    "id": "warband_nx",
+    "name": "Mount and Blade: Warband",
+    "repoUrl": "https://github.com/Kaays/warband_nx",
+    "nroPath": "sdmc:/switch/warband_nx/warband_nx.nro"
+  },
+  {
+    "id": "mulmash_nx",
+    "name": "MUL.MASH.TAB.BA.GAL.GAL",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/mulmash_nx",
+    "nroPath": "sdmc:/switch/mulmash_nx/mulmash_nx.nro"
+  },
+  {
+    "id": "futari_nx",
+    "name": "Mushihimesama Futari",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/futari-nx",
+    "nroPath": "sdmc:/switch/futari-nx/futari-nx.nro"
+  },
+  {
+    "id": "mvpbaseball05_nx",
+    "name": "MVP Baseball 2005",
+    "repoUrl": "https://github.com/xsaja/mvpbaseball05-nx",
+    "nroPath": "sdmc:/switch/mvpbaseball05-nx/mvpbaseball05-nx.nro"
+  },
+  {
+    "id": "goemon64recomp_nx",
+    "name": "Mystical Ninja Starring Goemon",
+    "repoUrl": "https://github.com/guiwege/goemon64recomp-nx",
+    "nroPath": "sdmc:/switch/goemon64recomp-nx/goemon64recomp-nx.nro"
+  },
+  {
+    "id": "n_plus_nx",
+    "name": "N+",
+    "repoUrl": "https://github.com/JediSolar1/N_PLUS-NX",
+    "nroPath": "sdmc:/switch/N_PLUS-NX/N_PLUS-NX.nro"
+  },
+  {
+    "id": "nova2_nx",
+    "name": "N.O.V.A. 2",
+    "repoUrl": "https://github.com/iqbalriz/nova2_nx",
+    "nroPath": "sdmc:/switch/nova2_nx/nova2_nx.nro"
+  },
+  {
+    "id": "nova_nx",
+    "name": "N.O.V.A., Near Orbit Vanguard Alliance",
+    "repoUrl": "https://github.com/mzy1996/nova_nx",
+    "nroPath": "sdmc:/switch/nova_nx/nova_nx.nro"
+  },
+  {
+    "id": "nbastreet3",
+    "name": "NBA Street V3",
+    "repoUrl": "https://github.com/sBananz/nbastreet3",
+    "nroPath": "sdmc:/switch/nbastreet3/nbastreet3.nro"
+  },
+  {
+    "id": "streetv2_nx",
+    "name": "NBA Street Vol. 2",
+    "repoUrl": "https://github.com/sBananz/STREETV2-NX",
+    "nroPath": "sdmc:/switch/STREETV2-NX/STREETV2-NX.nro"
+  },
+  {
+    "id": "hotpursuitnx",
+    "name": "Need for Speed II: Special Edition",
+    "repoUrl": "https://github.com/PalindromicBreadLoaf/HotPursuitNX",
+    "nroPath": "sdmc:/switch/HotPursuitNX/HotPursuitNX.nro"
+  },
+  {
+    "id": "opennfs_highstakes_switch",
+    "name": "Need for Speed: High Stakes",
+    "repoUrl": "https://github.com/Solari0225/OpenNFS-HighStakes-Switch",
+    "nroPath": "sdmc:/switch/OpenNFS-HighStakes-Switch/OpenNFS-HighStakes-Switch.nro"
+  },
+  {
+    "id": "nfshp2_switch_port",
+    "name": "Need for Speed: Hot Pursuit 2",
+    "repoUrl": "https://github.com/HDErick/NFSHP2_Switch_Port",
+    "nroPath": "sdmc:/switch/NFSHP2_Switch_Port/NFSHP2_Switch_Port.nro"
+  },
+  {
+    "id": "nfsmw_nx",
+    "name": "Need for Speed: Most Wanted (2005)",
+    "repoUrl": "https://github.com/StevensND/nfsmw-nx",
+    "nroPath": "sdmc:/switch/nfsmw-nx/nfsmw-nx.nro"
+  },
+  {
+    "id": "nfsmostwanted2012_android_switch",
+    "name": "Need for Speed: Most Wanted (2012)",
+    "repoUrl": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch",
+    "nroPath": "sdmc:/switch/NFSMostWanted2012-Android-Switch/NFSMostWanted2012-Android-Switch.nro"
+  },
+  {
+    "id": "mw12_nx",
+    "name": "Need for Speed: Most Wanted (2012) (mw12-nx)",
+    "repoUrl": "https://github.com/keikaruu/mw12-nx",
+    "nroPath": "sdmc:/switch/mw12-nx/mw12-nx.nro"
+  },
+  {
+    "id": "prostreet_nx",
+    "name": "Need for Speed: Pro Street",
+    "repoUrl": "https://github.com/Wivi2013/prostreet-nx",
+    "nroPath": "sdmc:/switch/prostreet-nx/prostreet-nx.nro"
+  },
+  {
+    "id": "neverball",
+    "name": "Neverball",
+    "repoUrl": "https://github.com/carstene1ns/neverball",
+    "nroPath": "sdmc:/switch/neverball/neverball.nro"
+  },
+  {
+    "id": "nsmbw_switch",
+    "name": "New Super Mario Bros. Wii",
+    "repoUrl": "https://github.com/schuler-ph/nsmbw-switch",
+    "nroPath": "sdmc:/switch/nsmbw-switch/nsmbw-switch.nro"
+  },
+  {
+    "id": "nsmbw_nx",
+    "name": "New Super Mario Bros. Wii",
+    "repoUrl": "https://github.com/timschneeb/nsmbw-nx",
+    "nroPath": "sdmc:/switch/nsmbw-nx/nsmbw-nx.nro"
+  },
+  {
+    "id": "nsmbw_switch_port",
+    "name": "New Super Mario Bros. Wii",
+    "repoUrl": "https://github.com/leleletus/nsmbw-switch-port",
+    "nroPath": "sdmc:/switch/nsmbw-switch-port/nsmbw-switch-port.nro"
+  },
+  {
+    "id": "nsmbw_native",
+    "name": "New Super Mario Bros. Wii",
+    "repoUrl": "https://github.com/ShubhxYT/nsmbw-native",
+    "nroPath": "sdmc:/switch/nsmbw-native/nsmbw-native.nro"
+  },
+  {
+    "id": "nflstreet2",
+    "name": "NFL Street 2",
+    "repoUrl": "https://github.com/sBananz/nflstreet2",
+    "nroPath": "sdmc:/switch/nflstreet2/nflstreet2.nro"
+  },
+  {
+    "id": "nier_nx",
+    "name": "NieR Gestalt",
+    "repoUrl": "https://github.com/LoLrD/nier-nx",
+    "nroPath": "sdmc:/switch/nier-nx/nier-nx.nro"
+  },
+  {
+    "id": "reinnx",
+    "name": "NieR Re[in]carnation",
+    "repoUrl": "https://github.com/Vichrov/ReinNX",
+    "nroPath": "sdmc:/switch/ReinNX/ReinNX.nro"
+  },
+  {
+    "id": "nights_nx",
+    "name": "NiGHTS into Dreams\u2026",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/nights-nx",
+    "nroPath": "sdmc:/switch/nights-nx/nights-nx.nro"
+  },
+  {
+    "id": "omikron_tns_omk_engine",
+    "name": "Omikron: The Nomad Soul",
+    "repoUrl": "https://github.com/sosso33/omikron-tns-omk-engine",
+    "nroPath": "sdmc:/switch/omikron-tns-omk-engine/omikron-tns-omk-engine.nro"
+  },
+  {
+    "id": "openomf_nx_modern",
+    "name": "One Must Fall: 2097",
+    "repoUrl": "https://github.com/Thorhax/OpenOMF-NX-Modern",
+    "nroPath": "sdmc:/switch/OpenOMF-NX-Modern/OpenOMF-NX-Modern.nro"
+  },
+  {
+    "id": "oni_pc_game_on_nintendo_switch",
+    "name": "Oni",
+    "repoUrl": "https://github.com/unsupported-transceiver/oni-pc-game-on-nintendo-switch",
+    "nroPath": "sdmc:/switch/oni-pc-game-on-nintendo-switch/oni-pc-game-on-nintendo-switch.nro"
+  },
+  {
+    "id": "opensyobonnx",
+    "name": "Open Syobon Action",
+    "repoUrl": "https://github.com/doggywatty/OpenSyobonNX",
+    "nroPath": "sdmc:/switch/OpenSyobonNX/OpenSyobonNX.nro"
+  },
+  {
+    "id": "openra_switch",
+    "name": "OpenRA",
+    "repoUrl": "https://github.com/zqzhuhai-commits/OpenRA-switch",
+    "nroPath": "sdmc:/switch/OpenRA-switch/OpenRA-switch.nro"
+  },
+  {
+    "id": "operation_darkness_nx",
+    "name": "Operation Darkness",
+    "repoUrl": "https://github.com/liartes/operation-darkness-nx",
+    "nroPath": "sdmc:/switch/operation-darkness-nx/operation-darkness-nx.nro"
+  },
+  {
+    "id": "osmos_nx",
+    "name": "Osmos",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/osmos_nx",
+    "nroPath": "sdmc:/switch/osmos_nx/osmos_nx.nro"
+  },
+  {
+    "id": "nx_stream",
+    "name": "osu!stream (Nx!Stream)",
+    "repoUrl": "https://github.com/exelix11/nx-stream",
+    "nroPath": "sdmc:/switch/nx-stream/nx-stream.nro"
+  },
+  {
+    "id": "outrun2_decomp",
+    "name": "OutRun 2006: Coast 2 Coast",
+    "repoUrl": "https://github.com/r4dius/outrun2-decomp",
+    "nroPath": "sdmc:/switch/outrun2-decomp/outrun2-decomp.nro"
+  },
+  {
+    "id": "papapear_nx",
+    "name": "Papa Pear Saga",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/papapear_nx",
+    "nroPath": "sdmc:/switch/papapear_nx/papapear_nx.nro"
+  },
+  {
+    "id": "papasburgeria_nx",
+    "name": "Papa's Burgeria To Go!",
+    "repoUrl": "https://github.com/xflipperkast/papasburgeria_nx",
+    "nroPath": "sdmc:/switch/papasburgeria_nx/papasburgeria_nx.nro"
+  },
+  {
+    "id": "papascluckeria_nx",
+    "name": "Papa's Cluckeria To Go!",
+    "repoUrl": "https://github.com/xflipperkast/papascluckeria_nx",
+    "nroPath": "sdmc:/switch/papascluckeria_nx/papascluckeria_nx.nro"
+  },
+  {
+    "id": "papaspaleteria_nx",
+    "name": "Papa's Paleteria To Go!",
+    "repoUrl": "https://github.com/xflipperkast/papaspaleteria_nx",
+    "nroPath": "sdmc:/switch/papaspaleteria_nx/papaspaleteria_nx.nro"
+  },
+  {
+    "id": "papapizzatg_nx",
+    "name": "Papa's Pizzeria To Go!",
+    "repoUrl": "https://github.com/xflipperkast/papapizzatg_nx",
+    "nroPath": "sdmc:/switch/papapizzatg_nx/papapizzatg_nx.nro"
+  },
+  {
+    "id": "peggle2_nx",
+    "name": "Peggle 2",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/peggle2-nx",
+    "nroPath": "sdmc:/switch/peggle2-nx/peggle2-nx.nro"
+  },
+  {
+    "id": "pekka_kana_2_switch",
+    "name": "Pekka Kana 2",
+    "repoUrl": "https://github.com/biuspoly/pekka-kana-2-switch",
+    "nroPath": "sdmc:/switch/pekka-kana-2-switch/pekka-kana-2-switch.nro"
+  },
+  {
+    "id": "pes21_nx",
+    "name": "PES 2021 (eFootball PES 2021 Mobile)",
+    "repoUrl": "https://github.com/Ibnuard/pes21_nx",
+    "nroPath": "sdmc:/switch/pes21_nx/pes21_nx.nro"
+  },
+  {
+    "id": "pewdiepie_nx",
+    "name": "PewDiePie: Legend of Brofist",
+    "repoUrl": "https://github.com/xflipperkast/PewDiePie_NX",
+    "nroPath": "sdmc:/switch/PewDiePie_NX/PewDiePie_NX.nro"
+  },
+  {
+    "id": "psoplus_nx",
+    "name": "Phantasy Star Online Episode I & II Plus",
+    "repoUrl": "https://github.com/FurryLilManChild/PSOPlus-nx",
+    "nroPath": "sdmc:/switch/PSOPlus-nx/PSOPlus-nx.nro"
+  },
+  {
+    "id": "pharaoh_cleopatra_nx",
+    "name": "Pharaoh + Cleopatra (Pharaoh Gold)",
+    "repoUrl": "https://github.com/lsyymmilo/Pharaoh_Cleopatra-NX",
+    "nroPath": "sdmc:/switch/Pharaoh_Cleopatra-NX/Pharaoh_Cleopatra-NX.nro"
+  },
+  {
+    "id": "phigros_nx",
+    "name": "Phigros",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/phigros_nx",
+    "nroPath": "sdmc:/switch/phigros_nx/phigros_nx.nro"
+  },
+  {
+    "id": "pivvot_nx",
+    "name": "Pivvot",
+    "repoUrl": "https://github.com/vipotaenko02/pivvot_nx",
+    "nroPath": "sdmc:/switch/pivvot_nx/pivvot_nx.nro"
+  },
+  {
+    "id": "pvs_nx",
+    "name": "Pizza vs. Skeletons",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/pvs_nx",
+    "nroPath": "sdmc:/switch/pvs_nx/pvs_nx.nro"
+  },
+  {
+    "id": "pvzdlc_nx",
+    "name": "Plants vs. Zombies: DLC Edition",
+    "repoUrl": "https://github.com/aks796/pvzdlc_nx",
+    "nroPath": "sdmc:/switch/pvzdlc_nx/pvzdlc_nx.nro"
+  },
+  {
+    "id": "plumbersdontwearties_sdl",
+    "name": "Plumber's Don't Wear Ties",
+    "repoUrl": "https://github.com/MaikelChan/PlumbersDontWearTies-SDL",
+    "nroPath": "sdmc:/switch/PlumbersDontWearTies-SDL/PlumbersDontWearTies-SDL.nro"
+  },
+  {
+    "id": "pcl_nx",
+    "name": "Pocket Crystal League",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/pcl_nx",
+    "nroPath": "sdmc:/switch/pcl_nx/pcl_nx.nro"
+  },
+  {
+    "id": "poinpy_nx",
+    "name": "POINPY",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/poinpy_nx",
+    "nroPath": "sdmc:/switch/poinpy_nx/poinpy_nx.nro"
+  },
+  {
+    "id": "pokemmo_nx",
+    "name": "PokeMMO",
+    "repoUrl": "https://github.com/Petit-Prince-dev/PokeMMO-NX",
+    "nroPath": "sdmc:/switch/PokeMMO-NX/PokeMMO-NX.nro"
+  },
+  {
+    "id": "pba_switch_port",
+    "name": "Pokemon Battle Advanced",
+    "repoUrl": "https://github.com/High-Or/pba-switch-port",
+    "nroPath": "sdmc:/switch/pba-switch-port/pba-switch-port.nro"
+  },
+  {
+    "id": "pokersmash_nx",
+    "name": "Poker Smash",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/pokersmash-nx",
+    "nroPath": "sdmc:/switch/pokersmash-nx/pokersmash-nx.nro"
+  },
+  {
+    "id": "pokerogue_nx",
+    "name": "PokeRogue",
+    "repoUrl": "https://github.com/silvershadowkat/pokerogue-nx",
+    "nroPath": "sdmc:/switch/pokerogue-nx/pokerogue-nx.nro"
+  },
+  {
+    "id": "gen2recomped",
+    "name": "Pok\u00e9mon (Gen 2)",
+    "repoUrl": "https://github.com/UNDERdecoded/Gen2Recomped",
+    "nroPath": "sdmc:/switch/Gen2Recomped/Gen2Recomped.nro"
+  },
+  {
+    "id": "eidos",
+    "name": "Pok\u00e9mon Black and White",
+    "repoUrl": "https://github.com/Project-Holon/eidos",
+    "nroPath": "sdmc:/switch/eidos/eidos.nro"
+  },
+  {
+    "id": "emerald_nx",
+    "name": "Pok\u00e9mon Emerald",
+    "repoUrl": "https://github.com/eonlynx/emerald-nx",
+    "nroPath": "sdmc:/switch/emerald-nx/emerald-nx.nro"
+  },
+  {
+    "id": "pinball_nx",
+    "name": "Pok\u00e9mon Pinball",
+    "repoUrl": "https://github.com/Niecks90/pinball-nx",
+    "nroPath": "sdmc:/switch/pinball-nx/pinball-nx.nro"
+  },
+  {
+    "id": "kyujo",
+    "name": "Pok\u00e9mon Stadium",
+    "repoUrl": "https://github.com/clearmoon247/Kyujo",
+    "nroPath": "sdmc:/switch/Kyujo/Kyujo.nro"
+  },
+  {
+    "id": "kyujo0",
+    "name": "Pok\u00e9mon Stadium (Japan)",
+    "repoUrl": "https://github.com/clearmoon247/Kyujo0",
+    "nroPath": "sdmc:/switch/Kyujo0/Kyujo0.nro"
+  },
+  {
+    "id": "kyujo_trilogy",
+    "name": "Pok\u00e9mon Stadium (kyujo-trilogy)",
+    "repoUrl": "https://github.com/clearmoon247/kyujo-trilogy",
+    "nroPath": "sdmc:/switch/kyujo-trilogy/kyujo-trilogy.nro"
+  },
+  {
+    "id": "kyujo2",
+    "name": "Pok\u00e9mon Stadium 2",
+    "repoUrl": "https://github.com/clearmoon247/kyujo2",
+    "nroPath": "sdmc:/switch/kyujo2/kyujo2.nro"
+  },
+  {
+    "id": "poorbunny_nx",
+    "name": "Poor Bunny!",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/poorbunny_nx",
+    "nroPath": "sdmc:/switch/poorbunny_nx/poorbunny_nx.nro"
+  },
+  {
+    "id": "pou_nx",
+    "name": "Pou",
+    "repoUrl": "https://github.com/xflipperkast/pou_nx",
+    "nroPath": "sdmc:/switch/pou_nx/pou_nx.nro"
+  },
+  {
+    "id": "openpreyswitch",
+    "name": "Prey",
+    "repoUrl": "https://github.com/hazevauks/openpreyswitch",
+    "nroPath": "sdmc:/switch/openpreyswitch/openpreyswitch.nro"
+  },
+  {
+    "id": "nx_pop2",
+    "name": "Prince of Persia 2: The Shadow and the Flame",
+    "repoUrl": "https://github.com/Cardas26/nx-pop2",
+    "nroPath": "sdmc:/switch/nx-pop2/nx-pop2.nro"
+  },
+  {
+    "id": "repop_switch",
+    "name": "Prince of Persia: The Sands of Time",
+    "repoUrl": "https://github.com/barelyagamer/rePOP-Switch",
+    "nroPath": "sdmc:/switch/rePOP-Switch/rePOP-Switch.nro"
+  },
+  {
+    "id": "reww_switch",
+    "name": "Prince of Persia: Warrior Within",
+    "repoUrl": "https://github.com/barelyagamer/reWW-Switch",
+    "nroPath": "sdmc:/switch/reWW-Switch/reWW-Switch.nro"
+  },
+  {
+    "id": "pes13_nx",
+    "name": "Pro Evolution Soccer 2013",
+    "repoUrl": "https://github.com/Ibnuard/pes13_nx",
+    "nroPath": "sdmc:/switch/pes13_nx/pes13_nx.nro"
+  },
+  {
+    "id": "pes13_nx",
+    "name": "Pro Evolution Soccer 2013 (pes13-nx)",
+    "repoUrl": "https://github.com/Erikssen04/pes13-nx",
+    "nroPath": "sdmc:/switch/pes13-nx/pes13-nx.nro"
+  },
+  {
+    "id": "pes2017nx",
+    "name": "Pro Evolution Soccer 2017",
+    "repoUrl": "https://github.com/imnotsharingmyname/PES2017NX",
+    "nroPath": "sdmc:/switch/PES2017NX/PES2017NX.nro"
+  },
+  {
+    "id": "pgr3_nx",
+    "name": "Project Gotham Racing 3",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/pgr3-nx",
+    "nroPath": "sdmc:/switch/pgr3-nx/pgr3-nx.nro"
+  },
+  {
+    "id": "pgr4_nx",
+    "name": "Project Gotham Racing 4",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/pgr4-nx",
+    "nroPath": "sdmc:/switch/pgr4-nx/pgr4-nx.nro"
+  },
+  {
+    "id": "blacklight_reswitch",
+    "name": "Prototype",
+    "repoUrl": "https://github.com/lemasterxar5/blacklight_reswitch",
+    "nroPath": "sdmc:/switch/blacklight_reswitch/blacklight_reswitch.nro"
+  },
+  {
+    "id": "prototype2_nx",
+    "name": "Prototype 2",
+    "repoUrl": "https://github.com/penettrator/prototype2-nx",
+    "nroPath": "sdmc:/switch/prototype2-nx/prototype2-nx.nro"
+  },
+  {
+    "id": "psychonauts_nx",
+    "name": "Psychonauts",
+    "repoUrl": "https://github.com/Ligux01/Psychonauts-nx",
+    "nroPath": "sdmc:/switch/Psychonauts-nx/Psychonauts-nx.nro"
+  },
+  {
+    "id": "psychosw",
+    "name": "Psychonauts (PsychoSW)",
+    "repoUrl": "https://github.com/i3sey/PsychoSW",
+    "nroPath": "sdmc:/switch/PsychoSW/PsychoSW.nro"
+  },
+  {
+    "id": "pure_nx",
+    "name": "Pure",
+    "repoUrl": "https://github.com/cznn999/pure-nx",
+    "nroPath": "sdmc:/switch/pure-nx/pure-nx.nro"
+  },
+  {
+    "id": "quadropusrampage_nx",
+    "name": "Quadropus Rampage",
+    "repoUrl": "https://github.com/hazevauks/quadropusrampage_nx",
+    "nroPath": "sdmc:/switch/quadropusrampage_nx/quadropusrampage_nx.nro"
+  },
+  {
+    "id": "switchquake",
+    "name": "Quake (SwitchQuake)",
+    "repoUrl": "https://github.com/Rinnegatamante/SwitchQuake",
+    "nroPath": "sdmc:/switch/SwitchQuake/SwitchQuake.nro"
+  },
+  {
+    "id": "openq4_s",
+    "name": "Quake 4",
+    "repoUrl": "https://github.com/VLPLAY-Games/openQ4_S",
+    "nroPath": "sdmc:/switch/openQ4_S/openQ4_S.nro"
+  },
+  {
+    "id": "quake2_nx_modern",
+    "name": "Quake II (Quake2-NX-Modern)",
+    "repoUrl": "https://github.com/Thorhax/Quake2-NX-Modern",
+    "nroPath": "sdmc:/switch/Quake2-NX-Modern/Quake2-NX-Modern.nro"
+  },
+  {
+    "id": "rainbowsix_shadow_vanguard_nx",
+    "name": "Rainbow Six: Shadow Vanguard",
+    "repoUrl": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx",
+    "nroPath": "sdmc:/switch/rainbowsix_shadow_vanguard_nx/rainbowsix_shadow_vanguard_nx.nro"
+  },
+  {
+    "id": "rampagere",
+    "name": "Rampage: Total Destruction",
+    "repoUrl": "https://github.com/jjmhalew/RampageRE",
+    "nroPath": "sdmc:/switch/RampageRE/RampageRE.nro"
+  },
+  {
+    "id": "raptor_consoles",
+    "name": "Raptor: Call of the Shadows",
+    "repoUrl": "https://github.com/RetroGamer02/raptor-consoles",
+    "nroPath": "sdmc:/switch/raptor-consoles/raptor-consoles.nro"
+  },
+  {
+    "id": "fiestarun_nx",
+    "name": "Rayman Fiesta Run",
+    "repoUrl": "https://github.com/iqbalriz/fiestarun_nx",
+    "nroPath": "sdmc:/switch/fiestarun_nx/fiestarun_nx.nro"
+  },
+  {
+    "id": "rayman_nx",
+    "name": "Rayman Jungle Run",
+    "repoUrl": "https://github.com/iqbalriz/rayman_nx",
+    "nroPath": "sdmc:/switch/rayman_nx/rayman_nx.nro"
+  },
+  {
+    "id": "raymanoriginsrecomp_switch",
+    "name": "Rayman Origins",
+    "repoUrl": "https://github.com/Hihoffff/RaymanOriginsRecomp-Switch",
+    "nroPath": "sdmc:/switch/RaymanOriginsRecomp-Switch/RaymanOriginsRecomp-Switch.nro"
+  },
+  {
+    "id": "realdrift_nx",
+    "name": "Real Drift Car Racing",
+    "repoUrl": "https://github.com/dpadninja/realdrift_nx",
+    "nroPath": "sdmc:/switch/realdrift_nx/realdrift_nx.nro"
+  },
+  {
+    "id": "remember_me_nx",
+    "name": "Remember Me",
+    "repoUrl": "https://github.com/mcmxi/remember-me-nx",
+    "nroPath": "sdmc:/switch/remember-me-nx/remember-me-nx.nro"
+  },
+  {
+    "id": "resident_code_veronica_nx_port",
+    "name": "Resident Evil Code: Veronica X",
+    "repoUrl": "https://github.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT",
+    "nroPath": "sdmc:/switch/RESIDENT-CODE-VERONICA-NX-PORT/RESIDENT-CODE-VERONICA-NX-PORT.nro"
+  },
+  {
+    "id": "return_to_castle_nx",
+    "name": "Return to Castle Wolfenstein (return-to-castle-nx)",
+    "repoUrl": "https://github.com/g-brrzzn/return-to-castle-nx",
+    "nroPath": "sdmc:/switch/return-to-castle-nx/return-to-castle-nx.nro"
+  },
+  {
+    "id": "xrick",
+    "name": "Rick Dangerous",
+    "repoUrl": "https://github.com/C0Ck3r/xrick",
+    "nroPath": "sdmc:/switch/xrick/xrick.nro"
+  },
+  {
+    "id": "rr6_nx",
+    "name": "Ridge Racer 6",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/rr6-nx",
+    "nroPath": "sdmc:/switch/rr6-nx/rr6-nx.nro"
+  },
+  {
+    "id": "ridgeracer_nx",
+    "name": "Ridge Racer Slipstream",
+    "repoUrl": "https://github.com/iqbalriz/ridgeracer_nx",
+    "nroPath": "sdmc:/switch/ridgeracer_nx/ridgeracer_nx.nro"
+  },
+  {
+    "id": "colony_nx",
+    "name": "RimWorld",
+    "repoUrl": "https://github.com/Lazzarov/Colony-NX",
+    "nroPath": "sdmc:/switch/Colony-NX/Colony-NX.nro"
+  },
+  {
+    "id": "rise_of_the_tomb_raider_switch",
+    "name": "Rise of the Tomb Raider",
+    "repoUrl": "https://github.com/zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch",
+    "nroPath": "sdmc:/switch/Rise-of-the-Tomb-Raider-switch/Rise-of-the-Tomb-Raider-switch.nro"
+  },
+  {
+    "id": "ristar_nx",
+    "name": "Ristar",
+    "repoUrl": "https://github.com/simplePsyduck/Ristar_nx",
+    "nroPath": "sdmc:/switch/Ristar_nx/Ristar_nx.nro"
+  },
+  {
+    "id": "road_rash_nx",
+    "name": "Road Rash",
+    "repoUrl": "https://github.com/DevCrashDay/road-rash-nx",
+    "nroPath": "sdmc:/switch/road-rash-nx/road-rash-nx.nro"
+  },
+  {
+    "id": "roadrash_jailbreak_decomp",
+    "name": "Road Rash: Jailbreak",
+    "repoUrl": "https://github.com/toxicUnicorn/roadrash-jailbreak-decomp",
+    "nroPath": "sdmc:/switch/roadrash-jailbreak-decomp/roadrash-jailbreak-decomp.nro"
+  },
+  {
+    "id": "bourne_nx",
+    "name": "Robert Ludlum's The Bourne Conspiracy",
+    "repoUrl": "https://github.com/zhtipu/Bourne-NX",
+    "nroPath": "sdmc:/switch/Bourne-NX/Bourne-NX.nro"
+  },
+  {
+    "id": "scars_n64recomp",
+    "name": "S.C.A.R.S.",
+    "repoUrl": "https://github.com/vamidi/scars-n64recomp",
+    "nroPath": "sdmc:/switch/scars-n64recomp/scars-n64recomp.nro"
+  },
+  {
+    "id": "ogsr_2",
+    "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "repoUrl": "https://github.com/babasha/OGSR-2",
+    "nroPath": "sdmc:/switch/OGSR-2/OGSR-2.nro"
+  },
+  {
+    "id": "saintsrow_nx",
+    "name": "Saints Row",
+    "repoUrl": "https://github.com/youlaX/saintsrow-nx",
+    "nroPath": "sdmc:/switch/saintsrow-nx/saintsrow-nx.nro"
+  },
+  {
+    "id": "salamander_nx",
+    "name": "Salamander HD",
+    "repoUrl": "https://github.com/sodasoba1/salamander_nx",
+    "nroPath": "sdmc:/switch/salamander_nx/salamander_nx.nro"
+  },
+  {
+    "id": "samurai_ii_android_nx",
+    "name": "Samurai II: Vengeance",
+    "repoUrl": "https://github.com/Zumoly/samurai-ii-android-nx",
+    "nroPath": "sdmc:/switch/samurai-ii-android-nx/samurai-ii-android-nx.nro"
+  },
+  {
+    "id": "sandboxels_nx",
+    "name": "Sandboxels",
+    "repoUrl": "https://github.com/souldbminerr/sandboxels-nx",
+    "nroPath": "sdmc:/switch/sandboxels-nx/sandboxels-nx.nro"
+  },
+  {
+    "id": "scarface_nx",
+    "name": "Scarface: The World Is Yours",
+    "repoUrl": "https://github.com/VadimVF2312/scarface-nx",
+    "nroPath": "sdmc:/switch/scarface-nx/scarface-nx.nro"
+  },
+  {
+    "id": "night100",
+    "name": "Scooby-Doo! Night of 100 Frights",
+    "repoUrl": "https://github.com/matthewperiut/night100",
+    "nroPath": "sdmc:/switch/night100/night100.nro"
+  },
+  {
+    "id": "no100f_nx",
+    "name": "Scooby-Doo! Night of 100 Frights (no100f-nx)",
+    "repoUrl": "https://github.com/Eladerino/no100f-nx",
+    "nroPath": "sdmc:/switch/no100f-nx/no100f-nx.nro"
+  },
+  {
+    "id": "scpcb_nx",
+    "name": "SCP: Containment Breach",
+    "repoUrl": "https://github.com/r4lix/scpcb-nx",
+    "nroPath": "sdmc:/switch/scpcb-nx/scpcb-nx.nro"
+  },
+  {
+    "id": "secretofevermore_nx",
+    "name": "Secret of Evermore",
+    "repoUrl": "https://github.com/Thorhax/SecretOfEvermore-NX",
+    "nroPath": "sdmc:/switch/SecretOfEvermore-NX/SecretOfEvermore-NX.nro"
+  },
+  {
+    "id": "segasonic_nx",
+    "name": "SegaSonic the Hedgehog",
+    "repoUrl": "https://github.com/Thorhax/SegaSonic-NX",
+    "nroPath": "sdmc:/switch/SegaSonic-NX/SegaSonic-NX.nro"
+  },
+  {
+    "id": "segasonic_recompiled",
+    "name": "SegaSonic the Hedgehog (segasonic-recompiled)",
+    "repoUrl": "https://github.com/UnseenSonic/segasonic-recompiled",
+    "nroPath": "sdmc:/switch/segasonic-recompiled/segasonic-recompiled.nro"
+  },
+  {
+    "id": "estivalrecomp",
+    "name": "Senran Kagura: Estival Versus",
+    "repoUrl": "https://github.com/roger719/EstivalRecomp",
+    "nroPath": "sdmc:/switch/EstivalRecomp/EstivalRecomp.nro"
+  },
+  {
+    "id": "celosia_nx",
+    "name": "Shadow of the Colossus",
+    "repoUrl": "https://github.com/lemasterxar5/celosia-nx",
+    "nroPath": "sdmc:/switch/celosia-nx/celosia-nx.nro"
+  },
+  {
+    "id": "shadow_nx",
+    "name": "Shadow the Hedgehog",
+    "repoUrl": "https://github.com/FurryLilManChild/Shadow-nx",
+    "nroPath": "sdmc:/switch/Shadow-nx/Shadow-nx.nro"
+  },
+  {
+    "id": "shank1_nx",
+    "name": "Shank",
+    "repoUrl": "https://github.com/zhtipu/shank1-nx",
+    "nroPath": "sdmc:/switch/shank1-nx/shank1-nx.nro"
+  },
+  {
+    "id": "shank2_nx",
+    "name": "Shank 2",
+    "repoUrl": "https://github.com/zhtipu/shank2-nx",
+    "nroPath": "sdmc:/switch/shank2-nx/shank2-nx.nro"
+  },
+  {
+    "id": "shattered_pixel_dungeon_switchgdx",
+    "name": "Shattered Pixel Dungeon",
+    "repoUrl": "https://github.com/SwitchGDX/shattered-pixel-dungeon-switchgdx",
+    "nroPath": "sdmc:/switch/shattered-pixel-dungeon-switchgdx/shattered-pixel-dungeon-switchgdx.nro"
+  },
+  {
+    "id": "sheepdogwolf_nx",
+    "name": "Sheep, Dog 'n' Wolf",
+    "repoUrl": "https://github.com/adumah/SheepDogWolf-NX",
+    "nroPath": "sdmc:/switch/SheepDogWolf-NX/SheepDogWolf-NX.nro"
+  },
+  {
+    "id": "persona_psp_switch_port",
+    "name": "Shin Megami Tensei: Persona",
+    "repoUrl": "https://github.com/Sezero75/persona-psp-switch-port",
+    "nroPath": "sdmc:/switch/persona-psp-switch-port/persona-psp-switch-port.nro"
+  },
+  {
+    "id": "shreknx",
+    "name": "Shrek 2",
+    "repoUrl": "https://github.com/Ananasiy/shrekNX",
+    "nroPath": "sdmc:/switch/shrekNX/shrekNX.nro"
+  },
+  {
+    "id": "silent_hill_downpour_switch",
+    "name": "Silent Hill: Downpour",
+    "repoUrl": "https://github.com/fungalspores/silent-hill-downpour-switch",
+    "nroPath": "sdmc:/switch/silent-hill-downpour-switch/silent-hill-downpour-switch.nro"
+  },
+  {
+    "id": "sixguns_nx",
+    "name": "Six Guns",
+    "repoUrl": "https://github.com/jorgechavezxyz/SixGuns-NX",
+    "nroPath": "sdmc:/switch/SixGuns-NX/SixGuns-NX.nro"
+  },
+  {
+    "id": "slay_the_spire_nx",
+    "name": "Slay the Spire",
+    "repoUrl": "https://github.com/Ibnuard/slay_the_spire_nx",
+    "nroPath": "sdmc:/switch/slay_the_spire_nx/slay_the_spire_nx.nro"
+  },
+  {
+    "id": "sleepingdogs_nx",
+    "name": "Sleeping Dogs",
+    "repoUrl": "https://github.com/Ibnuard/sleepingdogs_nx",
+    "nroPath": "sdmc:/switch/sleepingdogs_nx/sleepingdogs_nx.nro"
+  },
+  {
+    "id": "sleeping_dogs_nx",
+    "name": "Sleeping Dogs",
+    "repoUrl": "https://github.com/BanhMi93P/sleeping-dogs-nx",
+    "nroPath": "sdmc:/switch/sleeping-dogs-nx/sleeping-dogs-nx.nro"
+  },
+  {
+    "id": "sdnx",
+    "name": "Sleeping Dogs",
+    "repoUrl": "https://github.com/YottaImoto/SDNX",
+    "nroPath": "sdmc:/switch/SDNX/SDNX.nro"
+  },
+  {
+    "id": "slither_nx",
+    "name": "Slither.io",
+    "repoUrl": "https://github.com/xflipperkast/slither_nx",
+    "nroPath": "sdmc:/switch/slither_nx/slither_nx.nro"
+  },
+  {
+    "id": "sd2_nx",
+    "name": "Soda Dungeon 2",
+    "repoUrl": "https://github.com/LaLemniscata/sd2-nx",
+    "nroPath": "sdmc:/switch/sd2-nx/sd2-nx.nro"
+  },
+  {
+    "id": "sasrt_nx",
+    "name": "Sonic & All-Stars Racing Transformed",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/sasrt-nx",
+    "nroPath": "sdmc:/switch/sasrt-nx/sasrt-nx.nro"
+  },
+  {
+    "id": "ssasr_nx",
+    "name": "Sonic & SEGA All-Stars Racing",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/ssasr-nx",
+    "nroPath": "sdmc:/switch/ssasr-nx/ssasr-nx.nro"
+  },
+  {
+    "id": "sonic_allstars_nx",
+    "name": "Sonic & SEGA All-Stars Racing (sonic_allstars_nx)",
+    "repoUrl": "https://github.com/aks796/sonic_allstars_nx",
+    "nroPath": "sdmc:/switch/sonic_allstars_nx/sonic_allstars_nx.nro"
+  },
+  {
+    "id": "sonic3air",
+    "name": "Sonic 3 A.I.R. (Angel Island Revisited) (sonic3air)",
+    "repoUrl": "https://github.com/fm360/sonic3air",
+    "nroPath": "sdmc:/switch/sonic3air/sonic3air.nro"
+  },
+  {
+    "id": "sonic3air_switch_modern",
+    "name": "Sonic 3 A.I.R. (Angel Island Revisited) (Sonic3AIR-Switch-Modern)",
+    "repoUrl": "https://github.com/Leerp-debug/Sonic3AIR-Switch-Modern",
+    "nroPath": "sdmc:/switch/Sonic3AIR-Switch-Modern/Sonic3AIR-Switch-Modern.nro"
+  },
+  {
+    "id": "openspindrift_nx",
+    "name": "Sonic 3D Blast",
+    "repoUrl": "https://github.com/simplePsyduck/OpenSpinDrift_nx",
+    "nroPath": "sdmc:/switch/OpenSpinDrift_nx/OpenSpinDrift_nx.nro"
+  },
+  {
+    "id": "sonicadvance_nx",
+    "name": "Sonic Advance",
+    "repoUrl": "https://github.com/Niecks90/sonicadvance-nx",
+    "nroPath": "sdmc:/switch/sonicadvance-nx/sonicadvance-nx.nro"
+  },
+  {
+    "id": "sonadvance_nx",
+    "name": "Sonic Advance",
+    "repoUrl": "https://github.com/FurryLilManChild/SonAdvance-nx",
+    "nroPath": "sdmc:/switch/SonAdvance-nx/SonAdvance-nx.nro"
+  },
+  {
+    "id": "sonicadvdxnx",
+    "name": "Sonic Adventure DX",
+    "repoUrl": "https://github.com/woerldonz-pixel/SonicADVDXNX",
+    "nroPath": "sdmc:/switch/SonicADVDXNX/SonicADVDXNX.nro"
+  },
+  {
+    "id": "sonic_cd_2011_switchedition",
+    "name": "Sonic CD (2011) (Sonic-CD-2011-SwitchEdition)",
+    "repoUrl": "https://github.com/LittlePlanetCD/Sonic-CD-2011-SwitchEdition",
+    "nroPath": "sdmc:/switch/Sonic-CD-2011-SwitchEdition/Sonic-CD-2011-SwitchEdition.nro"
+  },
+  {
+    "id": "projectdream_nx",
+    "name": "Sonic Dream Team",
+    "repoUrl": "https://github.com/aks796/projectdream_nx",
+    "nroPath": "sdmc:/switch/projectdream_nx/projectdream_nx.nro"
+  },
+  {
+    "id": "sonicdreamteam_nx",
+    "name": "Sonic Dream Team",
+    "repoUrl": "https://github.com/Thorhax/SonicDreamTeam-NX",
+    "nroPath": "sdmc:/switch/SonicDreamTeam-NX/SonicDreamTeam-NX.nro"
+  },
+  {
+    "id": "sheroes_nx",
+    "name": "Sonic Heroes",
+    "repoUrl": "https://github.com/FurryLilManChild/sheroes-nx",
+    "nroPath": "sdmc:/switch/sheroes-nx/sheroes-nx.nro"
+  },
+  {
+    "id": "sonic_heroes_recomp",
+    "name": "Sonic Heroes (sonic-heroes-recomp)",
+    "repoUrl": "https://github.com/teclilla18/sonic-heroes-recomp",
+    "nroPath": "sdmc:/switch/sonic-heroes-recomp/sonic-heroes-recomp.nro"
+  },
+  {
+    "id": "sonicjump_nx",
+    "name": "Sonic Jump",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/sonicjump_nx",
+    "nroPath": "sdmc:/switch/sonicjump_nx/sonicjump_nx.nro"
+  },
+  {
+    "id": "sonicjumpfever_nx",
+    "name": "Sonic Jump Fever",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/sonicjumpfever_nx",
+    "nroPath": "sdmc:/switch/sonicjumpfever_nx/sonicjumpfever_nx.nro"
+  },
+  {
+    "id": "sonic_pocket_redux_nx",
+    "name": "Sonic Pocket Adventure",
+    "repoUrl": "https://github.com/boraeskicioglu/sonic-pocket-redux-nx",
+    "nroPath": "sdmc:/switch/sonic-pocket-redux-nx/sonic-pocket-redux-nx.nro"
+  },
+  {
+    "id": "sonic_r_nx_modern",
+    "name": "Sonic R",
+    "repoUrl": "https://github.com/Thorhax/Sonic-R-NX-Modern",
+    "nroPath": "sdmc:/switch/Sonic-R-NX-Modern/Sonic-R-NX-Modern.nro"
+  },
+  {
+    "id": "zg_switch",
+    "name": "Sonic Riders: Zero Gravity",
+    "repoUrl": "https://github.com/MegaTail/zg-switch",
+    "nroPath": "sdmc:/switch/zg-switch/zg-switch.nro"
+  },
+  {
+    "id": "sonicrush_nx",
+    "name": "Sonic Rush",
+    "repoUrl": "https://github.com/FurryLilManChild/SonicRush-nx",
+    "nroPath": "sdmc:/switch/SonicRush-nx/SonicRush-nx.nro"
+  },
+  {
+    "id": "s4ep1_nx",
+    "name": "Sonic the Hedgehog 4: Episode I",
+    "repoUrl": "https://github.com/FurryLilManChild/S4ep1-nx",
+    "nroPath": "sdmc:/switch/S4ep1-nx/S4ep1-nx.nro"
+  },
+  {
+    "id": "s4ep2_xbla_nx",
+    "name": "Sonic the Hedgehog 4: Episode II",
+    "repoUrl": "https://github.com/FurryLilManChild/S4ep2-XBLA-nx",
+    "nroPath": "sdmc:/switch/S4ep2-XBLA-nx/S4ep2-XBLA-nx.nro"
+  },
+  {
+    "id": "s4ep2_nx",
+    "name": "Sonic the Hedgehog 4: Episode II (s4ep2-nx)",
+    "repoUrl": "https://github.com/boraeskicioglu/s4ep2-nx",
+    "nroPath": "sdmc:/switch/s4ep2-nx/s4ep2-nx.nro"
+  },
+  {
+    "id": "stt16bit_nx",
+    "name": "Sonic Triple Trouble 16-bit",
+    "repoUrl": "https://github.com/boraeskicioglu/stt16bit_nx",
+    "nroPath": "sdmc:/switch/stt16bit_nx/stt16bit_nx.nro"
+  },
+  {
+    "id": "soulcalibur_nx",
+    "name": "SoulCalibur",
+    "repoUrl": "https://github.com/simplePsyduck/SoulCalibur_nx",
+    "nroPath": "sdmc:/switch/SoulCalibur_nx/SoulCalibur_nx.nro"
+  },
+  {
+    "id": "sc2_nx",
+    "name": "Soulcalibur II",
+    "repoUrl": "https://github.com/toniisound/sc2-nx",
+    "nroPath": "sdmc:/switch/sc2-nx/sc2-nx.nro"
+  },
+  {
+    "id": "sc5p2_nx",
+    "name": "Space Channel 5 Part 2",
+    "repoUrl": "https://github.com/TopTools69/sc5p2-nx",
+    "nroPath": "sdmc:/switch/sc5p2-nx/sc5p2-nx.nro"
+  },
+  {
+    "id": "space_rangers_hd_a_war_apart_port",
+    "name": "Space Rangers HD: A War Apart",
+    "repoUrl": "https://github.com/sklart/space_rangers_hd_a_war_apart_port",
+    "nroPath": "sdmc:/switch/space_rangers_hd_a_war_apart_port/space_rangers_hd_a_war_apart_port.nro"
+  },
+  {
+    "id": "sssv_nx",
+    "name": "Space Station Silicon Valley",
+    "repoUrl": "https://github.com/Hellsing/sssv-nx",
+    "nroPath": "sdmc:/switch/sssv-nx/sssv-nx.nro"
+  },
+  {
+    "id": "speedracer_tgp_nx",
+    "name": "Speed Racer: The Great Plan",
+    "repoUrl": "https://github.com/r4lix/speedracer_tgp-nx",
+    "nroPath": "sdmc:/switch/speedracer_tgp-nx/speedracer_tgp-nx.nro"
+  },
+  {
+    "id": "spiderman2_2004_nx",
+    "name": "Spider-Man 2",
+    "repoUrl": "https://github.com/SantiBros/SpiderMan2-2004-NX",
+    "nroPath": "sdmc:/switch/SpiderMan2-2004-NX/SpiderMan2-2004-NX.nro"
+  },
+  {
+    "id": "edge_of_time_nx",
+    "name": "Spider-Man: Edge of Time",
+    "repoUrl": "https://github.com/boraeskicioglu/edge_of_time_nx",
+    "nroPath": "sdmc:/switch/edge_of_time_nx/edge_of_time_nx.nro"
+  },
+  {
+    "id": "scbl_nx",
+    "name": "Splinter Cell: Blacklist",
+    "repoUrl": "https://github.com/itouchdennis/scbl-nx",
+    "nroPath": "sdmc:/switch/scbl-nx/scbl-nx.nro"
+  },
+  {
+    "id": "splintercellconviction_nx",
+    "name": "Splinter Cell: Conviction",
+    "repoUrl": "https://github.com/mzy1996/SplinterCellConviction_nx",
+    "nroPath": "sdmc:/switch/SplinterCellConviction_nx/SplinterCellConviction_nx.nro"
+  },
+  {
+    "id": "scpt_nx",
+    "name": "Splinter Cell: Pandora Tomorrow",
+    "repoUrl": "https://github.com/itouchdennis/scpt-nx",
+    "nroPath": "sdmc:/switch/scpt-nx/scpt-nx.nro"
+  },
+  {
+    "id": "spongebob_nx",
+    "name": "SpongeBob SquarePants: Plankton's Robotic Revenge",
+    "repoUrl": "https://github.com/iqbalriz/spongebob-nx",
+    "nroPath": "sdmc:/switch/spongebob-nx/spongebob-nx.nro"
+  },
+  {
+    "id": "ssx_nx",
+    "name": "SSX",
+    "repoUrl": "https://github.com/maafeu/SSX-nx",
+    "nroPath": "sdmc:/switch/SSX-nx/SSX-nx.nro"
+  },
+  {
+    "id": "ssx3nx",
+    "name": "SSX 3",
+    "repoUrl": "https://github.com/sBananz/SSX3NX",
+    "nroPath": "sdmc:/switch/SSX3NX/SSX3NX.nro"
+  },
+  {
+    "id": "ssxontournx",
+    "name": "SSX On Tour",
+    "repoUrl": "https://github.com/sBananz/SSXOnTourNX",
+    "nroPath": "sdmc:/switch/SSXOnTourNX/SSXOnTourNX.nro"
+  },
+  {
+    "id": "sfa_nx",
+    "name": "Star Fox Adventures",
+    "repoUrl": "https://github.com/digdat0/sfa-nx",
+    "nroPath": "sdmc:/switch/sfa-nx/sfa-nx.nro"
+  },
+  {
+    "id": "rogueleadernx",
+    "name": "Star Wars Rogue Squadron II: Rogue Leader",
+    "repoUrl": "https://github.com/digdat0/RogueLeaderNX",
+    "nroPath": "sdmc:/switch/RogueLeaderNX/RogueLeaderNX.nro"
+  },
+  {
+    "id": "osbm",
+    "name": "Starbound",
+    "repoUrl": "https://github.com/RohanBhattacharyya/oSBM",
+    "nroPath": "sdmc:/switch/oSBM/oSBM.nro"
+  },
+  {
+    "id": "svpc_nx",
+    "name": "Stardew Valley",
+    "repoUrl": "https://github.com/zxkzxx/SVPC-NX",
+    "nroPath": "sdmc:/switch/SVPC-NX/SVPC-NX.nro"
+  },
+  {
+    "id": "sampi_nx",
+    "name": "Stardew Valley (SAMPI-NX)",
+    "repoUrl": "https://github.com/BlackDes1/SAMPI-NX",
+    "nroPath": "sdmc:/switch/SAMPI-NX/SAMPI-NX.nro"
+  },
+  {
+    "id": "stepmania_nx",
+    "name": "StepMania",
+    "repoUrl": "https://github.com/retronx-team/stepmania-nx",
+    "nroPath": "sdmc:/switch/stepmania-nx/stepmania-nx.nro"
+  },
+  {
+    "id": "stevenrpg_nx",
+    "name": "Steven Universe: Attack the Light",
+    "repoUrl": "https://github.com/iqbalriz/stevenrpg_nx",
+    "nroPath": "sdmc:/switch/stevenrpg_nx/stevenrpg_nx.nro"
+  },
+  {
+    "id": "swi_nx",
+    "name": "Stick With It",
+    "repoUrl": "https://github.com/souldbminerr/swi-nx",
+    "nroPath": "sdmc:/switch/swi-nx/swi-nx.nro"
+  },
+  {
+    "id": "stonestory_nx",
+    "name": "Stone Story RPG",
+    "repoUrl": "https://github.com/xflipperkast/stonestory_nx",
+    "nroPath": "sdmc:/switch/stonestory_nx/stonestory_nx.nro"
+  },
+  {
+    "id": "sf4_nx",
+    "name": "Street Fighter IV",
+    "repoUrl": "https://github.com/jvankooo/sf4-nx",
+    "nroPath": "sdmc:/switch/sf4-nx/sf4-nx.nro"
+  },
+  {
+    "id": "sorx_nx",
+    "name": "Streets of Rage X",
+    "repoUrl": "https://github.com/delsonazevedo/sorx_nx",
+    "nroPath": "sdmc:/switch/sorx_nx/sorx_nx.nro"
+  },
+  {
+    "id": "stupid_zombies_nx",
+    "name": "Stupid Zombies",
+    "repoUrl": "https://github.com/Terremotixx/Stupid-Zombies-NX",
+    "nroPath": "sdmc:/switch/Stupid-Zombies-NX/Stupid-Zombies-NX.nro"
+  },
+  {
+    "id": "reccanx",
+    "name": "Summer Carnival '92: Recca",
+    "repoUrl": "https://github.com/sodasoba1/ReccaNX",
+    "nroPath": "sdmc:/switch/ReccaNX/ReccaNX.nro"
+  },
+  {
+    "id": "summer_carnival_92_recca_recomp",
+    "name": "Summer Carnival '92: Recca",
+    "repoUrl": "https://github.com/sodasoba1/Summer-Carnival-92-Recca-Recomp",
+    "nroPath": "sdmc:/switch/Summer-Carnival-92-Recca-Recomp/Summer-Carnival-92-Recca-Recomp.nro"
+  },
+  {
+    "id": "sunset_port",
+    "name": "Sunset Riders",
+    "repoUrl": "https://github.com/cheviman/sunset-port",
+    "nroPath": "sdmc:/switch/sunset-port/sunset-port.nro"
+  },
+  {
+    "id": "open_supaplex",
+    "name": "Supaplex",
+    "repoUrl": "https://github.com/sergiou87/open-supaplex",
+    "nroPath": "sdmc:/switch/open-supaplex/open-supaplex.nro"
+  },
+  {
+    "id": "superhexagon_nx",
+    "name": "Super Hexagon",
+    "repoUrl": "https://github.com/r4lix/superhexagon-nx",
+    "nroPath": "sdmc:/switch/superhexagon-nx/superhexagon-nx.nro"
+  },
+  {
+    "id": "sm127_nx",
+    "name": "Super Mario 127",
+    "repoUrl": "https://github.com/aks796/sm127_nx",
+    "nroPath": "sdmc:/switch/sm127_nx/sm127_nx.nro"
+  },
+  {
+    "id": "sm63redux_nx",
+    "name": "Super Mario 63 Redux",
+    "repoUrl": "https://github.com/aks796/sm63redux_nx",
+    "nroPath": "sdmc:/switch/sm63redux_nx/sm63redux_nx.nro"
+  },
+  {
+    "id": "ghostship_deko3d",
+    "name": "Super Mario 64 (Ghostship) (ghostship-deko3d)",
+    "repoUrl": "https://github.com/Parm-1/ghostship-deko3d",
+    "nroPath": "sdmc:/switch/ghostship-deko3d/ghostship-deko3d.nro"
+  },
+  {
+    "id": "sm64coopdx_switch",
+    "name": "Super Mario 64 Co-op (sm64coopdx-switch) (sm64coopdx-switch)",
+    "repoUrl": "https://github.com/ArcheSV/sm64coopdx-switch",
+    "nroPath": "sdmc:/switch/sm64coopdx-switch/sm64coopdx-switch.nro"
+  },
+  {
+    "id": "super_mario_bros_remastered_switch",
+    "name": "Super Mario Bros. Remastered",
+    "repoUrl": "https://github.com/delsonazevedo/Super-Mario-Bros.-Remastered-Switch",
+    "nroPath": "sdmc:/switch/Super-Mario-Bros.-Remastered-Switch/Super-Mario-Bros.-Remastered-Switch.nro"
+  },
+  {
+    "id": "supermariowar_nx",
+    "name": "Super Mario War",
+    "repoUrl": "https://github.com/brendongl/supermariowar-nx",
+    "nroPath": "sdmc:/switch/supermariowar-nx/supermariowar-nx.nro"
+  },
+  {
+    "id": "supermariowar_nx",
+    "name": "Super Mario War (supermariowar-nx)",
+    "repoUrl": "https://github.com/p-sam/supermariowar-nx",
+    "nroPath": "sdmc:/switch/supermariowar-nx/supermariowar-nx.nro"
+  },
+  {
+    "id": "supermariowar_nx",
+    "name": "Super Mario War (supermariowar-nx)",
+    "repoUrl": "https://github.com/retronx-team/supermariowar-nx",
+    "nroPath": "sdmc:/switch/supermariowar-nx/supermariowar-nx.nro"
+  },
+  {
+    "id": "super_methane_brothers",
+    "name": "Super Methane Brothers",
+    "repoUrl": "https://github.com/carstene1ns/super-methane-brothers",
+    "nroPath": "sdmc:/switch/super-methane-brothers/super-methane-brothers.nro"
+  },
+  {
+    "id": "spm_nx",
+    "name": "Super Paper Mario",
+    "repoUrl": "https://github.com/Eladerino/spm-nx",
+    "nroPath": "sdmc:/switch/spm-nx/spm-nx.nro"
+  },
+  {
+    "id": "srw64_recomp",
+    "name": "Super Robot Wars 64",
+    "repoUrl": "https://github.com/dyzz/srw64-recomp",
+    "nroPath": "sdmc:/switch/srw64-recomp/srw64-recomp.nro"
+  },
+  {
+    "id": "battleship_remix",
+    "name": "Super Smash Bros., Smash Remix",
+    "repoUrl": "https://github.com/lucasliet/BattleShip-remix",
+    "nroPath": "sdmc:/switch/BattleShip-remix/BattleShip-remix.nro"
+  },
+  {
+    "id": "super_squat_simulator_switch",
+    "name": "Super Squat Simulator",
+    "repoUrl": "https://github.com/Porkey27/SUPER-SQUAT-SIMULATOR-SWITCH",
+    "nroPath": "sdmc:/switch/SUPER-SQUAT-SIMULATOR-SWITCH/SUPER-SQUAT-SIMULATOR-SWITCH.nro"
+  },
+  {
+    "id": "superstardustdeltanx",
+    "name": "Super Stardust Delta",
+    "repoUrl": "https://github.com/DevCrashDay/SuperStardustDeltaNX",
+    "nroPath": "sdmc:/switch/SuperStardustDeltaNX/SuperStardustDeltaNX.nro"
+  },
+  {
+    "id": "stk_code",
+    "name": "SuperTuxKart",
+    "repoUrl": "https://github.com/supertuxkart/stk-code",
+    "nroPath": "sdmc:/switch/stk-code/stk-code.nro"
+  },
+  {
+    "id": "teenyfigure_nx",
+    "name": "Teen Titans GO Figure!",
+    "repoUrl": "https://github.com/iqbalriz/teenyfigure_nx",
+    "nroPath": "sdmc:/switch/teenyfigure_nx/teenyfigure_nx.nro"
+  },
+  {
+    "id": "tmnt_nx",
+    "name": "Teenage Mutant Ninja Turtles (2003)",
+    "repoUrl": "https://github.com/LoLrD/tmnt-nx",
+    "nroPath": "sdmc:/switch/tmnt-nx/tmnt-nx.nro"
+  },
+  {
+    "id": "tmnt_turtles_in_time_reshelled_recompiled",
+    "name": "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled",
+    "repoUrl": "https://github.com/rashevskyv/tmnt-turtles-in-time-reshelled-recompiled",
+    "nroPath": "sdmc:/switch/tmnt-turtles-in-time-reshelled-recompiled/tmnt-turtles-in-time-reshelled-recompiled.nro"
+  },
+  {
+    "id": "teenytitans_nx",
+    "name": "Teeny Titans",
+    "repoUrl": "https://github.com/iqbalriz/teenytitans_nx",
+    "nroPath": "sdmc:/switch/teenytitans_nx/teenytitans_nx.nro"
+  },
+  {
+    "id": "tekken6_nx",
+    "name": "Tekken 6",
+    "repoUrl": "https://github.com/xsaja/tekken6-nx",
+    "nroPath": "sdmc:/switch/tekken6-nx/tekken6-nx.nro"
+  },
+  {
+    "id": "ttt2_nx",
+    "name": "Tekken Tag Tournament 2",
+    "repoUrl": "https://github.com/Erikssen04/ttt2-nx",
+    "nroPath": "sdmc:/switch/ttt2-nx/ttt2-nx.nro"
+  },
+  {
+    "id": "tkdr_nx",
+    "name": "Tekken: Dark Resurrection",
+    "repoUrl": "https://github.com/Erikssen04/tkdr-nx",
+    "nroPath": "sdmc:/switch/tkdr-nx/tkdr-nx.nro"
+  },
+  {
+    "id": "tenchuzx360_port_switch",
+    "name": "Tenchu Z",
+    "repoUrl": "https://github.com/ipungsx/tenchuZx360-Port-Switch",
+    "nroPath": "sdmc:/switch/tenchuZx360-Port-Switch/tenchuZx360-Port-Switch.nro"
+  },
+  {
+    "id": "terrordrome_switch",
+    "name": "Terrordrome: Rise of the Boogeymen",
+    "repoUrl": "https://github.com/DomazinUS/Terrordrome-Switch",
+    "nroPath": "sdmc:/switch/Terrordrome-Switch/Terrordrome-Switch.nro"
+  },
+  {
+    "id": "tdu_nx",
+    "name": "Test Drive Unlimited",
+    "repoUrl": "https://github.com/cellux1002/TDU-nx",
+    "nroPath": "sdmc:/switch/TDU-nx/TDU-nx.nro"
+  },
+  {
+    "id": "tetris_dx_switch_recomp",
+    "name": "Tetris DX",
+    "repoUrl": "https://github.com/samuelcaldas/tetris-dx-switch-recomp",
+    "nroPath": "sdmc:/switch/tetris-dx-switch-recomp/tetris-dx-switch-recomp.nro"
+  },
+  {
+    "id": "re_tasm_nx",
+    "name": "The Amazing Spider-Man",
+    "repoUrl": "https://github.com/daitama/re_tasm-nx",
+    "nroPath": "sdmc:/switch/re_tasm-nx/re_tasm-nx.nro"
+  },
+  {
+    "id": "tasm2_nx",
+    "name": "The Amazing Spider-Man 2",
+    "repoUrl": "https://github.com/boraeskicioglu/tasm2_nx",
+    "nroPath": "sdmc:/switch/tasm2_nx/tasm2_nx.nro"
+  },
+  {
+    "id": "pepperland_nx",
+    "name": "The Beatles: Rock Band",
+    "repoUrl": "https://github.com/SantiBros/Pepperland-NX",
+    "nroPath": "sdmc:/switch/Pepperland-NX/Pepperland-NX.nro"
+  },
+  {
+    "id": "isaacnx_plus",
+    "name": "The Binding of Isaac: Repentance+ (IsaacNX-Plus)",
+    "repoUrl": "https://github.com/NiHuShu/IsaacNX-Plus",
+    "nroPath": "sdmc:/switch/IsaacNX-Plus/IsaacNX-Plus.nro"
+  },
+  {
+    "id": "thecrew_nx",
+    "name": "The Crew",
+    "repoUrl": "https://github.com/nicogcf2007/thecrew-nx",
+    "nroPath": "sdmc:/switch/thecrew-nx/thecrew-nx.nro"
+  },
+  {
+    "id": "td_nx",
+    "name": "The Darkness",
+    "repoUrl": "https://github.com/ramonDias07/TD-nx",
+    "nroPath": "sdmc:/switch/TD-nx/TD-nx.nro"
+  },
+  {
+    "id": "xna360_nx",
+    "name": "The Dishwasher: Vampire Smile",
+    "repoUrl": "https://github.com/youlaX/xna360-nx",
+    "nroPath": "sdmc:/switch/xna360-nx/xna360-nx.nro"
+  },
+  {
+    "id": "openmw_nx",
+    "name": "The Elder Scrolls III: Morrowind",
+    "repoUrl": "https://github.com/seamusduncmcgrath/openmw-nx",
+    "nroPath": "sdmc:/switch/openmw-nx/openmw-nx.nro"
+  },
+  {
+    "id": "openmw",
+    "name": "The Elder Scrolls III: Morrowind (openmw)",
+    "repoUrl": "https://github.com/fgsfdsfgs/openmw",
+    "nroPath": "sdmc:/switch/openmw/openmw.nro"
+  },
+  {
+    "id": "nxoblivion",
+    "name": "The Elder Scrolls IV: Oblivion",
+    "repoUrl": "https://github.com/nxoblivion/NXOblivion",
+    "nroPath": "sdmc:/switch/NXOblivion/NXOblivion.nro"
+  },
+  {
+    "id": "noxblivion",
+    "name": "The Elder Scrolls IV: Oblivion (NoXblivion)",
+    "repoUrl": "https://github.com/jorgespfear/NoXblivion",
+    "nroPath": "sdmc:/switch/NoXblivion/NoXblivion.nro"
+  },
+  {
+    "id": "evil_within_nx",
+    "name": "The Evil Within",
+    "repoUrl": "https://github.com/BanhMi93P/evil_within-nx",
+    "nroPath": "sdmc:/switch/evil_within-nx/evil_within-nx.nro"
+  },
+  {
+    "id": "the_executive_nx",
+    "name": "The Executive",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/the_executive_nx",
+    "nroPath": "sdmc:/switch/the_executive_nx/the_executive_nx.nro"
+  },
+  {
+    "id": "hotd2_nx",
+    "name": "The House of the Dead 2",
+    "repoUrl": "https://github.com/gserect-gif/HOTD2-NX",
+    "nroPath": "sdmc:/switch/HOTD2-NX/HOTD2-NX.nro"
+  },
+  {
+    "id": "kof2002um_nx",
+    "name": "The King of Fighters 2002 Unlimited Match",
+    "repoUrl": "https://github.com/tbittech/kof2002um-nx",
+    "nroPath": "sdmc:/switch/kof2002um-nx/kof2002um-nx.nro"
+  },
+  {
+    "id": "albw_nx",
+    "name": "The Legend of Zelda: A Link Between Worlds",
+    "repoUrl": "https://github.com/FurryLilManChild/ALBW-nx",
+    "nroPath": "sdmc:/switch/ALBW-nx/ALBW-nx.nro"
+  },
+  {
+    "id": "albw_switch",
+    "name": "The Legend of Zelda: A Link Between Worlds (albw-switch)",
+    "repoUrl": "https://github.com/starboard-nx/albw-switch",
+    "nroPath": "sdmc:/switch/albw-switch/albw-switch.nro"
+  },
+  {
+    "id": "reditus_regis_nx",
+    "name": "The Lord of the Rings: The Return of the King",
+    "repoUrl": "https://github.com/NiceneNerd/Reditus-Regis-NX",
+    "nroPath": "sdmc:/switch/Reditus-Regis-NX/Reditus-Regis-NX.nro"
+  },
+  {
+    "id": "turres_duae_nx",
+    "name": "The Lord of the Rings: The Two Towers",
+    "repoUrl": "https://github.com/NiceneNerd/Turres-Duae-NX",
+    "nroPath": "sdmc:/switch/Turres-Duae-NX/Turres-Duae-NX.nro"
+  },
+  {
+    "id": "lost_vikings_2_nx",
+    "name": "The Lost Vikings 2",
+    "repoUrl": "https://github.com/alguembarbudo/lost-vikings-2-nx",
+    "nroPath": "sdmc:/switch/lost-vikings-2-nx/lost-vikings-2-nx.nro"
+  },
+  {
+    "id": "powder_nx",
+    "name": "The Powder Toy",
+    "repoUrl": "https://github.com/VelocityRa/powder-nx",
+    "nroPath": "sdmc:/switch/powder-nx/powder-nx.nro"
+  },
+  {
+    "id": "theroomthree_nx",
+    "name": "The Room Three",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/theroomthree_nx",
+    "nroPath": "sdmc:/switch/theroomthree_nx/theroomthree_nx.nro"
+  },
+  {
+    "id": "theroom4_nx",
+    "name": "The Room: Old Sins",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/theroom4_nx",
+    "nroPath": "sdmc:/switch/theroom4_nx/theroom4_nx.nro"
+  },
+  {
+    "id": "simpsons_port",
+    "name": "The Simpsons (arcade)",
+    "repoUrl": "https://github.com/cheviman/simpsons-port",
+    "nroPath": "sdmc:/switch/simpsons-port/simpsons-port.nro"
+  },
+  {
+    "id": "simpsons_nx_modern",
+    "name": "The Simpsons (arcade)",
+    "repoUrl": "https://github.com/Thorhax/Simpsons-NX-Modern",
+    "nroPath": "sdmc:/switch/Simpsons-NX-Modern/Simpsons-NX-Modern.nro"
+  },
+  {
+    "id": "tsto_nx",
+    "name": "The Simpsons: Tapped Out",
+    "repoUrl": "https://github.com/neverlless/tsto-nx",
+    "nroPath": "sdmc:/switch/tsto-nx/tsto-nx.nro"
+  },
+  {
+    "id": "vitasim_nx",
+    "name": "The Sims",
+    "repoUrl": "https://github.com/Reyanon/VitaSim-NX",
+    "nroPath": "sdmc:/switch/VitaSim-NX/VitaSim-NX.nro"
+  },
+  {
+    "id": "sims3_nx",
+    "name": "The Sims 3",
+    "repoUrl": "https://github.com/Zumoly/sims3-nx",
+    "nroPath": "sdmc:/switch/sims3-nx/sims3-nx.nro"
+  },
+  {
+    "id": "tssm_ports",
+    "name": "The SpongeBob SquarePants Movie",
+    "repoUrl": "https://github.com/aidp2/tssm-ports",
+    "nroPath": "sdmc:/switch/tssm-ports/tssm-ports.nro"
+  },
+  {
+    "id": "spongebob_movie_switch",
+    "name": "The SpongeBob SquarePants Movie (Spongebob_movie-switch)",
+    "repoUrl": "https://github.com/csskillbad/Spongebob_movie-switch",
+    "nroPath": "sdmc:/switch/Spongebob_movie-switch/Spongebob_movie-switch.nro"
+  },
+  {
+    "id": "tw2de_nx",
+    "name": "The Witcher 2: Assassins of Kings",
+    "repoUrl": "https://github.com/recomp-nx/tw2de_nx",
+    "nroPath": "sdmc:/switch/tw2de_nx/tw2de_nx.nro"
+  },
+  {
+    "id": "tte_nx",
+    "name": "Ticket to Earth",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/tte_nx",
+    "nroPath": "sdmc:/switch/tte_nx/tte_nx.nro"
+  },
+  {
+    "id": "timeshift_nx",
+    "name": "TimeShift",
+    "repoUrl": "https://github.com/Vasin228/timeshift-nx",
+    "nroPath": "sdmc:/switch/timeshift-nx/timeshift-nx.nro"
+  },
+  {
+    "id": "ts2_xbox_nx",
+    "name": "TimeSplitters 2",
+    "repoUrl": "https://github.com/Zumoly/ts2-xbox-nx",
+    "nroPath": "sdmc:/switch/ts2-xbox-nx/ts2-xbox-nx.nro"
+  },
+  {
+    "id": "tsfp_xbox_nx",
+    "name": "TimeSplitters: Future Perfect",
+    "repoUrl": "https://github.com/Zumoly/tsfp-xbox-nx",
+    "nroPath": "sdmc:/switch/tsfp-xbox-nx/tsfp-xbox-nx.nro"
+  },
+  {
+    "id": "bustershiddentreasure_nx",
+    "name": "Tiny Toon Adventures: Buster's Hidden Treasure",
+    "repoUrl": "https://github.com/simplePsyduck/BustersHiddenTreasure-NX",
+    "nroPath": "sdmc:/switch/BustersHiddenTreasure-NX/BustersHiddenTreasure-NX.nro"
+  },
+  {
+    "id": "titansouls_nx",
+    "name": "Titan Souls",
+    "repoUrl": "https://github.com/siiiimooooon/TitanSouls-nx",
+    "nroPath": "sdmc:/switch/TitanSouls-nx/TitanSouls-nx.nro"
+  },
+  {
+    "id": "toheart_nx",
+    "name": "To Heart",
+    "repoUrl": "https://github.com/760194962/toheart-nx",
+    "nroPath": "sdmc:/switch/toheart-nx/toheart-nx.nro"
+  },
+  {
+    "id": "wotw_nx",
+    "name": "Tom and Jerry: War of the Whiskers",
+    "repoUrl": "https://github.com/JohnJames29/WOTW-NX",
+    "nroPath": "sdmc:/switch/WOTW-NX/WOTW-NX.nro"
+  },
+  {
+    "id": "hawx_nx",
+    "name": "Tom Clancy's H.A.W.X HD",
+    "repoUrl": "https://github.com/iqbalriz/hawx_nx",
+    "nroPath": "sdmc:/switch/hawx_nx/hawx_nx.nro"
+  },
+  {
+    "id": "tcrsvx360_port_switch",
+    "name": "Tom Clancy's Rainbow Six: Vegas",
+    "repoUrl": "https://github.com/ipungsx/TCRSVx360-Port-Switch",
+    "nroPath": "sdmc:/switch/TCRSVx360-Port-Switch/TCRSVx360-Port-Switch.nro"
+  },
+  {
+    "id": "tcrsv2x360_port_switch",
+    "name": "Tom Clancy's Rainbow Six: Vegas 2",
+    "repoUrl": "https://github.com/ipungsx/TCRSV2x360-Port-Switch",
+    "nroPath": "sdmc:/switch/TCRSV2x360-Port-Switch/TCRSV2x360-Port-Switch.nro"
+  },
+  {
+    "id": "thug2_nx",
+    "name": "Tony Hawk's Underground 2",
+    "repoUrl": "https://github.com/ip-xc/thug2-nx",
+    "nroPath": "sdmc:/switch/thug2-nx/thug2-nx.nro"
+  },
+  {
+    "id": "totalpartykill_nx",
+    "name": "Total Party Kill",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/totalpartykill_nx",
+    "nroPath": "sdmc:/switch/totalpartykill_nx/totalpartykill_nx.nro"
+  },
+  {
+    "id": "th17_switch",
+    "name": "Touhou 17: Wily Beast and Weakest Creature",
+    "repoUrl": "https://github.com/saekaze/th17-switch",
+    "nroPath": "sdmc:/switch/th17-switch/th17-switch.nro"
+  },
+  {
+    "id": "th20_switch",
+    "name": "Touhou 20: Fossilized Wonders",
+    "repoUrl": "https://github.com/saekaze/th20-switch",
+    "nroPath": "sdmc:/switch/th20-switch/th20-switch.nro"
+  },
+  {
+    "id": "thwww_switch",
+    "name": "Touhou: Wonderful Waking World",
+    "repoUrl": "https://github.com/saekaze/thWWW-switch",
+    "nroPath": "sdmc:/switch/thWWW-switch/thWWW-switch.nro"
+  },
+  {
+    "id": "townsmen_nx",
+    "name": "Townsmen",
+    "repoUrl": "https://github.com/Ibnuard/townsmen_nx",
+    "nroPath": "sdmc:/switch/townsmen_nx/townsmen_nx.nro"
+  },
+  {
+    "id": "transformers3dotm_nx",
+    "name": "Transformers: Dark of the Moon",
+    "repoUrl": "https://github.com/mzy1996/Transformers3DOTM-NX",
+    "nroPath": "sdmc:/switch/Transformers3DOTM-NX/Transformers3DOTM-NX.nro"
+  },
+  {
+    "id": "transformers2rotf_nx",
+    "name": "Transformers: Revenge of the Fallen",
+    "repoUrl": "https://github.com/mzy1996/Transformers2ROTF-NX",
+    "nroPath": "sdmc:/switch/Transformers2ROTF-NX/Transformers2ROTF-NX.nro"
+  },
+  {
+    "id": "transformers_nx",
+    "name": "Transformers: The Game",
+    "repoUrl": "https://github.com/iqbalriz/transformers-nx",
+    "nroPath": "sdmc:/switch/transformers-nx/transformers-nx.nro"
+  },
+  {
+    "id": "transformers_war_for_cybertron_nx",
+    "name": "Transformers: War for Cybertron",
+    "repoUrl": "https://github.com/Aspirata/transformers-war-for-cybertron-nx",
+    "nroPath": "sdmc:/switch/transformers-war-for-cybertron-nx/transformers-war-for-cybertron-nx.nro"
+  },
+  {
+    "id": "true_crime_nyc_nx",
+    "name": "True Crime: New York City",
+    "repoUrl": "https://github.com/VadimVF2312/true-crime-nyc-nx",
+    "nroPath": "sdmc:/switch/true-crime-nyc-nx/true-crime-nyc-nx.nro"
+  },
+  {
+    "id": "opentyrian_nx",
+    "name": "Tyrian (opentyrian-nx)",
+    "repoUrl": "https://github.com/theflippedbit/opentyrian-nx",
+    "nroPath": "sdmc:/switch/opentyrian-nx/opentyrian-nx.nro"
+  },
+  {
+    "id": "aota_nx",
+    "name": "Tyrion Cuthbert: Attorney of the Arcane",
+    "repoUrl": "https://github.com/sukalibur9/aota_nx",
+    "nroPath": "sdmc:/switch/aota_nx/aota_nx.nro"
+  },
+  {
+    "id": "undisputed10nx",
+    "name": "UFC Undisputed 2010",
+    "repoUrl": "https://github.com/MisterARP/Undisputed10NX",
+    "nroPath": "sdmc:/switch/Undisputed10NX/Undisputed10NX.nro"
+  },
+  {
+    "id": "undisputed3_nx",
+    "name": "UFC Undisputed 3",
+    "repoUrl": "https://github.com/Biancato-Diego/Undisputed3-NX",
+    "nroPath": "sdmc:/switch/Undisputed3-NX/Undisputed3-NX.nro"
+  },
+  {
+    "id": "umvc3_nx",
+    "name": "Ultimate Marvel vs. Capcom 3",
+    "repoUrl": "https://github.com/woerldonz-pixel/UMVC3_NX",
+    "nroPath": "sdmc:/switch/UMVC3_NX/UMVC3_NX.nro"
+  },
+  {
+    "id": "umvc3_switch",
+    "name": "Ultimate Marvel vs. Capcom 3 (umvc3-switch)",
+    "repoUrl": "https://github.com/banid0y/umvc3-switch",
+    "nroPath": "sdmc:/switch/umvc3-switch/umvc3-switch.nro"
+  },
+  {
+    "id": "usm_switch",
+    "name": "Ultimate Spider-Man",
+    "repoUrl": "https://github.com/the-deshpande/usm_switch",
+    "nroPath": "sdmc:/switch/usm_switch/usm_switch.nro"
+  },
+  {
+    "id": "spiderman_total_mayhem_nx",
+    "name": "Ultimate Spider-Man: Total Mayhem",
+    "repoUrl": "https://github.com/boraeskicioglu/spiderman_total_mayhem_nx",
+    "nroPath": "sdmc:/switch/spiderman_total_mayhem_nx/spiderman_total_mayhem_nx.nro"
+  },
+  {
+    "id": "undertale_yellow_nx",
+    "name": "Undertale Yellow",
+    "repoUrl": "https://github.com/NalienDev/Undertale-Yellow-NX",
+    "nroPath": "sdmc:/switch/Undertale-Yellow-NX/Undertale-Yellow-NX.nro"
+  },
+  {
+    "id": "unreal_nx",
+    "name": "Unreal / Unreal Gold",
+    "repoUrl": "https://github.com/fgsfdsfgs/unreal_nx",
+    "nroPath": "sdmc:/switch/unreal_nx/unreal_nx.nro"
+  },
+  {
+    "id": "vectornx",
+    "name": "Vector",
+    "repoUrl": "https://github.com/harrysof/VectorNX",
+    "nroPath": "sdmc:/switch/VectorNX/VectorNX.nro"
+  },
+  {
+    "id": "vovochka",
+    "name": "Velikolepny Vovochka",
+    "repoUrl": "https://github.com/worthis/Vovochka",
+    "nroPath": "sdmc:/switch/Vovochka/Vovochka.nro"
+  },
+  {
+    "id": "vestavia_hills_classic_switch",
+    "name": "Vestavia Hills Classic",
+    "repoUrl": "https://github.com/MD-Wade/Vestavia-Hills-Classic-Switch",
+    "nroPath": "sdmc:/switch/Vestavia-Hills-Classic-Switch/Vestavia-Hills-Classic-Switch.nro"
+  },
+  {
+    "id": "vf4_nx",
+    "name": "Virtua Fighter 4: Final Tuned",
+    "repoUrl": "https://github.com/toniisound/vf4-nx",
+    "nroPath": "sdmc:/switch/vf4-nx/vf4-nx.nro"
+  },
+  {
+    "id": "sega_vr_disasm",
+    "name": "Virtua Racing Deluxe",
+    "repoUrl": "https://github.com/thorhax/sega-vr-disasm",
+    "nroPath": "sdmc:/switch/sega-vr-disasm/sega-vr-disasm.nro"
+  },
+  {
+    "id": "vukiem_nx",
+    "name": "Vu Kiem Offline",
+    "repoUrl": "https://github.com/BanhMi93P/vukiem-nx",
+    "nroPath": "sdmc:/switch/vukiem-nx/vukiem-nx.nro"
+  },
+  {
+    "id": "super3dx_plus_nx",
+    "name": "Wangan Midnight Maximum Tune 3DX+",
+    "repoUrl": "https://github.com/dev1ce369/super3dx-plus-nx",
+    "nroPath": "sdmc:/switch/super3dx-plus-nx/super3dx-plus-nx.nro"
+  },
+  {
+    "id": "warcraft3_switch",
+    "name": "Warcraft III",
+    "repoUrl": "https://github.com/zqzhuhai-commits/Warcraft3-switch",
+    "nroPath": "sdmc:/switch/Warcraft3-switch/Warcraft3-switch.nro"
+  },
+  {
+    "id": "spacemarine_nx",
+    "name": "Warhammer 40,000: Space Marine",
+    "repoUrl": "https://github.com/BanhMi93P/spacemarine-nx",
+    "nroPath": "sdmc:/switch/spacemarine-nx/spacemarine-nx.nro"
+  },
+  {
+    "id": "vb_wario_land_switch",
+    "name": "Wario Land (Virtual Boy)",
+    "repoUrl": "https://github.com/IgnacioLeivaP/VB-Wario-land-Switch",
+    "nroPath": "sdmc:/switch/VB-Wario-land-Switch/VB-Wario-land-Switch.nro"
+  },
+  {
+    "id": "warioland4_nx",
+    "name": "Wario Land 4",
+    "repoUrl": "https://github.com/Niecks90/warioland4-nx",
+    "nroPath": "sdmc:/switch/warioland4-nx/warioland4-nx.nro"
+  },
+  {
+    "id": "warthog_switch",
+    "name": "Warthog (Halo: Combat Evolved decomp)",
+    "repoUrl": "https://github.com/ChupathingyCE/warthog-switch",
+    "nroPath": "sdmc:/switch/warthog-switch/warthog-switch.nro"
+  },
+  {
+    "id": "nxhalo_releases",
+    "name": "Warthog (Halo: Combat Evolved decomp) (NxHalo-Releases)",
+    "repoUrl": "https://github.com/Jmesmykil/NxHalo-Releases",
+    "nroPath": "sdmc:/switch/NxHalo-Releases/NxHalo-Releases.nro"
+  },
+  {
+    "id": "watchdogs_nx",
+    "name": "Watch Dogs",
+    "repoUrl": "https://github.com/BanhMi93P/watchdogs-nx",
+    "nroPath": "sdmc:/switch/watchdogs-nx/watchdogs-nx.nro"
+  },
+  {
+    "id": "switchfishing_webfishing_demo",
+    "name": "Webfishing Demo (SwitchFishing)",
+    "repoUrl": "https://github.com/mrowfishing/Switchfishing-Webfishing-Demo",
+    "nroPath": "sdmc:/switch/Switchfishing-Webfishing-Demo/Switchfishing-Webfishing-Demo.nro"
+  },
+  {
+    "id": "wmw_nx",
+    "name": "Where's My Water?",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/wmw_nx",
+    "nroPath": "sdmc:/switch/wmw_nx/wmw_nx.nro"
+  },
+  {
+    "id": "wmw2_nx",
+    "name": "Where's My Water? 2",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/wmw2_nx",
+    "nroPath": "sdmc:/switch/wmw2_nx/wmw2_nx.nro"
+  },
+  {
+    "id": "white_album_1998_decomp",
+    "name": "WHITE ALBUM",
+    "repoUrl": "https://github.com/760194962/WHITE-ALBUM-1998-decomp",
+    "nroPath": "sdmc:/switch/WHITE-ALBUM-1998-decomp/WHITE-ALBUM-1998-decomp.nro"
+  },
+  {
+    "id": "sports_collection_nx",
+    "name": "Wii Sports",
+    "repoUrl": "https://github.com/youlaX/sports-collection-nx",
+    "nroPath": "sdmc:/switch/sports-collection-nx/sports-collection-nx.nro"
+  },
+  {
+    "id": "wolfensteinx360_port_switch",
+    "name": "Wolfenstein",
+    "repoUrl": "https://github.com/ipungsx/wolfensteinX360-Port-Switch",
+    "nroPath": "sdmc:/switch/wolfensteinX360-Port-Switch/wolfensteinX360-Port-Switch.nro"
+  },
+  {
+    "id": "wolf4sdl_nx_modern",
+    "name": "Wolfenstein 3D (Wolf4SDL-NX-Modern)",
+    "repoUrl": "https://github.com/Thorhax/Wolf4SDL-NX-Modern",
+    "nroPath": "sdmc:/switch/Wolf4SDL-NX-Modern/Wolf4SDL-NX-Modern.nro"
+  },
+  {
+    "id": "wolfensteintnox360_port_switch",
+    "name": "Wolfenstein: The New Order",
+    "repoUrl": "https://github.com/ipungsx/wolfensteinTNOX360-Port-Switch",
+    "nroPath": "sdmc:/switch/wolfensteinTNOX360-Port-Switch/wolfensteinTNOX360-Port-Switch.nro"
+  },
+  {
+    "id": "woodyre",
+    "name": "Woody Woodpecker: Escape from Buzz Buzzard Park",
+    "repoUrl": "https://github.com/jjmhalew/WoodyRE",
+    "nroPath": "sdmc:/switch/WoodyRE/WoodyRE.nro"
+  },
+  {
+    "id": "wod_nx",
+    "name": "World of Demons",
+    "repoUrl": "https://github.com/BanhMi93P/wod-nx",
+    "nroPath": "sdmc:/switch/wod-nx/wod-nx.nro"
+  },
+  {
+    "id": "wowee_switch",
+    "name": "World of Warcraft: Wrath of the Lich King (WoWee client)",
+    "repoUrl": "https://github.com/joshshiman/wowee-switch",
+    "nroPath": "sdmc:/switch/wowee-switch/wowee-switch.nro"
+  },
+  {
+    "id": "wwe2k14_nx",
+    "name": "WWE 2K14",
+    "repoUrl": "https://github.com/FOTLabs/wwe2k14-nx",
+    "nroPath": "sdmc:/switch/wwe2k14-nx/wwe2k14-nx.nro"
+  },
+  {
+    "id": "wwe_all_star_s_native_port_nintendo_switch",
+    "name": "WWE All Stars",
+    "repoUrl": "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
+    "nroPath": "sdmc:/switch/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch.nro"
+  },
+  {
+    "id": "hctp_nx",
+    "name": "WWE SmackDown! Here Comes the Pain",
+    "repoUrl": "https://github.com/youlaX/hctp-nx",
+    "nroPath": "sdmc:/switch/hctp-nx/hctp-nx.nro"
+  },
+  {
+    "id": "xmow_nx",
+    "name": "X-Men Origins: Wolverine - Uncaged Edition",
+    "repoUrl": "https://github.com/ramonDias07/XMOW-nx",
+    "nroPath": "sdmc:/switch/XMOW-nx/XMOW-nx.nro"
+  },
+  {
+    "id": "yttd_nx",
+    "name": "Your Turn to Die",
+    "repoUrl": "https://github.com/sukalibur9/yttd-nx",
+    "nroPath": "sdmc:/switch/yttd-nx/yttd-nx.nro"
+  },
+  {
+    "id": "yugiohfmr_nx",
+    "name": "Yu-Gi-Oh! Forbidden Memories",
+    "repoUrl": "https://github.com/Hellsing/yugiohfmr-nx",
+    "nroPath": "sdmc:/switch/yugiohfmr-nx/yugiohfmr-nx.nro"
+  },
+  {
+    "id": "nx_yumenikki",
+    "name": "Yume Nikki",
+    "repoUrl": "https://github.com/Electr0Whale/nx-yumenikki",
+    "nroPath": "sdmc:/switch/nx-yumenikki/nx-yumenikki.nro"
+  },
+  {
+    "id": "shipwright_switch",
+    "name": "Zelda: Ocarina of Time, Ship of Harkinian",
+    "repoUrl": "https://github.com/timschneeb/Shipwright-Switch",
+    "nroPath": "sdmc:/switch/Shipwright-Switch/Shipwright-Switch.nro"
+  },
+  {
+    "id": "shipwright",
+    "name": "Zelda: Ocarina of Time, Ship of Harkinian (Shipwright)",
+    "repoUrl": "https://github.com/HarbourMasters/Shipwright",
+    "nroPath": "sdmc:/switch/Shipwright/Shipwright.nro"
+  },
+  {
+    "id": "zeldaolb_new_engine",
+    "name": "Zelda: Oni Link Begins",
+    "repoUrl": "https://github.com/worthis/ZeldaOLB-new-engine",
+    "nroPath": "sdmc:/switch/ZeldaOLB-new-engine/ZeldaOLB-new-engine.nro"
+  },
+  {
+    "id": "oracles_nx",
+    "name": "Zelda: Oracle of Ages",
+    "repoUrl": "https://github.com/toniisound/oracles-nx",
+    "nroPath": "sdmc:/switch/oracles-nx/oracles-nx.nro"
+  },
+  {
+    "id": "phantom_hourglass_recomp_nx",
+    "name": "Zelda: Phantom Hourglass",
+    "repoUrl": "https://github.com/Eladerino/phantom-hourglass-recomp-nx",
+    "nroPath": "sdmc:/switch/phantom-hourglass-recomp-nx/phantom-hourglass-recomp-nx.nro"
+  },
+  {
+    "id": "phantom_tracks_nx",
+    "name": "Zelda: Phantom Hourglass (phantom-tracks-nx)",
+    "repoUrl": "https://github.com/Eladerino/phantom-tracks-nx",
+    "nroPath": "sdmc:/switch/phantom-tracks-nx/phantom-tracks-nx.nro"
+  },
+  {
+    "id": "zeldaroth_new_engine",
+    "name": "Zelda: Return of the Hylian",
+    "repoUrl": "https://github.com/worthis/ZeldaROTH-new-engine",
+    "nroPath": "sdmc:/switch/ZeldaROTH-new-engine/ZeldaROTH-new-engine.nro"
+  },
+  {
+    "id": "zelda3t",
+    "name": "Zelda: Time To Triumph",
+    "repoUrl": "https://github.com/worthis/zelda3t",
+    "nroPath": "sdmc:/switch/zelda3t/zelda3t.nro"
+  },
+  {
+    "id": "zenonia_nx",
+    "name": "Zenonia",
+    "repoUrl": "https://github.com/DI4VOLO-dev/Zenonia_nx",
+    "nroPath": "sdmc:/switch/Zenonia_nx/Zenonia_nx.nro"
+  },
+  {
+    "id": "zerorangerswitch",
+    "name": "ZeroRanger",
+    "repoUrl": "https://github.com/D-Official/ZeroRangerSwitch",
+    "nroPath": "sdmc:/switch/ZeroRangerSwitch/ZeroRangerSwitch.nro"
+  },
+  {
+    "id": "zombieinfection_nx",
+    "name": "Zombie Infection",
+    "repoUrl": "https://github.com/mzy1996/zombieInfection_nx",
+    "nroPath": "sdmc:/switch/zombieInfection_nx/zombieInfection_nx.nro"
+  },
+  {
+    "id": "zombievilleusa_nx",
+    "name": "Zombieville USA",
+    "repoUrl": "https://github.com/simplePsyduck/ZombievilleUSA_nx",
+    "nroPath": "sdmc:/switch/ZombievilleUSA_nx/ZombievilleUSA_nx.nro"
+  },
+  {
+    "id": "zombievilleusa2_nx",
+    "name": "Zombieville USA 2",
+    "repoUrl": "https://github.com/simplePsyduck/ZombievilleUSA2_nx",
+    "nroPath": "sdmc:/switch/ZombievilleUSA2_nx/ZombievilleUSA2_nx.nro"
+  },
+  {
+    "id": "zombotron_nx",
+    "name": "Zombotron Re-Boot",
+    "repoUrl": "https://github.com/stevensnd/zombotron_nx",
+    "nroPath": "sdmc:/switch/zombotron_nx/zombotron_nx.nro"
+  },
+  {
+    "id": "zookeeperdx_nx",
+    "name": "ZOOKEEPER DX",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/zookeeperdx_nx",
+    "nroPath": "sdmc:/switch/zookeeperdx_nx/zookeeperdx_nx.nro"
+  },
+  {
+    "id": "zumasrevenge_nx",
+    "name": "Zuma's Revenge",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/zumasrevenge-nx",
+    "nroPath": "sdmc:/switch/zumasrevenge-nx/zumasrevenge-nx.nro"
   }
 ]
