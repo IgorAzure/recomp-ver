@@ -24,6 +24,12 @@
     "nroPath": "sdmc:/switch/2048/2048.nro"
   },
   {
+    "id": "9dragons_nx",
+    "name": "9Dragons",
+    "repoUrl": "https://github.com/BanhMi93P/9dragons-nx",
+    "nroPath": "sdmc:/switch/9dragons-nx/9dragons-nx.nro"
+  },
+  {
     "id": "keflings_nx",
     "name": "A Kingdom for Keflings",
     "repoUrl": "https://github.com/ChanseyIsTheBest/keflings-nx",
@@ -114,6 +120,18 @@
     "nroPath": "sdmc:/switch/amsterdoom-nintendo-switch-port/amsterdoom-nintendo-switch-port.nro"
   },
   {
+    "id": "angrybirds2_nx",
+    "name": "Angry Birds 2",
+    "repoUrl": "https://github.com/NaGaa95/angrybirds2_nx",
+    "nroPath": "sdmc:/switch/angrybirds2_nx/angrybirds2_nx.nro"
+  },
+  {
+    "id": "angrybirdsas_nx",
+    "name": "Angry Birds Epic",
+    "repoUrl": "https://github.com/xflipperkast/angrybirdsas_nx",
+    "nroPath": "sdmc:/switch/angrybirdsas_nx/angrybirdsas_nx.nro"
+  },
+  {
     "id": "abforever_nx",
     "name": "Angry Birds Forever",
     "repoUrl": "https://github.com/aks796/abforever_nx",
@@ -124,6 +142,18 @@
     "name": "Angry Birds Go!",
     "repoUrl": "https://github.com/WarriorCrystal/ABGoNX",
     "nroPath": "sdmc:/switch/ABGoNX/ABGoNX.nro"
+  },
+  {
+    "id": "angrybirdsjourney_nx",
+    "name": "Angry Birds Journey",
+    "repoUrl": "https://github.com/NaGaa95/angrybirdsjourney_nx",
+    "nroPath": "sdmc:/switch/angrybirdsjourney_nx/angrybirdsjourney_nx.nro"
+  },
+  {
+    "id": "abreloaded_nx",
+    "name": "Angry Birds Reloaded",
+    "repoUrl": "https://github.com/aks796/abreloaded_nx",
+    "nroPath": "sdmc:/switch/abreloaded_nx/abreloaded_nx.nro"
   },
   {
     "id": "abrio_nx",
@@ -142,6 +172,12 @@
     "name": "Angry Birds Star Wars",
     "repoUrl": "https://github.com/aks796/abstarwars_nx",
     "nroPath": "sdmc:/switch/abstarwars_nx/abstarwars_nx.nro"
+  },
+  {
+    "id": "abstarwars2_nx",
+    "name": "Angry Birds Star Wars II",
+    "repoUrl": "https://github.com/markaurel13/abstarwars2_nx",
+    "nroPath": "sdmc:/switch/abstarwars2_nx/abstarwars2_nx.nro"
   },
   {
     "id": "slingshot_animals_recomp",
@@ -240,10 +276,22 @@
     "nroPath": "sdmc:/switch/Barnyard-NX/Barnyard-NX.nro"
   },
   {
+    "id": "bao_nx",
+    "name": "Batman: Arkham Origins",
+    "repoUrl": "https://github.com/FurryLilManChild/BAO-NX",
+    "nroPath": "sdmc:/switch/BAO-NX/BAO-NX.nro"
+  },
+  {
     "id": "battleblockrecomp_nx",
     "name": "BattleBlock Theater",
     "repoUrl": "https://github.com/andresarevalo1/BattleBlockRecomp-NX",
     "nroPath": "sdmc:/switch/BattleBlockRecomp-NX/BattleBlockRecomp-NX.nro"
+  },
+  {
+    "id": "bh2002_nx",
+    "name": "Beach Head 2002",
+    "repoUrl": "https://github.com/Bonanno1234/BH2002-NX",
+    "nroPath": "sdmc:/switch/BH2002-NX/BH2002-NX.nro"
   },
   {
     "id": "beatbanger_nx",
@@ -504,6 +552,12 @@
     "nroPath": "sdmc:/switch/cars2-nx/cars2-nx.nro"
   },
   {
+    "id": "coi_nx",
+    "name": "Castle of Illusion (Android)",
+    "repoUrl": "https://github.com/NaGaa95/coi_nx",
+    "nroPath": "sdmc:/switch/coi_nx/coi_nx.nro"
+  },
+  {
     "id": "mickeyanddonaldcollection_nx",
     "name": "Castle of Illusion Starring Mickey Mouse",
     "repoUrl": "https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX",
@@ -514,6 +568,12 @@
     "name": "CastleMiner Z",
     "repoUrl": "https://github.com/Bizzerowasnotavailable/castleminerz-nx",
     "nroPath": "sdmc:/switch/castleminerz-nx/castleminerz-nx.nro"
+  },
+  {
+    "id": "cv64_nx",
+    "name": "Castlevania 64",
+    "repoUrl": "https://github.com/FurryLilManChild/cv64-nx",
+    "nroPath": "sdmc:/switch/cv64-nx/cv64-nx.nro"
   },
   {
     "id": "cvrevamped_nx",
@@ -616,6 +676,12 @@
     "name": "Command & Conquer: Red Alert 2",
     "repoUrl": "https://github.com/Thorhax/ra2-engine-switch",
     "nroPath": "sdmc:/switch/ra2-engine-switch/ra2-engine-switch.nro"
+  },
+  {
+    "id": "ra3_nx",
+    "name": "Command & Conquer: Red Alert 3",
+    "repoUrl": "https://github.com/Fishnoop/ra3-nx",
+    "nroPath": "sdmc:/switch/ra3-nx/ra3-nx.nro"
   },
   {
     "id": "contra_rebirth_recomp_switch",
@@ -816,6 +882,12 @@
     "nroPath": "sdmc:/switch/DKC2Recomp-NX/DKC2Recomp-NX.nro"
   },
   {
+    "id": "doomiirpg_re_nslite",
+    "name": "Doom II RPG",
+    "repoUrl": "https://github.com/efimandreev0/DoomIIRPG-RE-NSLite",
+    "nroPath": "sdmc:/switch/DoomIIRPG-RE-NSLite/DoomIIRPG-RE-NSLite.nro"
+  },
+  {
     "id": "downhill_revived",
     "name": "Downhill Domination",
     "repoUrl": "https://github.com/marmota94/downhill-revived",
@@ -874,6 +946,12 @@
     "name": "Dungeon Hunter 2",
     "repoUrl": "https://github.com/iqbalriz/dungeonhunter2_nx",
     "nroPath": "sdmc:/switch/dungeonhunter2_nx/dungeonhunter2_nx.nro"
+  },
+  {
+    "id": "dynomite_nx",
+    "name": "Dynomite! Deluxe",
+    "repoUrl": "https://github.com/Bonanno1234/Dynomite-NX",
+    "nroPath": "sdmc:/switch/Dynomite-NX/Dynomite-NX.nro"
   },
   {
     "id": "earntodie_nx",
@@ -942,6 +1020,12 @@
     "nroPath": "sdmc:/switch/F-Cry3-NX/F-Cry3-NX.nro"
   },
   {
+    "id": "f_crybd_nx",
+    "name": "Far Cry 3: Blood Dragon",
+    "repoUrl": "https://github.com/plv890/F-CryBD-NX",
+    "nroPath": "sdmc:/switch/F-CryBD-NX/F-CryBD-NX.nro"
+  },
+  {
     "id": "fc4_nx",
     "name": "Far Cry 4",
     "repoUrl": "https://github.com/Steammaker212/FC4-NX",
@@ -1002,6 +1086,12 @@
     "nroPath": "sdmc:/switch/FFXIII-2-NX/FFXIII-2-NX.nro"
   },
   {
+    "id": "fepor_nx",
+    "name": "Fire Emblem: Path of Radiance",
+    "repoUrl": "https://github.com/seaman-271/fepor-nx",
+    "nroPath": "sdmc:/switch/fepor-nx/fepor-nx.nro"
+  },
+  {
     "id": "fnia_nx",
     "name": "Five Nights in Anime v5",
     "repoUrl": "https://github.com/Bizzerowasnotavailable/fnia-nx",
@@ -1024,6 +1114,18 @@
     "name": "Forsaken",
     "repoUrl": "https://github.com/lantus/forsaken-nx",
     "nroPath": "sdmc:/switch/forsaken-nx/forsaken-nx.nro"
+  },
+  {
+    "id": "fh1_nx",
+    "name": "Forza Horizon",
+    "repoUrl": "https://github.com/KazekiKitten/fh1-nx",
+    "nroPath": "sdmc:/switch/fh1-nx/fh1-nx.nro"
+  },
+  {
+    "id": "fh2_recompiled_nx",
+    "name": "Forza Horizon 2",
+    "repoUrl": "https://github.com/santiagax99/fh2-recompiled-nx",
+    "nroPath": "sdmc:/switch/fh2-recompiled-nx/fh2-recompiled-nx.nro"
   },
   {
     "id": "freekstyle_nx",
@@ -1440,10 +1542,34 @@
     "nroPath": "sdmc:/switch/ReChan-Switch/ReChan-Switch.nro"
   },
   {
+    "id": "eon_nx",
+    "name": "James Bond 007: Everything or Nothing",
+    "repoUrl": "https://github.com/thcolin/eon-nx",
+    "nroPath": "sdmc:/switch/eon-nx/eon-nx.nro"
+  },
+  {
+    "id": "frwl_nx",
+    "name": "James Bond 007: From Russia with Love",
+    "repoUrl": "https://github.com/thcolin/frwl-nx",
+    "nroPath": "sdmc:/switch/frwl-nx/frwl-nx.nro"
+  },
+  {
+    "id": "nightfire_nx",
+    "name": "James Bond 007: Nightfire",
+    "repoUrl": "https://github.com/thcolin/nightfire-nx",
+    "nroPath": "sdmc:/switch/nightfire-nx/nightfire-nx.nro"
+  },
+  {
     "id": "avatar_nx",
     "name": "James Cameron's Avatar",
     "repoUrl": "https://github.com/iqbalriz/avatar_nx",
     "nroPath": "sdmc:/switch/avatar_nx/avatar_nx.nro"
+  },
+  {
+    "id": "jellycar",
+    "name": "JellyCar",
+    "repoUrl": "https://github.com/DrakonPL/JellyCar",
+    "nroPath": "sdmc:/switch/JellyCar/JellyCar.nro"
   },
   {
     "id": "jetforcegemini_nx",
@@ -1600,6 +1726,12 @@
     "name": "Mafia: The City of Lost Heaven",
     "repoUrl": "https://github.com/csskillbad/Mafia-City-of-Lost-Heaven-Switch-Port",
     "nroPath": "sdmc:/switch/Mafia-City-of-Lost-Heaven-Switch-Port/Mafia-City-of-Lost-Heaven-Switch-Port.nro"
+  },
+  {
+    "id": "magi_nation_nx",
+    "name": "Magi Nation",
+    "repoUrl": "https://github.com/BelmontSlayer/Magi-Nation-NX",
+    "nroPath": "sdmc:/switch/Magi-Nation-NX/Magi-Nation-NX.nro"
   },
   {
     "id": "m09_nx",
@@ -1774,6 +1906,12 @@
     "name": "Megabonk",
     "repoUrl": "https://github.com/BanhMi93P/megabonk-nx",
     "nroPath": "sdmc:/switch/megabonk-nx/megabonk-nx.nro"
+  },
+  {
+    "id": "mbaa_native_port",
+    "name": "MELTY BLOOD Actress Again Current Code",
+    "repoUrl": "https://github.com/Bread1Bekon/MBAA-native-port",
+    "nroPath": "sdmc:/switch/MBAA-native-port/MBAA-native-port.nro"
   },
   {
     "id": "mercenaries2_nx",
@@ -1968,6 +2106,12 @@
     "nroPath": "sdmc:/switch/STREETV2-NX/STREETV2-NX.nro"
   },
   {
+    "id": "ncaa14_nx",
+    "name": "NCAA Football 14",
+    "repoUrl": "https://github.com/16bryxn/ncaa14-nx",
+    "nroPath": "sdmc:/switch/ncaa14-nx/ncaa14-nx.nro"
+  },
+  {
     "id": "hotpursuitnx",
     "name": "Need for Speed II: Special Edition",
     "repoUrl": "https://github.com/PalindromicBreadLoaf/HotPursuitNX",
@@ -2116,6 +2260,12 @@
     "name": "OutRun 2006: Coast 2 Coast",
     "repoUrl": "https://github.com/r4dius/outrun2-decomp",
     "nroPath": "sdmc:/switch/outrun2-decomp/outrun2-decomp.nro"
+  },
+  {
+    "id": "outrunners_port",
+    "name": "OutRunners",
+    "repoUrl": "https://github.com/cheviman/outrunners-port",
+    "nroPath": "sdmc:/switch/outrunners-port/outrunners-port.nro"
   },
   {
     "id": "papapear_nx",
@@ -2958,6 +3108,12 @@
     "nroPath": "sdmc:/switch/RogueLeaderNX/RogueLeaderNX.nro"
   },
   {
+    "id": "rs64_nx",
+    "name": "Star Wars: Rogue Squadron",
+    "repoUrl": "https://github.com/FurryLilManChild/rs64-nx",
+    "nroPath": "sdmc:/switch/rs64-nx/rs64-nx.nro"
+  },
+  {
     "id": "osbm",
     "name": "Starbound",
     "repoUrl": "https://github.com/RohanBhattacharyya/oSBM",
@@ -3052,6 +3208,12 @@
     "name": "Super Mario 127",
     "repoUrl": "https://github.com/aks796/sm127_nx",
     "nroPath": "sdmc:/switch/sm127_nx/sm127_nx.nro"
+  },
+  {
+    "id": "sm3dl_nx",
+    "name": "Super Mario 3D Land",
+    "repoUrl": "https://github.com/Thorhax/sm3dl-nx",
+    "nroPath": "sdmc:/switch/sm3dl-nx/sm3dl-nx.nro"
   },
   {
     "id": "sm63redux_nx",
@@ -3304,6 +3466,12 @@
     "name": "The Legend of Zelda: A Link Between Worlds (albw-switch)",
     "repoUrl": "https://github.com/starboard-nx/albw-switch",
     "nroPath": "sdmc:/switch/albw-switch/albw-switch.nro"
+  },
+  {
+    "id": "legomovie_nx",
+    "name": "The LEGO Movie Videogame",
+    "repoUrl": "https://github.com/16bryxn/legomovie-nx",
+    "nroPath": "sdmc:/switch/legomovie-nx/legomovie-nx.nro"
   },
   {
     "id": "reditus_regis_nx",
@@ -3600,6 +3768,12 @@
     "nroPath": "sdmc:/switch/Vestavia-Hills-Classic-Switch/Vestavia-Hills-Classic-Switch.nro"
   },
   {
+    "id": "vf1_recomp_nx",
+    "name": "Virtua Fighter",
+    "repoUrl": "https://github.com/toniisound/vf1-recomp-nx",
+    "nroPath": "sdmc:/switch/vf1-recomp-nx/vf1-recomp-nx.nro"
+  },
+  {
     "id": "vf4_nx",
     "name": "Virtua Fighter 4: Final Tuned",
     "repoUrl": "https://github.com/toniisound/vf4-nx",
@@ -3706,6 +3880,12 @@
     "name": "Wolfenstein 3D (Wolf4SDL-NX-Modern)",
     "repoUrl": "https://github.com/Thorhax/Wolf4SDL-NX-Modern",
     "nroPath": "sdmc:/switch/Wolf4SDL-NX-Modern/Wolf4SDL-NX-Modern.nro"
+  },
+  {
+    "id": "wolfensteinrpg_re_nslite",
+    "name": "Wolfenstein RPG",
+    "repoUrl": "https://github.com/efimandreev0/WolfensteinRPG-RE-NSLite",
+    "nroPath": "sdmc:/switch/WolfensteinRPG-RE-NSLite/WolfensteinRPG-RE-NSLite.nro"
   },
   {
     "id": "wolfensteintnox360_port_switch",
