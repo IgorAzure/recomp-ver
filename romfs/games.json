@@ -1,0 +1,14 @@
+[
+  {
+    "id": "dantheman_nx",
+    "name": "Dan the Man",
+    "repoUrl": "https://github.com/hazevauks/dantheman_nx",
+    "nroPath": "sdmc:/switch/dantheman_nx/dantheman_nx.nro"
+  },
+  {
+    "id": "a8retry_nx",
+    "name": "Asphalt 8: Airborne Retry",
+    "repoUrl": "https://github.com/aks796/a8retry_nx",
+    "nroPath": "sdmc:/switch/a8retry_nx/a8retry_nx.nro"
+  }
+]

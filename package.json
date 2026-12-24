@@ -1,0 +1,26 @@
+{
+  "name": "recomp-ver",
+  "version": "0.0.0",
+  "private": true,
+  "description": "",
+  "scripts": {
+    "build": "esbuild --bundle --sourcemap --sources-content=false --target=es2022 --format=esm --outdir=romfs src/main.ts",
+    "nro": "nxjs-nro",
+    "nsp": "nxjs-nsp"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nx.js/nro": "^1.0.0-beta.8",
+    "@nx.js/nsp": "^1.0.0-beta.8",
+    "@nx.js/runtime": "^1.0.0-beta.8",
+    "esbuild": "^0.27.3"
+  },
+  "author": {
+    "name": "IgorAzure",
+    "email": "https.igor02@gmail.com"
+  },
+  "nacp": {
+    "id": "01b3e5c4be3e0000",
+    "title": "RecompVer"
+  }
+}
