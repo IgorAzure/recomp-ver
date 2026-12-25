@@ -3624,6 +3624,12 @@
     "nroPath": "sdmc:/switch/TCRSV2x360-Port-Switch/TCRSV2x360-Port-Switch.nro"
   },
   {
+    "id": "tom_clancy_s_splinter_cell_gamecube_statically_recompiled_to_nintendo_switch",
+    "name": "Tom Clancy's Splinter Cell",
+    "repoUrl": "https://github.com/VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
+    "nroPath": "sdmc:/switch/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch.nro"
+  },
+  {
     "id": "thug2_nx",
     "name": "Tony Hawk's Underground 2",
     "repoUrl": "https://github.com/ip-xc/thug2-nx",
@@ -3688,6 +3694,18 @@
     "name": "True Crime: New York City",
     "repoUrl": "https://github.com/VadimVF2312/true-crime-nyc-nx",
     "nroPath": "sdmc:/switch/true-crime-nyc-nx/true-crime-nyc-nx.nro"
+  },
+  {
+    "id": "true_crime_nyc_gc_nx",
+    "name": "True Crime: New York City (true-crime-nyc-gc-nx)",
+    "repoUrl": "https://github.com/VadimVF2312/true-crime-nyc-gc-nx",
+    "nroPath": "sdmc:/switch/true-crime-nyc-gc-nx/true-crime-nyc-gc-nx.nro"
+  },
+  {
+    "id": "rekanged",
+    "name": "True Crime: Streets of LA",
+    "repoUrl": "https://github.com/VadimVF2312/ReKANGED",
+    "nroPath": "sdmc:/switch/ReKANGED/ReKANGED.nro"
   },
   {
     "id": "opentyrian_nx",
@@ -3946,6 +3964,12 @@
     "name": "Yu-Gi-Oh! Forbidden Memories",
     "repoUrl": "https://github.com/Hellsing/yugiohfmr-nx",
     "nroPath": "sdmc:/switch/yugiohfmr-nx/yugiohfmr-nx.nro"
+  },
+  {
+    "id": "fbk_nx",
+    "name": "Yu-Gi-Oh! The Falsebound Kingdom",
+    "repoUrl": "https://github.com/bgabrielescobar/fbk-nx",
+    "nroPath": "sdmc:/switch/fbk-nx/fbk-nx.nro"
   },
   {
     "id": "nx_yumenikki",
