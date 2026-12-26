@@ -252,6 +252,12 @@
     "nroPath": "sdmc:/switch/badpiggies_nx/badpiggies_nx.nro"
   },
   {
+    "id": "bakugandotc_nx",
+    "name": "Bakugan: Defenders of the Core",
+    "repoUrl": "https://github.com/notrealryan/bakugandotc-nx",
+    "nroPath": "sdmc:/switch/bakugandotc-nx/bakugandotc-nx.nro"
+  },
+  {
     "id": "baldi_nx",
     "name": "Baldi's Basics Classic",
     "repoUrl": "https://github.com/ChanseyIsTheBest/baldi_nx",
@@ -1086,6 +1092,12 @@
     "nroPath": "sdmc:/switch/Enigma/Enigma.nro"
   },
   {
+    "id": "enslaved_nx",
+    "name": "Enslaved: Odyssey to the West",
+    "repoUrl": "https://github.com/BlackDes1/Enslaved-NX",
+    "nroPath": "sdmc:/switch/Enslaved-NX/Enslaved-NX.nro"
+  },
+  {
     "id": "euphoria_switch",
     "name": "Euphoria HD",
     "repoUrl": "https://github.com/syhily/euphoria-switch",
@@ -1114,6 +1126,12 @@
     "name": "Fable II",
     "repoUrl": "https://github.com/Ad0ky/Fable-2-Recomp",
     "nroPath": "sdmc:/switch/Fable-2-Recomp/Fable-2-Recomp.nro"
+  },
+  {
+    "id": "fable_nx",
+    "name": "Fable: The Lost Chapters",
+    "repoUrl": "https://github.com/ip-xc/fable-nx",
+    "nroPath": "sdmc:/switch/fable-nx/fable-nx.nro"
   },
   {
     "id": "f3nx",
@@ -1260,10 +1278,10 @@
     "nroPath": "sdmc:/switch/FFXIII-2-NX/FFXIII-2-NX.nro"
   },
   {
-    "id": "fepor_nx",
+    "id": "pathofradiance_nx",
     "name": "Fire Emblem: Path of Radiance",
-    "repoUrl": "https://github.com/seaman-271/fepor-nx",
-    "nroPath": "sdmc:/switch/fepor-nx/fepor-nx.nro"
+    "repoUrl": "https://github.com/seaman-271/PathofRadiance-NX",
+    "nroPath": "sdmc:/switch/PathofRadiance-NX/PathofRadiance-NX.nro"
   },
   {
     "id": "fnia_nx",
@@ -1566,6 +1584,12 @@
     "nroPath": "sdmc:/switch/h2nx/h2nx.nro"
   },
   {
+    "id": "opence_nx",
+    "name": "Halo: Combat Evolved (OpenCE-nx)",
+    "repoUrl": "https://github.com/seamusduncmcgrath/OpenCE-nx",
+    "nroPath": "sdmc:/switch/OpenCE-nx/OpenCE-nx.nro"
+  },
+  {
     "id": "haloreach_nx",
     "name": "Halo: Reach",
     "repoUrl": "https://github.com/Boss-Shifu/haloreach-nx",
@@ -1612,6 +1636,12 @@
     "name": "Heart Star",
     "repoUrl": "https://github.com/ChanseyIsTheBest/heartstar_nx",
     "nroPath": "sdmc:/switch/heartstar_nx/heartstar_nx.nro"
+  },
+  {
+    "id": "helltaker_switch",
+    "name": "Helltaker",
+    "repoUrl": "https://github.com/D3fau4/Helltaker-switch",
+    "nroPath": "sdmc:/switch/Helltaker-switch/Helltaker-switch.nro"
   },
   {
     "id": "heroofsparta_nx",
@@ -1734,6 +1764,12 @@
     "nroPath": "sdmc:/switch/iceage2-sw/iceage2-sw.nro"
   },
   {
+    "id": "ico_nx",
+    "name": "Ico",
+    "repoUrl": "https://github.com/thcolin/ico-nx",
+    "nroPath": "sdmc:/switch/ico-nx/ico-nx.nro"
+  },
+  {
     "id": "ilomilo_nx",
     "name": "ilomilo",
     "repoUrl": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
@@ -1768,6 +1804,12 @@
     "name": "Jackie Chan Stuntmaster",
     "repoUrl": "https://github.com/CostelaCNX/ReChan-Switch",
     "nroPath": "sdmc:/switch/ReChan-Switch/ReChan-Switch.nro"
+  },
+  {
+    "id": "jak_project_nx",
+    "name": "Jak and Daxter: The Precursor Legacy",
+    "repoUrl": "https://github.com/fildicio/jak-project-nx",
+    "nroPath": "sdmc:/switch/jak-project-nx/jak-project-nx.nro"
   },
   {
     "id": "eon_nx",
@@ -1806,6 +1848,12 @@
     "nroPath": "sdmc:/switch/jetforcegemini-nx/jetforcegemini-nx.nro"
   },
   {
+    "id": "jet_set_radio_nx",
+    "name": "Jet Set Radio (Android)",
+    "repoUrl": "https://github.com/lemasterxar5/jet-set-radio-nx",
+    "nroPath": "sdmc:/switch/jet-set-radio-nx/jet-set-radio-nx.nro"
+  },
+  {
     "id": "jsrf_nx",
     "name": "Jet Set Radio Future",
     "repoUrl": "https://github.com/skeammer/jsrf-nx",
@@ -1836,6 +1884,12 @@
     "nroPath": "sdmc:/switch/kanelynch-nx/kanelynch-nx.nro"
   },
   {
+    "id": "lab3d_sdl",
+    "name": "Ken's Labyrinth",
+    "repoUrl": "https://github.com/sacredbanana/lab3d-sdl",
+    "nroPath": "sdmc:/switch/lab3d-sdl/lab3d-sdl.nro"
+  },
+  {
     "id": "ketsui_nx",
     "name": "Ketsui: Kizuna Jigoku Tachi Extra",
     "repoUrl": "https://github.com/ChanseyIsTheBest/ketsui-nx",
@@ -1852,6 +1906,18 @@
     "name": "Killer Bean Unleashed",
     "repoUrl": "https://github.com/ChanseyIsTheBest/killerbean_nx",
     "nroPath": "sdmc:/switch/killerbean_nx/killerbean_nx.nro"
+  },
+  {
+    "id": "killer_instinct_nx_modern",
+    "name": "Killer Instinct",
+    "repoUrl": "https://github.com/Thorhax/Killer-Instinct-NX-Modern",
+    "nroPath": "sdmc:/switch/Killer-Instinct-NX-Modern/Killer-Instinct-NX-Modern.nro"
+  },
+  {
+    "id": "killer_instinct_2_nx_modern",
+    "name": "Killer Instinct 2",
+    "repoUrl": "https://github.com/Thorhax/Killer-Instinct-2-NX-Modern",
+    "nroPath": "sdmc:/switch/Killer-Instinct-2-NX-Modern/Killer-Instinct-2-NX-Modern.nro"
   },
   {
     "id": "kh358_nx",
@@ -1948,6 +2014,12 @@
     "name": "Madagascar: Escape 2 Africa",
     "repoUrl": "https://github.com/JohnJames29/ME2A-NX",
     "nroPath": "sdmc:/switch/ME2A-NX/ME2A-NX.nro"
+  },
+  {
+    "id": "mf2_nx",
+    "name": "Mafia II",
+    "repoUrl": "https://github.com/recomp-nx/mf2_nx",
+    "nroPath": "sdmc:/switch/mf2_nx/mf2_nx.nro"
   },
   {
     "id": "mafia_city_of_lost_heaven_switch_port",
@@ -2154,6 +2226,12 @@
     "nroPath": "sdmc:/switch/Mercenaries2-NX/Mercenaries2-NX.nro"
   },
   {
+    "id": "mgsgz_recomp",
+    "name": "Metal Gear Solid V: Ground Zeroes",
+    "repoUrl": "https://github.com/davidwstt/mgsgz-recomp",
+    "nroPath": "sdmc:/switch/mgsgz-recomp/mgsgz-recomp.nro"
+  },
+  {
     "id": "mgsv_recomp",
     "name": "Metal Gear Solid V: The Phantom Pain",
     "repoUrl": "https://github.com/davidwstt/mgsv-recomp",
@@ -2188,6 +2266,12 @@
     "name": "Midnight Club 2",
     "repoUrl": "https://github.com/DevCrashDay/mc22nx",
     "nroPath": "sdmc:/switch/mc22nx/mc22nx.nro"
+  },
+  {
+    "id": "mcdub3_nx",
+    "name": "Midnight Club 3: DUB Edition / Remix",
+    "repoUrl": "https://github.com/laureladastra/mcdub3-nx",
+    "nroPath": "sdmc:/switch/mcdub3-nx/mcdub3-nx.nro"
   },
   {
     "id": "mcla_nx",
@@ -3630,6 +3714,12 @@
     "nroPath": "sdmc:/switch/tasm2_nx/tasm2_nx.nro"
   },
   {
+    "id": "re_tasm2_nx",
+    "name": "The Amazing Spider-Man 2 (re_tasm2-nx)",
+    "repoUrl": "https://github.com/daitama/re_tasm2-nx",
+    "nroPath": "sdmc:/switch/re_tasm2-nx/re_tasm2-nx.nro"
+  },
+  {
     "id": "pepperland_nx",
     "name": "The Beatles: Rock Band",
     "repoUrl": "https://github.com/SantiBros/Pepperland-NX",
@@ -4266,14 +4356,8 @@
     "nroPath": "sdmc:/switch/oracles-nx/oracles-nx.nro"
   },
   {
-    "id": "phantom_hourglass_recomp_nx",
-    "name": "Zelda: Phantom Hourglass",
-    "repoUrl": "https://github.com/Eladerino/phantom-hourglass-recomp-nx",
-    "nroPath": "sdmc:/switch/phantom-hourglass-recomp-nx/phantom-hourglass-recomp-nx.nro"
-  },
-  {
     "id": "phantom_tracks_nx",
-    "name": "Zelda: Phantom Hourglass (phantom-tracks-nx)",
+    "name": "Zelda: Phantom Hourglass",
     "repoUrl": "https://github.com/Eladerino/phantom-tracks-nx",
     "nroPath": "sdmc:/switch/phantom-tracks-nx/phantom-tracks-nx.nro"
   },
@@ -4306,6 +4390,12 @@
     "name": "Zombie Infection",
     "repoUrl": "https://github.com/mzy1996/zombieInfection_nx",
     "nroPath": "sdmc:/switch/zombieInfection_nx/zombieInfection_nx.nro"
+  },
+  {
+    "id": "zombieshooter_nx",
+    "name": "Zombie Shooter",
+    "repoUrl": "https://github.com/bonanno1234/zombieshooter-nx",
+    "nroPath": "sdmc:/switch/zombieshooter-nx/zombieshooter-nx.nro"
   },
   {
     "id": "zombievilleusa_nx",
