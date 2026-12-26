@@ -564,6 +564,12 @@
     "nroPath": "sdmc:/switch/cars2-nx/cars2-nx.nro"
   },
   {
+    "id": "cars_fast_nx",
+    "name": "Cars: Fast as Lightning",
+    "repoUrl": "https://github.com/muhilhammau/Cars-Fast-nx",
+    "nroPath": "sdmc:/switch/Cars-Fast-nx/Cars-Fast-nx.nro"
+  },
+  {
     "id": "coi_nx",
     "name": "Castle of Illusion (Android)",
     "repoUrl": "https://github.com/NaGaa95/coi_nx",
@@ -592,6 +598,12 @@
     "name": "Castlevania ReVamped (fan game)",
     "repoUrl": "https://github.com/bshurikan/cvrevamped_nx",
     "nroPath": "sdmc:/switch/cvrevamped_nx/cvrevamped_nx.nro"
+  },
+  {
+    "id": "clos2_nx",
+    "name": "Castlevania: Lords of Shadow 2",
+    "repoUrl": "https://github.com/jetstrike94/clos2-nx",
+    "nroPath": "sdmc:/switch/clos2-nx/clos2-nx.nro"
   },
   {
     "id": "rondo_nx",
@@ -1458,6 +1470,12 @@
     "nroPath": "sdmc:/switch/GT4-revisited/GT4-revisited.nro"
   },
   {
+    "id": "gt4_revisited_switch",
+    "name": "Gran Turismo 4 (GT4-revisited-Switch)",
+    "repoUrl": "https://github.com/ArakiW/GT4-revisited-Switch",
+    "nroPath": "sdmc:/switch/GT4-revisited-Switch/GT4-revisited-Switch.nro"
+  },
+  {
     "id": "gta3_nx",
     "name": "Grand Theft Auto III",
     "repoUrl": "https://github.com/mariob0y/gta3-nx",
@@ -1570,6 +1588,12 @@
     "name": "Harry Potter and the Chamber of Secrets",
     "repoUrl": "https://github.com/the-deshpande/hp2_switch",
     "nroPath": "sdmc:/switch/hp2_switch/hp2_switch.nro"
+  },
+  {
+    "id": "hp1_nx",
+    "name": "Harry Potter and the Philosopher's Stone",
+    "repoUrl": "https://github.com/cyberpunkych/hp1-nx",
+    "nroPath": "sdmc:/switch/hp1-nx/hp1-nx.nro"
   },
   {
     "id": "harrypotter3nx",
@@ -2080,6 +2104,12 @@
     "name": "Max Payne 2: The Fall of Max Payne",
     "repoUrl": "https://github.com/maafeu/MPayne2-nx",
     "nroPath": "sdmc:/switch/MPayne2-nx/MPayne2-nx.nro"
+  },
+  {
+    "id": "mpayne3_nx",
+    "name": "Max Payne 3",
+    "repoUrl": "https://github.com/maafeu/MPayne3-nx",
+    "nroPath": "sdmc:/switch/MPayne3-nx/MPayne3-nx.nro"
   },
   {
     "id": "medabots_nx",
@@ -3264,6 +3294,12 @@
     "nroPath": "sdmc:/switch/edge_of_time_nx/edge_of_time_nx.nro"
   },
   {
+    "id": "smwos_nx",
+    "name": "Spider-Man: Web of Shadows",
+    "repoUrl": "https://github.com/Zumoly/smwos-nx",
+    "nroPath": "sdmc:/switch/smwos-nx/smwos-nx.nro"
+  },
+  {
     "id": "scbl_nx",
     "name": "Splinter Cell: Blacklist",
     "repoUrl": "https://github.com/itouchdennis/scbl-nx",
@@ -3658,6 +3694,12 @@
     "name": "The Executive",
     "repoUrl": "https://github.com/ChanseyIsTheBest/the_executive_nx",
     "nroPath": "sdmc:/switch/the_executive_nx/the_executive_nx.nro"
+  },
+  {
+    "id": "the_getaway_nx",
+    "name": "The Getaway",
+    "repoUrl": "https://github.com/VadimVF2312/the-getaway-nx",
+    "nroPath": "sdmc:/switch/the-getaway-nx/the-getaway-nx.nro"
   },
   {
     "id": "getaway_black_monday_nx",
