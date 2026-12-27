@@ -420,6 +420,12 @@
     "nroPath": "sdmc:/switch/bouncemasters_nx/bouncemasters_nx.nro"
   },
   {
+    "id": "bdd3_nx",
+    "name": "Brazilian Drug Dealer 3",
+    "repoUrl": "https://github.com/Bizzerowasnotavailable/bdd3-nx",
+    "nroPath": "sdmc:/switch/bdd3-nx/bdd3-nx.nro"
+  },
+  {
     "id": "broguece",
     "name": "Brogue: Community Edition",
     "repoUrl": "https://github.com/capsterx-switch/broguece",
@@ -1494,10 +1500,10 @@
     "nroPath": "sdmc:/switch/gow-betrayal-nx/gow-betrayal-nx.nro"
   },
   {
-    "id": "project_dam_nx",
+    "id": "project_dam_nx_old",
     "name": "GoldenEye 007",
-    "repoUrl": "https://github.com/christphe/project-dam-nx",
-    "nroPath": "sdmc:/switch/project-dam-nx/project-dam-nx.nro"
+    "repoUrl": "https://github.com/christphe/project-dam-nx-old",
+    "nroPath": "sdmc:/switch/project-dam-nx-old/project-dam-nx-old.nro"
   },
   {
     "id": "gradius_rebirth_recomp",
@@ -1956,6 +1962,12 @@
     "nroPath": "sdmc:/switch/kh358-nx/kh358-nx.nro"
   },
   {
+    "id": "kirbyairride_nx",
+    "name": "Kirby Air Ride",
+    "repoUrl": "https://github.com/dimadibil1337-a11y/KirbyAirRide-NX",
+    "nroPath": "sdmc:/switch/KirbyAirRide-NX/KirbyAirRide-NX.nro"
+  },
+  {
     "id": "mass_attack_nx",
     "name": "Kirby Mass Attack",
     "repoUrl": "https://github.com/xflipperkast/mass-attack-nx",
@@ -2152,6 +2164,12 @@
     "name": "Mario Kart: Super Circuit",
     "repoUrl": "https://github.com/Niecks90/mksc-nx",
     "nroPath": "sdmc:/switch/mksc-nx/mksc-nx.nro"
+  },
+  {
+    "id": "starroll_nx",
+    "name": "Mario Party",
+    "repoUrl": "https://github.com/Yirr777/StarRoll-NX",
+    "nroPath": "sdmc:/switch/StarRoll-NX/StarRoll-NX.nro"
   },
   {
     "id": "partyboard_nx",
@@ -2628,6 +2646,12 @@
     "nroPath": "sdmc:/switch/outrunners-port/outrunners-port.nro"
   },
   {
+    "id": "pt_nx",
+    "name": "P.T.",
+    "repoUrl": "https://github.com/r4lix/pt-nx",
+    "nroPath": "sdmc:/switch/pt-nx/pt-nx.nro"
+  },
+  {
     "id": "papapear_nx",
     "name": "Papa Pear Saga",
     "repoUrl": "https://github.com/ChanseyIsTheBest/papapear_nx",
@@ -2656,6 +2680,24 @@
     "name": "Papa's Pizzeria To Go!",
     "repoUrl": "https://github.com/xflipperkast/papapizzatg_nx",
     "nroPath": "sdmc:/switch/papapizzatg_nx/papapizzatg_nx.nro"
+  },
+  {
+    "id": "paperboat_nx_modern",
+    "name": "Paper Mario",
+    "repoUrl": "https://github.com/Thorhax/PaperBoat-NX-Modern",
+    "nroPath": "sdmc:/switch/PaperBoat-NX-Modern/PaperBoat-NX-Modern.nro"
+  },
+  {
+    "id": "papersplease_nx",
+    "name": "Papers, Please",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/papersplease_nx",
+    "nroPath": "sdmc:/switch/papersplease_nx/papersplease_nx.nro"
+  },
+  {
+    "id": "peggle1_nx",
+    "name": "Peggle",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/peggle1-nx",
+    "nroPath": "sdmc:/switch/peggle1-nx/peggle1-nx.nro"
   },
   {
     "id": "peggle2_nx",
@@ -2710,6 +2752,24 @@
     "name": "Pizza vs. Skeletons",
     "repoUrl": "https://github.com/ChanseyIsTheBest/pvs_nx",
     "nroPath": "sdmc:/switch/pvs_nx/pvs_nx.nro"
+  },
+  {
+    "id": "pvz2_nx",
+    "name": "Plants vs. Zombies 2",
+    "repoUrl": "https://github.com/xflipperkast/PVZ2_NX",
+    "nroPath": "sdmc:/switch/PVZ2_NX/PVZ2_NX.nro"
+  },
+  {
+    "id": "pvz_fusion_en_nx",
+    "name": "Plants vs. Zombies Fusion / Reflourished",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/pvz_fusion_en_nx",
+    "nroPath": "sdmc:/switch/pvz_fusion_en_nx/pvz_fusion_en_nx.nro"
+  },
+  {
+    "id": "pvz_touch_nx",
+    "name": "Plants vs. Zombies Touch",
+    "repoUrl": "https://github.com/aks796/pvz_touch_nx",
+    "nroPath": "sdmc:/switch/pvz_touch_nx/pvz_touch_nx.nro"
   },
   {
     "id": "pvzdlc_nx",
@@ -2989,7 +3049,7 @@
   },
   {
     "id": "return_to_castle_nx",
-    "name": "Return to Castle Wolfenstein (return-to-castle-nx)",
+    "name": "Return to Castle Wolfenstein",
     "repoUrl": "https://github.com/g-brrzzn/return-to-castle-nx",
     "nroPath": "sdmc:/switch/return-to-castle-nx/return-to-castle-nx.nro"
   },
@@ -3046,6 +3106,12 @@
     "name": "Robert Ludlum's The Bourne Conspiracy",
     "repoUrl": "https://github.com/zhtipu/Bourne-NX",
     "nroPath": "sdmc:/switch/Bourne-NX/Bourne-NX.nro"
+  },
+  {
+    "id": "rct1_sw",
+    "name": "RollerCoaster Tycoon",
+    "repoUrl": "https://github.com/victorgrodriguesm7/rct1-sw",
+    "nroPath": "sdmc:/switch/rct1-sw/rct1-sw.nro"
   },
   {
     "id": "scars_n64recomp",
@@ -3186,10 +3252,40 @@
     "nroPath": "sdmc:/switch/shrekNX/shrekNX.nro"
   },
   {
+    "id": "silent_hill_decomp_nx",
+    "name": "Silent Hill",
+    "repoUrl": "https://github.com/DerilDX/silent-hill-decomp-nx",
+    "nroPath": "sdmc:/switch/silent-hill-decomp-nx/silent-hill-decomp-nx.nro"
+  },
+  {
+    "id": "sh2_nx",
+    "name": "Silent Hill 2",
+    "repoUrl": "https://github.com/cutarev/sh2-nx",
+    "nroPath": "sdmc:/switch/sh2-nx/sh2-nx.nro"
+  },
+  {
+    "id": "silent_hill_hd_collection_nx",
+    "name": "Silent Hill 3 (HD Collection)",
+    "repoUrl": "https://github.com/gerisson1996/SILENT-HILL-HD-COLLECTION-NX",
+    "nroPath": "sdmc:/switch/SILENT-HILL-HD-COLLECTION-NX/SILENT-HILL-HD-COLLECTION-NX.nro"
+  },
+  {
+    "id": "sh4_nx",
+    "name": "Silent Hill 4",
+    "repoUrl": "https://github.com/72ak/sh4-nx",
+    "nroPath": "sdmc:/switch/sh4-nx/sh4-nx.nro"
+  },
+  {
     "id": "silent_hill_downpour_switch",
     "name": "Silent Hill: Downpour",
     "repoUrl": "https://github.com/fungalspores/silent-hill-downpour-switch",
     "nroPath": "sdmc:/switch/silent-hill-downpour-switch/silent-hill-downpour-switch.nro"
+  },
+  {
+    "id": "shh_nx_port",
+    "name": "Silent Hill: Homecoming",
+    "repoUrl": "https://github.com/gerisson1996/SHH-NX-PORT",
+    "nroPath": "sdmc:/switch/SHH-NX-PORT/SHH-NX-PORT.nro"
   },
   {
     "id": "sixguns_nx",
@@ -3198,10 +3294,22 @@
     "nroPath": "sdmc:/switch/SixGuns-NX/SixGuns-NX.nro"
   },
   {
+    "id": "skate3_switch",
+    "name": "Skate 3",
+    "repoUrl": "https://github.com/andrewnakas/skate3-switch",
+    "nroPath": "sdmc:/switch/skate3-switch/skate3-switch.nro"
+  },
+  {
     "id": "slay_the_spire_nx",
     "name": "Slay the Spire",
     "repoUrl": "https://github.com/Ibnuard/slay_the_spire_nx",
     "nroPath": "sdmc:/switch/slay_the_spire_nx/slay_the_spire_nx.nro"
+  },
+  {
+    "id": "slay_the_spire_2",
+    "name": "Slay the Spire 2",
+    "repoUrl": "https://github.com/Hahalegend/Slay-the-Spire-2",
+    "nroPath": "sdmc:/switch/Slay-the-Spire-2/Slay-the-Spire-2.nro"
   },
   {
     "id": "sleepingdogs_nx",
@@ -3226,6 +3334,12 @@
     "name": "Slither.io",
     "repoUrl": "https://github.com/xflipperkast/slither_nx",
     "nroPath": "sdmc:/switch/slither_nx/slither_nx.nro"
+  },
+  {
+    "id": "safehouse",
+    "name": "Sly Cooper and the Thievius Raccoonus",
+    "repoUrl": "https://github.com/FridiNaTor1/SafeHouse",
+    "nroPath": "sdmc:/switch/SafeHouse/SafeHouse.nro"
   },
   {
     "id": "sd2_nx",
@@ -3496,6 +3610,12 @@
     "name": "Star Wars Rogue Squadron II: Rogue Leader",
     "repoUrl": "https://github.com/digdat0/RogueLeaderNX",
     "nroPath": "sdmc:/switch/RogueLeaderNX/RogueLeaderNX.nro"
+  },
+  {
+    "id": "rebelstrike_nx",
+    "name": "Star Wars Rogue Squadron III: Rebel Strike",
+    "repoUrl": "https://github.com/thcolin/rebelstrike-nx",
+    "nroPath": "sdmc:/switch/rebelstrike-nx/rebelstrike-nx.nro"
   },
   {
     "id": "rs64_nx",
@@ -4360,6 +4480,12 @@
     "name": "WWE All Stars",
     "repoUrl": "https://github.com/kabba536/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch",
     "nroPath": "sdmc:/switch/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch/WWE-ALL-STAR-S-Native-Port-Nintendo-Switch.nro"
+  },
+  {
+    "id": "svr2007_nx",
+    "name": "WWE SmackDown vs. Raw 2007",
+    "repoUrl": "https://github.com/seaman-271/SvR2007-NX",
+    "nroPath": "sdmc:/switch/SvR2007-NX/SvR2007-NX.nro"
   },
   {
     "id": "hctp_nx",
