@@ -294,6 +294,12 @@
     "nroPath": "sdmc:/switch/BattleBlockRecomp-NX/BattleBlockRecomp-NX.nro"
   },
   {
+    "id": "bh2000_nx",
+    "name": "Beach Head 2000",
+    "repoUrl": "https://github.com/GreenieSparkles/BH2000-NX",
+    "nroPath": "sdmc:/switch/BH2000-NX/BH2000-NX.nro"
+  },
+  {
     "id": "bh2002_nx",
     "name": "Beach Head 2002",
     "repoUrl": "https://github.com/Bonanno1234/BH2002-NX",
@@ -1140,10 +1146,22 @@
     "nroPath": "sdmc:/switch/F3NX/F3NX.nro"
   },
   {
+    "id": "diamondnx",
+    "name": "Fallout 4",
+    "repoUrl": "https://github.com/jose-guilherme93/diamondnx",
+    "nroPath": "sdmc:/switch/diamondnx/diamondnx.nro"
+  },
+  {
     "id": "fnv_nx",
     "name": "Fallout: New Vegas",
     "repoUrl": "https://github.com/CypherNoodle/FNV-NX",
     "nroPath": "sdmc:/switch/FNV-NX/FNV-NX.nro"
+  },
+  {
+    "id": "familyguy_nx",
+    "name": "Family Guy: Back to the Multiverse",
+    "repoUrl": "https://github.com/16bryxn/familyguy-nx",
+    "nroPath": "sdmc:/switch/familyguy-nx/familyguy-nx.nro"
   },
   {
     "id": "nearchuckle_nx",
@@ -1254,6 +1272,12 @@
     "nroPath": "sdmc:/switch/ff4tay_nx/ff4tay_nx.nro"
   },
   {
+    "id": "ff7_recomp_nx",
+    "name": "Final Fantasy VII",
+    "repoUrl": "https://github.com/zakthompson/ff7-recomp-nx",
+    "nroPath": "sdmc:/switch/ff7-recomp-nx/ff7-recomp-nx.nro"
+  },
+  {
     "id": "xi_on_3dswitch",
     "name": "Final Fantasy XI",
     "repoUrl": "https://github.com/hasanzainul10/xi-on-3dswitch",
@@ -1282,6 +1306,12 @@
     "name": "Fire Emblem: Path of Radiance",
     "repoUrl": "https://github.com/seaman-271/PathofRadiance-NX",
     "nroPath": "sdmc:/switch/PathofRadiance-NX/PathofRadiance-NX.nro"
+  },
+  {
+    "id": "fnaf_switch",
+    "name": "Five Nights at Freddy's",
+    "repoUrl": "https://github.com/PAMABA261/fnaf_switch",
+    "nroPath": "sdmc:/switch/fnaf_switch/fnaf_switch.nro"
   },
   {
     "id": "fnia_nx",
@@ -2484,6 +2514,12 @@
     "nroPath": "sdmc:/switch/neverball/neverball.nro"
   },
   {
+    "id": "nsmbds_nx",
+    "name": "New Super Mario Bros. DS",
+    "repoUrl": "https://github.com/xflipperkast/nsmbds-nx",
+    "nroPath": "sdmc:/switch/nsmbds-nx/nsmbds-nx.nro"
+  },
+  {
     "id": "nsmbw_switch",
     "name": "New Super Mario Bros. Wii",
     "repoUrl": "https://github.com/schuler-ph/nsmbw-switch",
@@ -2826,6 +2862,12 @@
     "nroPath": "sdmc:/switch/PES2017NX/PES2017NX.nro"
   },
   {
+    "id": "pes18_nx",
+    "name": "Pro Evolution Soccer 2018",
+    "repoUrl": "https://github.com/JohnJames29/PES18-NX",
+    "nroPath": "sdmc:/switch/PES18-NX/PES18-NX.nro"
+  },
+  {
     "id": "pgr3_nx",
     "name": "Project Gotham Racing 3",
     "repoUrl": "https://github.com/ChanseyIsTheBest/pgr3-nx",
@@ -3132,6 +3174,12 @@
     "nroPath": "sdmc:/switch/persona-psp-switch-port/persona-psp-switch-port.nro"
   },
   {
+    "id": "shinobi_switch",
+    "name": "Shinobi",
+    "repoUrl": "https://github.com/dimadibil1337-a11y/Shinobi-Switch",
+    "nroPath": "sdmc:/switch/Shinobi-Switch/Shinobi-Switch.nro"
+  },
+  {
     "id": "shreknx",
     "name": "Shrek 2",
     "repoUrl": "https://github.com/Ananasiy/shrekNX",
@@ -3330,6 +3378,12 @@
     "nroPath": "sdmc:/switch/stt16bit_nx/stt16bit_nx.nro"
   },
   {
+    "id": "soulsacrificedelta_switch",
+    "name": "Soul Sacrifice Delta",
+    "repoUrl": "https://github.com/Solari0225/SoulSacrificeDelta-Switch",
+    "nroPath": "sdmc:/switch/SoulSacrificeDelta-Switch/SoulSacrificeDelta-Switch.nro"
+  },
+  {
     "id": "soulcalibur_nx",
     "name": "SoulCalibur",
     "repoUrl": "https://github.com/simplePsyduck/SoulCalibur_nx",
@@ -3400,6 +3454,12 @@
     "name": "Splinter Cell: Pandora Tomorrow",
     "repoUrl": "https://github.com/itouchdennis/scpt-nx",
     "nroPath": "sdmc:/switch/scpt-nx/scpt-nx.nro"
+  },
+  {
+    "id": "spoileralert_nx",
+    "name": "Spoiler Alert",
+    "repoUrl": "https://github.com/Bonanno1234/SpoilerAlert-NX",
+    "nroPath": "sdmc:/switch/SpoilerAlert-NX/SpoilerAlert-NX.nro"
   },
   {
     "id": "spongebob_nx",
@@ -3808,6 +3868,12 @@
     "name": "The King of Fighters 2002 Unlimited Match",
     "repoUrl": "https://github.com/tbittech/kof2002um-nx",
     "nroPath": "sdmc:/switch/kof2002um-nx/kof2002um-nx.nro"
+  },
+  {
+    "id": "tlou_nx",
+    "name": "The Last of Us Remastered",
+    "repoUrl": "https://github.com/LoLrD/tlou-nx",
+    "nroPath": "sdmc:/switch/tlou-nx/tlou-nx.nro"
   },
   {
     "id": "albw_nx",
