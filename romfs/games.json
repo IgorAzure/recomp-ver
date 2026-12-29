@@ -30,6 +30,12 @@
     "nroPath": "sdmc:/switch/2048/2048.nro"
   },
   {
+    "id": "coolpool_nx",
+    "name": "3D Ultra Cool Pool",
+    "repoUrl": "https://github.com/Bonanno1234/CoolPool-NX",
+    "nroPath": "sdmc:/switch/CoolPool-NX/CoolPool-NX.nro"
+  },
+  {
     "id": "9dragons_nx",
     "name": "9Dragons",
     "repoUrl": "https://github.com/BanhMi93P/9dragons-nx",
@@ -1188,6 +1194,12 @@
     "nroPath": "sdmc:/switch/fear2X360-Port-Switch/fear2X360-Port-Switch.nro"
   },
   {
+    "id": "fable_anniversary_nx",
+    "name": "Fable Anniversary",
+    "repoUrl": "https://github.com/Fishnoop/Fable-Anniversary-NX",
+    "nroPath": "sdmc:/switch/Fable-Anniversary-NX/Fable-Anniversary-NX.nro"
+  },
+  {
     "id": "fable_2_recomp",
     "name": "Fable II",
     "repoUrl": "https://github.com/Ad0ky/Fable-2-Recomp",
@@ -1542,6 +1554,12 @@
     "nroPath": "sdmc:/switch/gow-collection-nx/gow-collection-nx.nro"
   },
   {
+    "id": "god_of_war_ii_native_port",
+    "name": "God of War (God-Of-War-II-Native-Port)",
+    "repoUrl": "https://github.com/Waffle565/God-Of-War-II-Native-Port",
+    "nroPath": "sdmc:/switch/God-Of-War-II-Native-Port/God-Of-War-II-Native-Port.nro"
+  },
+  {
     "id": "god_of_war_switch",
     "name": "God of War (God-Of-War-Switch)",
     "repoUrl": "https://github.com/zqzhuhai-commits/God-Of-War-Switch",
@@ -1588,6 +1606,12 @@
     "name": "Gran Turismo 4 (GT4-revisited-Switch)",
     "repoUrl": "https://github.com/ArakiW/GT4-revisited-Switch",
     "nroPath": "sdmc:/switch/GT4-revisited-Switch/GT4-revisited-Switch.nro"
+  },
+  {
+    "id": "gt4_switch_native_port_micleachristian",
+    "name": "Gran Turismo 4 (gt4-switch-native-port-MicleaChristian)",
+    "repoUrl": "https://github.com/radicalten/gt4-switch-native-port-MicleaChristian",
+    "nroPath": "sdmc:/switch/gt4-switch-native-port-MicleaChristian/gt4-switch-native-port-MicleaChristian.nro"
   },
   {
     "id": "gta3_nx",
@@ -1878,6 +1902,12 @@
     "nroPath": "sdmc:/switch/itc-nx/itc-nx.nro"
   },
   {
+    "id": "infamous2_port_nx",
+    "name": "inFAMOUS 2",
+    "repoUrl": "https://github.com/4evry1/infamous2-port-NX",
+    "nroPath": "sdmc:/switch/infamous2-port-NX/infamous2-port-NX.nro"
+  },
+  {
     "id": "injustice_nx",
     "name": "Injustice: Gods Among Us",
     "repoUrl": "https://github.com/FelipheStival/injustice-nx",
@@ -2050,6 +2080,12 @@
     "name": "Kirby Mass Attack",
     "repoUrl": "https://github.com/xflipperkast/mass-attack-nx",
     "nroPath": "sdmc:/switch/mass-attack-nx/mass-attack-nx.nro"
+  },
+  {
+    "id": "kirigiriso_sw",
+    "name": "Kirigiri Sou",
+    "repoUrl": "https://github.com/Vencedo666/kirigiriso-sw",
+    "nroPath": "sdmc:/switch/kirigiriso-sw/kirigiriso-sw.nro"
   },
   {
     "id": "chaotixrecompiled",
@@ -2346,6 +2382,12 @@
     "nroPath": "sdmc:/switch/megabonk-nx/megabonk-nx.nro"
   },
   {
+    "id": "megabonk_port",
+    "name": "Megabonk (megabonk-port)",
+    "repoUrl": "https://github.com/megakip/megabonk-port",
+    "nroPath": "sdmc:/switch/megabonk-port/megabonk-port.nro"
+  },
+  {
     "id": "mbaa_native_port",
     "name": "MELTY BLOOD Actress Again Current Code",
     "repoUrl": "https://github.com/Bread1Bekon/MBAA-native-port",
@@ -2362,6 +2404,12 @@
     "name": "Metal Gear Solid V: Ground Zeroes",
     "repoUrl": "https://github.com/davidwstt/mgsgz-recomp",
     "nroPath": "sdmc:/switch/mgsgz-recomp/mgsgz-recomp.nro"
+  },
+  {
+    "id": "mgsv_gz_switch_research",
+    "name": "Metal Gear Solid V: Ground Zeroes (mgsv-gz-switch-research)",
+    "repoUrl": "https://github.com/MYusufY/mgsv-gz-switch-research",
+    "nroPath": "sdmc:/switch/mgsv-gz-switch-research/mgsv-gz-switch-research.nro"
   },
   {
     "id": "mgsv_recomp",
@@ -2940,6 +2988,12 @@
     "nroPath": "sdmc:/switch/pinball-nx/pinball-nx.nro"
   },
   {
+    "id": "new_pokepinball",
+    "name": "Pok\u00e9mon Pinball: Ruby and Sapphire",
+    "repoUrl": "https://github.com/ZallaxDev/new-pokepinball",
+    "nroPath": "sdmc:/switch/new-pokepinball/new-pokepinball.nro"
+  },
+  {
     "id": "kyujo",
     "name": "Pok\u00e9mon Stadium",
     "repoUrl": "https://github.com/clearmoon247/Kyujo",
@@ -3112,6 +3166,12 @@
     "name": "Raptor: Call of the Shadows",
     "repoUrl": "https://github.com/RetroGamer02/raptor-consoles",
     "nroPath": "sdmc:/switch/raptor-consoles/raptor-consoles.nro"
+  },
+  {
+    "id": "rc_tod_nx",
+    "name": "Ratchet and Clank Future: Tools of Destruction",
+    "repoUrl": "https://github.com/R3nno/RC-tod-nx",
+    "nroPath": "sdmc:/switch/RC-tod-nx/RC-tod-nx.nro"
   },
   {
     "id": "fiestarun_nx",
@@ -3546,6 +3606,12 @@
     "nroPath": "sdmc:/switch/sonicjumpfever_nx/sonicjumpfever_nx.nro"
   },
   {
+    "id": "rsdkv2_decompilation_switch",
+    "name": "Sonic Nexus",
+    "repoUrl": "https://github.com/LittlePlanetCD/RSDKv2-Decompilation-Switch",
+    "nroPath": "sdmc:/switch/RSDKv2-Decompilation-Switch/RSDKv2-Decompilation-Switch.nro"
+  },
+  {
     "id": "sonic_pocket_redux_nx",
     "name": "Sonic Pocket Adventure",
     "repoUrl": "https://github.com/boraeskicioglu/sonic-pocket-redux-nx",
@@ -3789,6 +3855,12 @@
     "id": "stepmania_nx",
     "name": "StepMania",
     "repoUrl": "https://github.com/retronx-team/stepmania-nx",
+    "nroPath": "sdmc:/switch/stepmania-nx/stepmania-nx.nro"
+  },
+  {
+    "id": "stepmania_nx",
+    "name": "StepMania (stepmania-nx)",
+    "repoUrl": "https://github.com/brendongl/stepmania-nx",
     "nroPath": "sdmc:/switch/stepmania-nx/stepmania-nx.nro"
   },
   {
@@ -4156,6 +4228,12 @@
     "name": "The Lord of the Rings: The Two Towers",
     "repoUrl": "https://github.com/NiceneNerd/Turres-Duae-NX",
     "nroPath": "sdmc:/switch/Turres-Duae-NX/Turres-Duae-NX.nro"
+  },
+  {
+    "id": "lost_vikings_nx",
+    "name": "The Lost Vikings",
+    "repoUrl": "https://github.com/alguembarbudo/lost-vikings-nx",
+    "nroPath": "sdmc:/switch/lost-vikings-nx/lost-vikings-nx.nro"
   },
   {
     "id": "lost_vikings_2_nx",
