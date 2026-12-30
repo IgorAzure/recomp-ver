@@ -414,6 +414,12 @@
     "nroPath": "sdmc:/switch/biko3-switch-runtime/biko3-switch-runtime.nro"
   },
   {
+    "id": "black_nx_port",
+    "name": "Black",
+    "repoUrl": "https://github.com/gerisson1996/BLACK-NX-PORT",
+    "nroPath": "sdmc:/switch/BLACK-NX-PORT/BLACK-NX-PORT.nro"
+  },
+  {
     "id": "blobby_volley_2_switch",
     "name": "Blobby Volley 2",
     "repoUrl": "https://github.com/emoldtmann/Blobby-Volley-2-Switch",
@@ -790,6 +796,24 @@
     "name": "Condemned: Criminal Origins",
     "repoUrl": "https://github.com/fungalspores/condemned-winenx",
     "nroPath": "sdmc:/switch/condemned-winenx/condemned-winenx.nro"
+  },
+  {
+    "id": "conker_nx",
+    "name": "Conker: Live & Reloaded",
+    "repoUrl": "https://github.com/bluecyborg-dev/conker-nx",
+    "nroPath": "sdmc:/switch/conker-nx/conker-nx.nro"
+  },
+  {
+    "id": "conker_lr_recomp",
+    "name": "Conker: Live & Reloaded (conker-lr-recomp)",
+    "repoUrl": "https://github.com/rashevskyv/conker-lr-recomp",
+    "nroPath": "sdmc:/switch/conker-lr-recomp/conker-lr-recomp.nro"
+  },
+  {
+    "id": "conkerlr_nx",
+    "name": "Conker: Live & Reloaded (conkerlr-nx)",
+    "repoUrl": "https://github.com/ip-xc/conkerlr-nx",
+    "nroPath": "sdmc:/switch/conkerlr-nx/conkerlr-nx.nro"
   },
   {
     "id": "contra_rebirth_recomp_switch",
@@ -1260,6 +1284,12 @@
     "nroPath": "sdmc:/switch/diamondnx/diamondnx.nro"
   },
   {
+    "id": "f4_nx",
+    "name": "Fallout 4 (f4-nx)",
+    "repoUrl": "https://github.com/Vasin228/f4-nx",
+    "nroPath": "sdmc:/switch/f4-nx/f4-nx.nro"
+  },
+  {
     "id": "fnv_nx",
     "name": "Fallout: New Vegas",
     "repoUrl": "https://github.com/CypherNoodle/FNV-NX",
@@ -1348,6 +1378,12 @@
     "name": "Fight Night Champion",
     "repoUrl": "https://github.com/berio23/FightingNX",
     "nroPath": "sdmc:/switch/FightingNX/FightingNX.nro"
+  },
+  {
+    "id": "fnr3_nx",
+    "name": "Fight Night Round 3",
+    "repoUrl": "https://github.com/xsaja/fnr3-nx",
+    "nroPath": "sdmc:/switch/fnr3-nx/fnr3-nx.nro"
   },
   {
     "id": "ffd_nx",
@@ -1450,6 +1486,12 @@
     "name": "FlatOut 2",
     "repoUrl": "https://github.com/antoxa2584x/flatout2-sw",
     "nroPath": "sdmc:/switch/flatout2-sw/flatout2-sw.nro"
+  },
+  {
+    "id": "fr3_switch",
+    "name": "Ford Racing 3",
+    "repoUrl": "https://github.com/ArakiW/FR3-Switch",
+    "nroPath": "sdmc:/switch/FR3-Switch/FR3-Switch.nro"
   },
   {
     "id": "forsaken_nx",
@@ -1770,6 +1812,12 @@
     "nroPath": "sdmc:/switch/hp2_switch/hp2_switch.nro"
   },
   {
+    "id": "hp2_nx",
+    "name": "Harry Potter and the Chamber of Secrets (hp2-nx)",
+    "repoUrl": "https://github.com/cyberpunkych/hp2-nx",
+    "nroPath": "sdmc:/switch/hp2-nx/hp2-nx.nro"
+  },
+  {
     "id": "hp1_nx",
     "name": "Harry Potter and the Philosopher's Stone",
     "repoUrl": "https://github.com/cyberpunkych/hp1-nx",
@@ -1780,6 +1828,12 @@
     "name": "Harry Potter and the Prisoner of Azkaban",
     "repoUrl": "https://github.com/Ananasiy/HarryPotter3NX",
     "nroPath": "sdmc:/switch/HarryPotter3NX/HarryPotter3NX.nro"
+  },
+  {
+    "id": "haverst_moon_64_sw",
+    "name": "Harvest Moon 64",
+    "repoUrl": "https://github.com/victorgrodriguesm7/haverst-moon-64-sw",
+    "nroPath": "sdmc:/switch/haverst-moon-64-sw/haverst-moon-64-sw.nro"
   },
   {
     "id": "hmmmgc_nx",
@@ -2208,6 +2262,12 @@
     "nroPath": "sdmc:/switch/Luanti-NX/Luanti-NX.nro"
   },
   {
+    "id": "mad_max_nx",
+    "name": "Mad Max",
+    "repoUrl": "https://github.com/YottaImoto/MAD-MAX-NX",
+    "nroPath": "sdmc:/switch/MAD-MAX-NX/MAD-MAX-NX.nro"
+  },
+  {
     "id": "me2a_nx",
     "name": "Madagascar: Escape 2 Africa",
     "repoUrl": "https://github.com/JohnJames29/ME2A-NX",
@@ -2340,6 +2400,18 @@
     "nroPath": "sdmc:/switch/StarRoll-NX/StarRoll-NX.nro"
   },
   {
+    "id": "starroll2_nx",
+    "name": "Mario Party 2",
+    "repoUrl": "https://github.com/Yirr777/StarRoll2-NX",
+    "nroPath": "sdmc:/switch/StarRoll2-NX/StarRoll2-NX.nro"
+  },
+  {
+    "id": "starroll3_nx",
+    "name": "Mario Party 3",
+    "repoUrl": "https://github.com/Yirr777/StarRoll3-NX",
+    "nroPath": "sdmc:/switch/StarRoll3-NX/StarRoll3-NX.nro"
+  },
+  {
     "id": "partyboard_nx",
     "name": "Mario Party 4",
     "repoUrl": "https://github.com/Yirr777/PartyBoard-NX",
@@ -2460,6 +2532,12 @@
     "nroPath": "sdmc:/switch/Meritous-Switch/Meritous-Switch.nro"
   },
   {
+    "id": "metalcomp_nx",
+    "name": "Metal Arms: Glitch in the System",
+    "repoUrl": "https://github.com/vault-boy-13/metalcomp-nx",
+    "nroPath": "sdmc:/switch/metalcomp-nx/metalcomp-nx.nro"
+  },
+  {
     "id": "mgsgz_recomp",
     "name": "Metal Gear Solid V: Ground Zeroes",
     "repoUrl": "https://github.com/davidwstt/mgsgz-recomp",
@@ -2482,6 +2560,12 @@
     "name": "Metal Gear Solid: The Twin Snakes",
     "repoUrl": "https://github.com/ramonDias07/MGSTTS-nx",
     "nroPath": "sdmc:/switch/MGSTTS-nx/MGSTTS-nx.nro"
+  },
+  {
+    "id": "gunrun_nx",
+    "name": "Metal Slug",
+    "repoUrl": "https://github.com/falk/gunrun-nx",
+    "nroPath": "sdmc:/switch/gunrun-nx/gunrun-nx.nro"
   },
   {
     "id": "mp3nx",
@@ -2518,6 +2602,12 @@
     "name": "Midnight Club 3: DUB Edition / Remix",
     "repoUrl": "https://github.com/laureladastra/mcdub3-nx",
     "nroPath": "sdmc:/switch/mcdub3-nx/mcdub3-nx.nro"
+  },
+  {
+    "id": "mc3remix_nx",
+    "name": "Midnight Club 3: DUB Edition / Remix (mc3remix-nx)",
+    "repoUrl": "https://github.com/EN07Z/mc3remix-nx",
+    "nroPath": "sdmc:/switch/mc3remix-nx/mc3remix-nx.nro"
   },
   {
     "id": "mcla_nx",
@@ -2784,6 +2874,18 @@
     "nroPath": "sdmc:/switch/nights-nx/nights-nx.nro"
   },
   {
+    "id": "ngb_nx",
+    "name": "Ninja Gaiden Black",
+    "repoUrl": "https://github.com/0x424a/ngb-nx",
+    "nroPath": "sdmc:/switch/ngb-nx/ngb-nx.nro"
+  },
+  {
+    "id": "ngbrecomp_nx",
+    "name": "Ninja Gaiden Black (ngbrecomp-nx)",
+    "repoUrl": "https://github.com/aniikiki/ngbrecomp-nx",
+    "nroPath": "sdmc:/switch/ngbrecomp-nx/ngbrecomp-nx.nro"
+  },
+  {
     "id": "odamex",
     "name": "Odamex",
     "repoUrl": "https://github.com/odamex/odamex",
@@ -2932,6 +3034,12 @@
     "name": "Pekka Kana 2",
     "repoUrl": "https://github.com/biuspoly/pekka-kana-2-switch",
     "nroPath": "sdmc:/switch/pekka-kana-2-switch/pekka-kana-2-switch.nro"
+  },
+  {
+    "id": "p3r",
+    "name": "Persona 3 Reload",
+    "repoUrl": "https://github.com/kirukayu/p3r",
+    "nroPath": "sdmc:/switch/p3r/p3r.nro"
   },
   {
     "id": "pes21_nx",
@@ -3768,6 +3876,12 @@
     "nroPath": "sdmc:/switch/stt16bit_nx/stt16bit_nx.nro"
   },
   {
+    "id": "unleashedrecomp_nx",
+    "name": "Sonic Unleashed",
+    "repoUrl": "https://github.com/ChanseyIsTheBest/UnleashedRecomp-NX",
+    "nroPath": "sdmc:/switch/UnleashedRecomp-NX/UnleashedRecomp-NX.nro"
+  },
+  {
     "id": "soulsacrificedelta_switch",
     "name": "Soul Sacrifice Delta",
     "repoUrl": "https://github.com/Solari0225/SoulSacrificeDelta-Switch",
@@ -4060,6 +4174,12 @@
     "name": "Super Mario 64 Co-op (sm64coopdx-switch) (sm64coopdx-switch)",
     "repoUrl": "https://github.com/ArcheSV/sm64coopdx-switch",
     "nroPath": "sdmc:/switch/sm64coopdx-switch/sm64coopdx-switch.nro"
+  },
+  {
+    "id": "sm64ds_nx",
+    "name": "Super Mario 64 DS",
+    "repoUrl": "https://github.com/xflipperkast/sm64ds_NX",
+    "nroPath": "sdmc:/switch/sm64ds_NX/sm64ds_NX.nro"
   },
   {
     "id": "super_mario_bros_remastered_switch",
@@ -4498,6 +4618,12 @@
     "name": "Tom Clancy's Splinter Cell",
     "repoUrl": "https://github.com/VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
     "nroPath": "sdmc:/switch/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch.nro"
+  },
+  {
+    "id": "thug_nx",
+    "name": "Tony Hawk's Underground",
+    "repoUrl": "https://github.com/seaman-271/THUG-NX",
+    "nroPath": "sdmc:/switch/THUG-NX/THUG-NX.nro"
   },
   {
     "id": "thug2_nx",
