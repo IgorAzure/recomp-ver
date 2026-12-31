@@ -276,6 +276,12 @@
     "nroPath": "sdmc:/switch/AirborneNX/AirborneNX.nro"
   },
   {
+    "id": "ac1_nx",
+    "name": "Assassin's Creed",
+    "repoUrl": "https://github.com/themperr0r/ac1-nx",
+    "nroPath": "sdmc:/switch/ac1-nx/ac1-nx.nro"
+  },
+  {
     "id": "atomic_bomberman",
     "name": "Atomic Bomberman",
     "repoUrl": "https://github.com/rashevskyv/atomic-bomberman",
@@ -340,6 +346,12 @@
     "name": "BattleBlock Theater",
     "repoUrl": "https://github.com/andresarevalo1/BattleBlockRecomp-NX",
     "nroPath": "sdmc:/switch/BattleBlockRecomp-NX/BattleBlockRecomp-NX.nro"
+  },
+  {
+    "id": "midway_nx",
+    "name": "Battlestations: Midway",
+    "repoUrl": "https://github.com/Wivi2013/midway-nx",
+    "nroPath": "sdmc:/switch/midway-nx/midway-nx.nro"
   },
   {
     "id": "bh2000_nx",
@@ -1260,6 +1272,12 @@
     "nroPath": "sdmc:/switch/RingRacers-Switch/RingRacers-Switch.nro"
   },
   {
+    "id": "dao2_nx",
+    "name": "Dragon Age II",
+    "repoUrl": "https://github.com/Chazq2023/DAO2-NX",
+    "nroPath": "sdmc:/switch/DAO2-NX/DAO2-NX.nro"
+  },
+  {
     "id": "dragon_age_origins_switch_1_port",
     "name": "Dragon Age: Origins",
     "repoUrl": "https://github.com/sirnosex/Dragon-Age-Origins---Switch-1-port",
@@ -1522,6 +1540,12 @@
     "name": "Feeding Frenzy 2",
     "repoUrl": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx",
     "nroPath": "sdmc:/switch/feedingfrenzy2-nx/feedingfrenzy2-nx.nro"
+  },
+  {
+    "id": "fifa_16_nx",
+    "name": "FIFA 16",
+    "repoUrl": "https://github.com/Spawnn-7/FIFA-16-nx",
+    "nroPath": "sdmc:/switch/FIFA-16-nx/FIFA-16-nx.nro"
   },
   {
     "id": "street_nx",
@@ -2170,6 +2194,12 @@
     "name": "Hydro Thunder Hurricane",
     "repoUrl": "https://github.com/falk/hydro-thunder-nx",
     "nroPath": "sdmc:/switch/hydro-thunder-nx/hydro-thunder-nx.nro"
+  },
+  {
+    "id": "hyper_front_nx",
+    "name": "Hyper Front",
+    "repoUrl": "https://github.com/BanhMi93P/hyper-front-nx",
+    "nroPath": "sdmc:/switch/hyper-front-nx/hyper-front-nx.nro"
   },
   {
     "id": "iamfish_recomp",
@@ -3642,6 +3672,12 @@
     "nroPath": "sdmc:/switch/RC-tod-nx/RC-tod-nx.nro"
   },
   {
+    "id": "rayman3_hd_recompiled",
+    "name": "Rayman 3 HD",
+    "repoUrl": "https://github.com/MysteriousAeon/rayman3-hd-recompiled",
+    "nroPath": "sdmc:/switch/rayman3-hd-recompiled/rayman3-hd-recompiled.nro"
+  },
+  {
     "id": "fiestarun_nx",
     "name": "Rayman Fiesta Run",
     "repoUrl": "https://github.com/iqbalriz/fiestarun_nx",
@@ -4062,6 +4098,12 @@
     "nroPath": "sdmc:/switch/SonicDreamTeam-NX/SonicDreamTeam-NX.nro"
   },
   {
+    "id": "sonic_free_riders_nx",
+    "name": "Sonic Free Riders",
+    "repoUrl": "https://github.com/boraeskicioglu/sonic-free-riders-nx",
+    "nroPath": "sdmc:/switch/sonic-free-riders-nx/sonic-free-riders-nx.nro"
+  },
+  {
     "id": "sheroes_nx",
     "name": "Sonic Heroes",
     "repoUrl": "https://github.com/FurryLilManChild/sheroes-nx",
@@ -4276,6 +4318,12 @@
     "name": "SpongeBob SquarePants: Plankton's Robotic Revenge",
     "repoUrl": "https://github.com/iqbalriz/spongebob-nx",
     "nroPath": "sdmc:/switch/spongebob-nx/spongebob-nx.nro"
+  },
+  {
+    "id": "spore_nx",
+    "name": "Spore",
+    "repoUrl": "https://github.com/jackunodev/spore-nx",
+    "nroPath": "sdmc:/switch/spore-nx/spore-nx.nro"
   },
   {
     "id": "ssx_nx",
@@ -4734,6 +4782,12 @@
     "nroPath": "sdmc:/switch/albw-switch/albw-switch.nro"
   },
   {
+    "id": "four_swords_adventures_reunited",
+    "name": "The Legend of Zelda: Four Swords Adventures",
+    "repoUrl": "https://github.com/ArnoldDeRuiter/Four-Swords-Adventures-Reunited",
+    "nroPath": "sdmc:/switch/Four-Swords-Adventures-Reunited/Four-Swords-Adventures-Reunited.nro"
+  },
+  {
     "id": "legomovie_nx",
     "name": "The LEGO Movie Videogame",
     "repoUrl": "https://github.com/16bryxn/legomovie-nx",
@@ -4804,6 +4858,12 @@
     "name": "The Sims",
     "repoUrl": "https://github.com/Reyanon/VitaSim-NX",
     "nroPath": "sdmc:/switch/VitaSim-NX/VitaSim-NX.nro"
+  },
+  {
+    "id": "sims2_switch_recomp",
+    "name": "The Sims 2",
+    "repoUrl": "https://github.com/samuelcaldas/sims2-switch-recomp",
+    "nroPath": "sdmc:/switch/sims2-switch-recomp/sims2-switch-recomp.nro"
   },
   {
     "id": "sims3_nx",
@@ -4900,6 +4960,12 @@
     "name": "Tom Clancy's Splinter Cell",
     "repoUrl": "https://github.com/VadimVF2312/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch",
     "nroPath": "sdmc:/switch/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch/Tom-Clancy-s-Splinter-Cell-GameCube-statically-recompiled-to-Nintendo-Switch.nro"
+  },
+  {
+    "id": "th4_switch",
+    "name": "Tony Hawk's Pro Skater 4",
+    "repoUrl": "https://github.com/Horraizer/th4_switch",
+    "nroPath": "sdmc:/switch/th4_switch/th4_switch.nro"
   },
   {
     "id": "thug_nx",
@@ -5052,10 +5118,22 @@
     "nroPath": "sdmc:/switch/Uncharted-recomp/Uncharted-recomp.nro"
   },
   {
+    "id": "uncharted_golden_abyss_nx",
+    "name": "Uncharted: Golden Abyss",
+    "repoUrl": "https://github.com/guivillar/uncharted-golden-abyss-nx",
+    "nroPath": "sdmc:/switch/uncharted-golden-abyss-nx/uncharted-golden-abyss-nx.nro"
+  },
+  {
     "id": "undertale_yellow_nx",
     "name": "Undertale Yellow",
     "repoUrl": "https://github.com/NalienDev/Undertale-Yellow-NX",
     "nroPath": "sdmc:/switch/Undertale-Yellow-NX/Undertale-Yellow-NX.nro"
+  },
+  {
+    "id": "undress_tournament_switch",
+    "name": "Undress Tournament",
+    "repoUrl": "https://github.com/dxmxlxtxxn/undress-tournament-switch",
+    "nroPath": "sdmc:/switch/undress-tournament-switch/undress-tournament-switch.nro"
   },
   {
     "id": "unreal_nx",
@@ -5158,6 +5236,12 @@
     "name": "Watch Dogs",
     "repoUrl": "https://github.com/BanhMi93P/watchdogs-nx",
     "nroPath": "sdmc:/switch/watchdogs-nx/watchdogs-nx.nro"
+  },
+  {
+    "id": "watch_dogs_2_nx",
+    "name": "Watch Dogs 2",
+    "repoUrl": "https://github.com/VadimVF2312/watch-dogs-2-nx",
+    "nroPath": "sdmc:/switch/watch-dogs-2-nx/watch-dogs-2-nx.nro"
   },
   {
     "id": "racewave46_switch",
