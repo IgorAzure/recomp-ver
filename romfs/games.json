@@ -282,6 +282,12 @@
     "nroPath": "sdmc:/switch/ac1-nx/ac1-nx.nro"
   },
   {
+    "id": "ac1_nx",
+    "name": "Assassin's Creed (ac1-nx)",
+    "repoUrl": "https://github.com/iqbalriz/ac1-nx",
+    "nroPath": "sdmc:/switch/ac1-nx/ac1-nx.nro"
+  },
+  {
     "id": "atomic_bomberman",
     "name": "Atomic Bomberman",
     "repoUrl": "https://github.com/rashevskyv/atomic-bomberman",
@@ -1296,6 +1302,12 @@
     "nroPath": "sdmc:/switch/DBME2007-NX/DBME2007-NX.nro"
   },
   {
+    "id": "dbme2008_nx",
+    "name": "Dragon Ball Z M.U.G.E.N Edition 2008",
+    "repoUrl": "https://github.com/Bonanno1234/DBME2008-NX",
+    "nroPath": "sdmc:/switch/DBME2008-NX/DBME2008-NX.nro"
+  },
+  {
     "id": "budokai3_nx",
     "name": "Dragon Ball Z: Budokai 3 HD",
     "repoUrl": "https://github.com/ramonDias07/Budokai3-nx",
@@ -1420,6 +1432,12 @@
     "name": "Euphoria HD",
     "repoUrl": "https://github.com/syhily/euphoria-switch",
     "nroPath": "sdmc:/switch/euphoria-switch/euphoria-switch.nro"
+  },
+  {
+    "id": "euryales_gambit_switch",
+    "name": "Euryale's Gambit",
+    "repoUrl": "https://github.com/dxmxlxtxxn/euryales-gambit-switch",
+    "nroPath": "sdmc:/switch/euryales-gambit-switch/euryales-gambit-switch.nro"
   },
   {
     "id": "fzerogx_nx",
@@ -1680,6 +1698,12 @@
     "nroPath": "sdmc:/switch/Flare-Switch-port/Flare-Switch-port.nro"
   },
   {
+    "id": "f2bgl",
+    "name": "Flashback",
+    "repoUrl": "https://github.com/usineur/f2bgl",
+    "nroPath": "sdmc:/switch/f2bgl/f2bgl.nro"
+  },
+  {
     "id": "flatout2_sw",
     "name": "FlatOut 2",
     "repoUrl": "https://github.com/antoxa2584x/flatout2-sw",
@@ -1716,6 +1740,12 @@
     "nroPath": "sdmc:/switch/Freekstyle-NX/Freekstyle-NX.nro"
   },
   {
+    "id": "freespace2_nx",
+    "name": "FreeSpace 2",
+    "repoUrl": "https://github.com/NaGaa95/freespace2_nx",
+    "nroPath": "sdmc:/switch/freespace2_nx/freespace2_nx.nro"
+  },
+  {
     "id": "funkin_rewritten",
     "name": "Friday Night Funkin' Rewritten",
     "repoUrl": "https://github.com/HTV04/funkin-rewritten",
@@ -1741,9 +1771,15 @@
   },
   {
     "id": "fasterthanlight_nx",
-    "name": "FTL: Faster Than Light (FasterThanLight-nx)",
+    "name": "FTL: Faster Than Light",
     "repoUrl": "https://github.com/Thaolia/FasterThanLight-nx",
     "nroPath": "sdmc:/switch/FasterThanLight-nx/FasterThanLight-nx.nro"
+  },
+  {
+    "id": "ftl_switch",
+    "name": "FTL: Faster Than Light (FTL_switch)",
+    "repoUrl": "https://github.com/eortas/FTL_switch",
+    "nroPath": "sdmc:/switch/FTL_switch/FTL_switch.nro"
   },
   {
     "id": "switch_muramasa",
@@ -1846,12 +1882,6 @@
     "name": "God of War",
     "repoUrl": "https://github.com/gerisson1996/gow-collection-nx",
     "nroPath": "sdmc:/switch/gow-collection-nx/gow-collection-nx.nro"
-  },
-  {
-    "id": "god_of_war_ii_native_port",
-    "name": "God of War (God-Of-War-II-Native-Port)",
-    "repoUrl": "https://github.com/Waffle565/God-Of-War-II-Native-Port",
-    "nroPath": "sdmc:/switch/God-Of-War-II-Native-Port/God-Of-War-II-Native-Port.nro"
   },
   {
     "id": "god_of_war_switch",
@@ -2026,6 +2056,12 @@
     "name": "Halo: Reach",
     "repoUrl": "https://github.com/Boss-Shifu/haloreach-nx",
     "nroPath": "sdmc:/switch/haloreach-nx/haloreach-nx.nro"
+  },
+  {
+    "id": "jeiloreachnx",
+    "name": "Halo: Reach (jeiloReachNX)",
+    "repoUrl": "https://github.com/Boss-Shifu/jeiloReachNX",
+    "nroPath": "sdmc:/switch/jeiloReachNX/jeiloReachNX.nro"
   },
   {
     "id": "handkerchief2000_nx",
@@ -2400,6 +2436,12 @@
     "nroPath": "sdmc:/switch/Killer-Instinct-NX-Modern/Killer-Instinct-NX-Modern.nro"
   },
   {
+    "id": "ki_ultimate_nx",
+    "name": "Killer Instinct (KI-Ultimate-NX)",
+    "repoUrl": "https://github.com/Thorhax/KI-Ultimate-NX",
+    "nroPath": "sdmc:/switch/KI-Ultimate-NX/KI-Ultimate-NX.nro"
+  },
+  {
     "id": "killer_instinct_2_nx_modern",
     "name": "Killer Instinct 2",
     "repoUrl": "https://github.com/Thorhax/Killer-Instinct-2-NX-Modern",
@@ -2698,6 +2740,12 @@
     "name": "Mass Effect",
     "repoUrl": "https://github.com/nebadasSwifty/masseffect-nx",
     "nroPath": "sdmc:/switch/masseffect-nx/masseffect-nx.nro"
+  },
+  {
+    "id": "me1_nx",
+    "name": "Mass Effect (ME1-NX)",
+    "repoUrl": "https://github.com/Chazq2023/ME1-NX",
+    "nroPath": "sdmc:/switch/ME1-NX/ME1-NX.nro"
   },
   {
     "id": "lazarus",
@@ -3042,8 +3090,14 @@
     "nroPath": "sdmc:/switch/STREETV2-NX/STREETV2-NX.nro"
   },
   {
-    "id": "ncaa14_nx",
+    "id": "nxcaa2014",
     "name": "NCAA Football 14",
+    "repoUrl": "https://github.com/digdat0/nxcaa2014",
+    "nroPath": "sdmc:/switch/nxcaa2014/nxcaa2014.nro"
+  },
+  {
+    "id": "ncaa14_nx",
+    "name": "NCAA Football 14 (ncaa14-nx)",
     "repoUrl": "https://github.com/16bryxn/ncaa14-nx",
     "nroPath": "sdmc:/switch/ncaa14-nx/ncaa14-nx.nro"
   },
@@ -3750,6 +3804,12 @@
     "nroPath": "sdmc:/switch/Colony-NX/Colony-NX.nro"
   },
   {
+    "id": "rimworld_nx",
+    "name": "RimWorld (rimworld-nx)",
+    "repoUrl": "https://github.com/etonedemid/rimworld-nx",
+    "nroPath": "sdmc:/switch/rimworld-nx/rimworld-nx.nro"
+  },
+  {
     "id": "rise_of_the_tomb_raider_switch",
     "name": "Rise of the Tomb Raider",
     "repoUrl": "https://github.com/zqzhuhai-commits/Rise-of-the-Tomb-Raider-switch",
@@ -3856,6 +3916,12 @@
     "name": "Secret of Evermore",
     "repoUrl": "https://github.com/Thorhax/SecretOfEvermore-NX",
     "nroPath": "sdmc:/switch/SecretOfEvermore-NX/SecretOfEvermore-NX.nro"
+  },
+  {
+    "id": "midge_mallet",
+    "name": "Secret of Mana",
+    "repoUrl": "https://github.com/djaysan/midge-mallet",
+    "nroPath": "sdmc:/switch/midge-mallet/midge-mallet.nro"
   },
   {
     "id": "segasonic_nx",
@@ -4362,6 +4428,12 @@
     "nroPath": "sdmc:/switch/sfa-nx/sfa-nx.nro"
   },
   {
+    "id": "blue_grubtub",
+    "name": "Star Fox Adventures (blue-grubtub)",
+    "repoUrl": "https://github.com/djaysan/blue-grubtub",
+    "nroPath": "sdmc:/switch/blue-grubtub/blue-grubtub.nro"
+  },
+  {
     "id": "rogueleadernx",
     "name": "Star Wars Rogue Squadron II: Rogue Leader",
     "repoUrl": "https://github.com/digdat0/RogueLeaderNX",
@@ -4396,6 +4468,12 @@
     "name": "Stardew Valley (SAMPI-NX)",
     "repoUrl": "https://github.com/BlackDes1/SAMPI-NX",
     "nroPath": "sdmc:/switch/SAMPI-NX/SAMPI-NX.nro"
+  },
+  {
+    "id": "steins_gate_nx",
+    "name": "Steins;Gate",
+    "repoUrl": "https://github.com/dofumo/steins-gate-nx",
+    "nroPath": "sdmc:/switch/steins-gate-nx/steins-gate-nx.nro"
   },
   {
     "id": "stepmania_nx",
@@ -5238,6 +5316,12 @@
     "nroPath": "sdmc:/switch/watchdogs-nx/watchdogs-nx.nro"
   },
   {
+    "id": "watchdogs_nx",
+    "name": "Watch Dogs (watchdogs-nx)",
+    "repoUrl": "https://github.com/makaka393/watchdogs-nx",
+    "nroPath": "sdmc:/switch/watchdogs-nx/watchdogs-nx.nro"
+  },
+  {
     "id": "watch_dogs_2_nx",
     "name": "Watch Dogs 2",
     "repoUrl": "https://github.com/VadimVF2312/watch-dogs-2-nx",
@@ -5278,6 +5362,12 @@
     "name": "Wii Sports",
     "repoUrl": "https://github.com/youlaX/sports-collection-nx",
     "nroPath": "sdmc:/switch/sports-collection-nx/sports-collection-nx.nro"
+  },
+  {
+    "id": "motionisland_nx",
+    "name": "Wii Sports (MotionIsland-NX)",
+    "repoUrl": "https://github.com/ArcaneTech55/MotionIsland-NX",
+    "nroPath": "sdmc:/switch/MotionIsland-NX/MotionIsland-NX.nro"
   },
   {
     "id": "wolfensteinx360_port_switch",
