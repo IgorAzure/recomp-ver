@@ -2052,6 +2052,12 @@
     "nroPath": "sdmc:/switch/h2nx/h2nx.nro"
   },
   {
+    "id": "halo3_nx",
+    "name": "Halo 3",
+    "repoUrl": "https://github.com/nx-mod/halo3-nx",
+    "nroPath": "sdmc:/switch/halo3-nx/halo3-nx.nro"
+  },
+  {
     "id": "opence_nx",
     "name": "Halo: Combat Evolved (OpenCE-nx)",
     "repoUrl": "https://github.com/seamusduncmcgrath/OpenCE-nx",
@@ -3234,6 +3240,12 @@
     "nroPath": "sdmc:/switch/ngb-nx/ngb-nx.nro"
   },
   {
+    "id": "ng2recomp_nx",
+    "name": "Ninja Gaiden II",
+    "repoUrl": "https://github.com/aniikiki/ng2recomp-nx",
+    "nroPath": "sdmc:/switch/ng2recomp-nx/ng2recomp-nx.nro"
+  },
+  {
     "id": "nunholy_switch",
     "name": "Nunholy",
     "repoUrl": "https://github.com/dxmxlxtxxn/nunholy-switch",
@@ -3430,6 +3442,12 @@
     "name": "Pivvot",
     "repoUrl": "https://github.com/vipotaenko02/pivvot_nx",
     "nroPath": "sdmc:/switch/pivvot_nx/pivvot_nx.nro"
+  },
+  {
+    "id": "pixelwheels_switchgdx",
+    "name": "Pixel Wheels",
+    "repoUrl": "https://github.com/SwitchGDX/pixelwheels-switchgdx",
+    "nroPath": "sdmc:/switch/pixelwheels-switchgdx/pixelwheels-switchgdx.nro"
   },
   {
     "id": "pvs_nx",
@@ -4668,6 +4686,12 @@
     "nroPath": "sdmc:/switch/stk-code/stk-code.nro"
   },
   {
+    "id": "taisei",
+    "name": "Taisei",
+    "repoUrl": "https://github.com/taisei-project/taisei",
+    "nroPath": "sdmc:/switch/taisei/taisei.nro"
+  },
+  {
     "id": "teenyfigure_nx",
     "name": "Teen Titans GO Figure!",
     "repoUrl": "https://github.com/iqbalriz/teenyfigure_nx",
@@ -4978,6 +5002,12 @@
     "name": "The Witcher 2: Assassins of Kings",
     "repoUrl": "https://github.com/recomp-nx/tw2de_nx",
     "nroPath": "sdmc:/switch/tw2de_nx/tw2de_nx.nro"
+  },
+  {
+    "id": "tf6_switch",
+    "name": "Thunder Force VI",
+    "repoUrl": "https://github.com/Horraizer/tf6_switch",
+    "nroPath": "sdmc:/switch/tf6_switch/tf6_switch.nro"
   },
   {
     "id": "tte_nx",
@@ -5590,6 +5620,12 @@
     "name": "Zuma",
     "repoUrl": "https://github.com/ChanseyIsTheBest/zuma-nx",
     "nroPath": "sdmc:/switch/zuma-nx/zuma-nx.nro"
+  },
+  {
+    "id": "circleshootapp",
+    "name": "Zuma (CircleShootApp)",
+    "repoUrl": "https://github.com/1timewire1/CircleShootApp",
+    "nroPath": "sdmc:/switch/CircleShootApp/CircleShootApp.nro"
   },
   {
     "id": "zumasrevenge_nx",
