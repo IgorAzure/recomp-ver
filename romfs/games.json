@@ -1428,6 +1428,12 @@
     "nroPath": "sdmc:/switch/Enslaved-NX/Enslaved-NX.nro"
   },
   {
+    "id": "environmentalstationalpha_nx",
+    "name": "Environmental Station Alpha",
+    "repoUrl": "https://github.com/760194962/EnvironmentalStationAlpha-NX",
+    "nroPath": "sdmc:/switch/EnvironmentalStationAlpha-NX/EnvironmentalStationAlpha-NX.nro"
+  },
+  {
     "id": "euphoria_switch",
     "name": "Euphoria HD",
     "repoUrl": "https://github.com/syhily/euphoria-switch",
@@ -3858,6 +3864,12 @@
     "nroPath": "sdmc:/switch/OGSR-2/OGSR-2.nro"
   },
   {
+    "id": "saint_seiya_ps3recomp_blus31004",
+    "name": "Saint Seiya: Sanctuary Battle",
+    "repoUrl": "https://github.com/jcdark/Saint-Seiya-PS3Recomp-BLUS31004",
+    "nroPath": "sdmc:/switch/Saint-Seiya-PS3Recomp-BLUS31004/Saint-Seiya-PS3Recomp-BLUS31004.nro"
+  },
+  {
     "id": "saintsrow_nx",
     "name": "Saints Row",
     "repoUrl": "https://github.com/youlaX/saintsrow-nx",
@@ -5050,6 +5062,12 @@
     "name": "Tony Hawk's Underground",
     "repoUrl": "https://github.com/seaman-271/THUG-NX",
     "nroPath": "sdmc:/switch/THUG-NX/THUG-NX.nro"
+  },
+  {
+    "id": "thug1nx",
+    "name": "Tony Hawk's Underground (thug1nx)",
+    "repoUrl": "https://github.com/erpkar2k/thug1nx",
+    "nroPath": "sdmc:/switch/thug1nx/thug1nx.nro"
   },
   {
     "id": "thug2_nx",
