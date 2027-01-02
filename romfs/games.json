@@ -2220,6 +2220,12 @@
     "nroPath": "sdmc:/switch/hogs-of-war-switch/hogs-of-war-switch.nro"
   },
   {
+    "id": "honkai_impact_3rd_nx",
+    "name": "Honkai Impact 3rd",
+    "repoUrl": "https://github.com/BanhMi93P/honkai-impact-3rd-nx",
+    "nroPath": "sdmc:/switch/honkai-impact-3rd-nx/honkai-impact-3rd-nx.nro"
+  },
+  {
     "id": "hmd_nx",
     "name": "How Many Dudes?",
     "repoUrl": "https://github.com/boraeskicioglu/hmd_nx",
